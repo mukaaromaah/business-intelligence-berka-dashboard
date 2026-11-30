@@ -1,0 +1,1501 @@
+account_id,gender,wilayah,age,age_group,recency_days,frequency,monetary,r_score,f_score,m_score,segmen
+167,Perempuan,Bohemia Barat,22,18-24,10,59,1248002.0,4,4,5,Champions
+2660,Perempuan,Praha,31,25-34,1,73,1592308.0,5,5,5,Champions
+1071,Perempuan,Moravia Utara,48,45-54,19,40,467718.0,1,2,4,At-Risk
+1180,Perempuan,Bohemia Selatan,42,35-44,7,35,366818.0,4,1,3,New / Low Value
+771,Perempuan,Bohemia Barat,26,25-34,19,57,519588.0,2,4,4,At-Risk
+1306,Perempuan,Praha,30,25-34,17,76,449174.0,2,5,4,At-Risk
+2275,Perempuan,Praha,28,25-34,5,35,315292.0,4,1,3,New / Low Value
+3152,Laki-laki,Praha,31,25-34,3,32,290554.0,5,1,3,New / Low Value
+6930,Perempuan,Bohemia Utara,38,35-44,5,43,623769.0,4,3,5,Loyal
+3599,Perempuan,Moravia Selatan,80,65+,1,39,130224.0,5,2,2,New / Low Value
+841,Laki-laki,Praha,67,65+,15,42,133662.0,3,2,2,New / Low Value
+3550,Laki-laki,Moravia Utara,52,45-54,18,64,347636.0,2,5,3,At-Risk
+461,Perempuan,Bohemia Barat,73,65+,15,40,127466.0,3,2,2,New / Low Value
+480,Perempuan,Bohemia Barat,21,18-24,8,42,644382.0,4,2,5,New / Low Value
+3868,Perempuan,Bohemia Timur,71,65+,9,35,124632.0,4,1,2,New / Low Value
+5593,Laki-laki,Bohemia Selatan,36,35-44,2,87,1519035.0,5,5,5,Champions
+1934,Perempuan,Bohemia Timur,30,25-34,7,88,362442.0,4,5,3,Loyal
+630,Perempuan,Moravia Utara,28,25-34,21,48,99776.0,1,3,1,At-Risk
+2439,Laki-laki,Moravia Utara,77,65+,1,44,162366.0,5,3,2,Loyal
+1420,Laki-laki,Moravia Utara,65,65+,17,38,113122.0,2,2,1,New / Low Value
+3650,Laki-laki,Bohemia Tengah,30,25-34,11,49,332040.0,3,3,3,Loyal
+303,Perempuan,Moravia Utara,42,35-44,2,54,410486.0,5,4,3,Loyal
+4130,Perempuan,Moravia Utara,21,18-24,15,38,737364.0,3,2,5,New / Low Value
+1395,Laki-laki,Praha,62,55-64,17,47,167622.0,2,3,2,At-Risk
+3888,Laki-laki,Bohemia Utara,54,45-54,334,2,3400.0,1,1,1,New / Low Value
+1299,Perempuan,Praha,35,35-44,19,42,89952.0,1,2,1,New / Low Value
+1677,Perempuan,Moravia Utara,50,45-54,20,49,262412.0,1,3,3,At-Risk
+3535,Perempuan,Praha,24,18-24,10,35,70176.0,3,1,1,New / Low Value
+1704,Perempuan,Moravia Utara,75,65+,22,38,166486.0,1,2,2,New / Low Value
+11333,Laki-laki,Bohemia Tengah,56,55-64,5,36,418744.0,4,2,3,New / Low Value
+961,Perempuan,Praha,44,35-44,19,34,357124.0,1,1,3,At-Risk
+1052,Perempuan,Moravia Selatan,22,18-24,18,27,220188.0,2,1,2,New / Low Value
+1618,Laki-laki,Bohemia Tengah,48,45-54,17,52,128988.0,2,4,2,At-Risk
+450,Perempuan,Moravia Selatan,77,65+,17,34,101424.0,2,1,1,New / Low Value
+757,Laki-laki,Bohemia Timur,50,45-54,20,54,196712.0,1,4,2,At-Risk
+877,Laki-laki,Praha,35,35-44,5,60,188195.0,5,4,2,Loyal
+1184,Perempuan,Bohemia Selatan,33,25-34,26,36,929736.0,1,1,5,At-Risk
+1722,Perempuan,Bohemia Utara,50,45-54,19,48,527720.0,1,3,4,At-Risk
+853,Perempuan,Praha,58,55-64,6,62,447854.0,4,5,4,Champions
+1173,Perempuan,Bohemia Tengah,29,25-34,17,52,90470.0,2,4,1,At-Risk
+2663,Perempuan,Moravia Selatan,62,55-64,6,39,145498.0,4,2,2,New / Low Value
+732,Perempuan,Bohemia Utara,55,55-64,17,42,430797.0,2,2,4,At-Risk
+314,Perempuan,Bohemia Selatan,59,55-64,11,55,972101.0,3,4,5,Loyal
+2888,Laki-laki,Bohemia Selatan,78,65+,19,42,97456.0,1,2,1,New / Low Value
+3067,Perempuan,Bohemia Timur,40,35-44,23,56,165661.0,1,4,2,At-Risk
+2813,Perempuan,Bohemia Barat,24,18-24,12,71,385258.0,3,5,3,Loyal
+532,Laki-laki,Bohemia Barat,19,18-24,17,64,1764415.0,2,5,5,At-Risk
+2055,Laki-laki,Bohemia Utara,27,25-34,19,38,269503.0,1,2,3,At-Risk
+2715,Laki-laki,Bohemia Timur,32,25-34,14,48,67328.0,3,3,1,Loyal
+1762,Perempuan,Bohemia Barat,58,55-64,16,70,485100.0,2,5,4,At-Risk
+1419,Perempuan,Bohemia Utara,64,55-64,10,34,129962.0,4,1,2,New / Low Value
+3185,Perempuan,Bohemia Timur,41,35-44,18,63,351472.0,2,5,3,At-Risk
+2322,Laki-laki,Bohemia Utara,19,18-24,17,70,232768.0,2,5,3,At-Risk
+1311,Laki-laki,Moravia Selatan,63,55-64,11,45,369444.0,3,3,3,Loyal
+1159,Perempuan,Bohemia Timur,56,55-64,2,51,322742.0,5,4,3,Loyal
+10018,Laki-laki,Bohemia Tengah,20,18-24,6,58,537088.0,4,4,4,Champions
+3330,Perempuan,Moravia Utara,53,45-54,7,48,863220.0,4,3,5,Loyal
+24,Perempuan,Moravia Utara,41,35-44,6,43,319105.0,4,2,3,New / Low Value
+161,Perempuan,Bohemia Barat,74,65+,17,48,113490.0,2,3,1,At-Risk
+2203,Perempuan,Bohemia Timur,63,55-64,16,47,166632.0,2,3,2,At-Risk
+1177,Perempuan,Bohemia Barat,32,25-34,19,48,498787.0,1,3,4,At-Risk
+212,Perempuan,Bohemia Barat,47,45-54,14,46,1247822.0,3,3,5,Loyal
+907,Perempuan,Bohemia Utara,36,35-44,10,36,82612.0,4,1,1,New / Low Value
+717,Perempuan,Moravia Utara,30,25-34,1,46,553174.0,5,3,4,Loyal
+3108,Perempuan,Moravia Selatan,35,35-44,17,48,75250.0,2,3,1,At-Risk
+7844,Perempuan,Praha,47,45-54,9,50,794212.0,4,4,5,Champions
+8566,Perempuan,Moravia Utara,56,55-64,20,51,595290.0,1,4,4,At-Risk
+2341,Perempuan,Bohemia Utara,59,55-64,6,48,70116.0,4,3,1,Loyal
+1128,Laki-laki,Moravia Utara,77,65+,17,38,134468.0,2,2,2,New / Low Value
+612,Laki-laki,Praha,25,25-34,23,34,67290.0,1,1,1,New / Low Value
+2903,Laki-laki,Bohemia Utara,28,25-34,7,44,618422.0,4,3,5,Loyal
+2942,Laki-laki,Bohemia Timur,58,55-64,18,48,150156.0,2,3,2,At-Risk
+2019,Perempuan,Moravia Selatan,46,45-54,17,54,74910.0,2,4,1,At-Risk
+1492,Laki-laki,Bohemia Barat,67,65+,4,33,97518.0,5,1,1,New / Low Value
+2333,Perempuan,Bohemia Timur,18,18-24,8,41,202776.0,4,2,2,New / Low Value
+1707,Perempuan,Moravia Utara,54,45-54,17,31,296858.0,2,1,3,At-Risk
+504,Perempuan,Moravia Utara,49,45-54,3,42,88072.0,5,2,1,New / Low Value
+2475,Perempuan,Bohemia Selatan,49,45-54,17,81,338517.0,2,5,3,At-Risk
+1691,Laki-laki,Bohemia Timur,50,45-54,9,49,68250.0,4,3,1,Loyal
+3925,Laki-laki,Praha,43,35-44,4,42,229309.0,5,2,3,New / Low Value
+2681,Perempuan,Bohemia Barat,38,35-44,9,52,617738.0,4,4,5,Champions
+2032,Perempuan,Bohemia Utara,52,45-54,7,69,204620.0,4,5,2,Loyal
+714,Laki-laki,Bohemia Barat,79,65+,21,34,135512.0,1,1,2,New / Low Value
+1528,Laki-laki,Bohemia Timur,36,35-44,9,56,463034.0,4,4,4,Champions
+3100,Perempuan,Moravia Selatan,55,55-64,7,54,543468.0,4,4,4,Champions
+2313,Perempuan,Bohemia Barat,37,35-44,17,63,379002.0,2,5,3,At-Risk
+4356,Laki-laki,Bohemia Timur,55,55-64,22,27,198096.0,1,1,2,New / Low Value
+2297,Perempuan,Bohemia Timur,38,35-44,15,54,110773.0,3,4,1,Loyal
+3367,Perempuan,Praha,56,55-64,14,60,647380.0,3,4,5,Loyal
+4543,Laki-laki,Bohemia Utara,53,45-54,18,30,131120.0,2,1,2,New / Low Value
+4033,Perempuan,Moravia Selatan,21,18-24,17,65,316202.0,2,5,3,At-Risk
+4309,Perempuan,Moravia Utara,37,35-44,14,12,16600.0,3,1,1,New / Low Value
+3957,Perempuan,Bohemia Utara,46,45-54,2,37,791251.0,5,2,5,New / Low Value
+2906,Laki-laki,Bohemia Timur,52,45-54,17,70,444218.0,2,5,4,At-Risk
+1767,Perempuan,Bohemia Selatan,57,55-64,5,67,505774.0,5,5,4,Champions
+1268,Perempuan,Moravia Utara,53,45-54,7,49,104200.0,4,3,1,Loyal
+3808,Perempuan,Bohemia Utara,22,18-24,6,64,410652.0,4,5,3,Loyal
+2616,Perempuan,Praha,56,55-64,12,46,531901.0,3,3,4,Loyal
+9707,Laki-laki,Moravia Utara,34,25-34,6,63,1155214.0,4,5,5,Champions
+2315,Laki-laki,Moravia Utara,79,65+,15,40,110174.0,3,2,1,New / Low Value
+1271,Perempuan,Bohemia Selatan,46,45-54,16,45,189432.0,2,3,2,At-Risk
+6289,Perempuan,Moravia Selatan,49,45-54,4,72,1306389.0,5,5,5,Champions
+3027,Perempuan,Moravia Selatan,73,65+,17,34,102990.0,2,1,1,New / Low Value
+589,Laki-laki,Praha,57,55-64,12,48,526255.0,3,3,4,Loyal
+1455,Laki-laki,Moravia Selatan,27,25-34,12,36,173007.0,3,1,2,New / Low Value
+2679,Perempuan,Moravia Utara,79,65+,15,36,156572.0,3,2,2,New / Low Value
+5422,Laki-laki,Moravia Selatan,24,18-24,12,70,420980.0,3,5,4,Loyal
+6400,Perempuan,Bohemia Barat,40,35-44,17,93,876656.7,2,5,5,At-Risk
+1651,Perempuan,Bohemia Utara,21,18-24,5,42,902299.0,5,2,5,New / Low Value
+571,Perempuan,Moravia Utara,68,65+,23,35,114406.0,1,1,1,New / Low Value
+1594,Perempuan,Bohemia Selatan,58,55-64,17,69,496842.0,2,5,4,At-Risk
+3565,Perempuan,Bohemia Barat,54,45-54,8,74,110280.0,4,5,1,Loyal
+2153,Laki-laki,Bohemia Barat,55,55-64,17,69,756058.0,2,5,5,At-Risk
+1855,Perempuan,Bohemia Utara,60,55-64,1,37,127708.0,5,2,2,New / Low Value
+2022,Laki-laki,Moravia Utara,79,65+,17,34,104370.0,2,1,1,New / Low Value
+2654,Laki-laki,Moravia Selatan,76,65+,17,40,148560.0,2,2,2,New / Low Value
+2862,Laki-laki,Bohemia Utara,45,45-54,19,56,642098.0,1,4,5,At-Risk
+10857,Laki-laki,Bohemia Timur,42,35-44,19,45,802842.0,1,3,5,At-Risk
+3618,Laki-laki,Bohemia Barat,37,35-44,15,62,466758.0,3,5,4,Loyal
+434,Perempuan,Praha,42,35-44,12,47,268850.0,3,3,3,Loyal
+2074,Laki-laki,Bohemia Tengah,40,35-44,9,51,560107.0,4,4,4,Champions
+2972,Perempuan,Bohemia Tengah,37,35-44,8,48,852658.0,4,3,5,Loyal
+3358,Perempuan,Bohemia Timur,44,35-44,14,53,81500.0,3,4,1,Loyal
+436,Perempuan,Bohemia Barat,35,35-44,12,62,215108.0,3,5,2,Loyal
+3643,Perempuan,Praha,57,55-64,30,11,12100.0,1,1,1,New / Low Value
+54,Laki-laki,Bohemia Tengah,39,35-44,10,38,78852.0,4,2,1,New / Low Value
+10942,Perempuan,Bohemia Timur,43,35-44,1,74,1456645.0,5,5,5,Champions
+1276,Laki-laki,Bohemia Utara,61,55-64,19,71,205894.0,1,5,2,At-Risk
+3945,Perempuan,Bohemia Timur,25,25-34,40,11,20700.0,1,1,1,New / Low Value
+1838,Laki-laki,Moravia Utara,54,45-54,15,65,1080578.0,3,5,5,Loyal
+1075,Laki-laki,Bohemia Utara,22,18-24,14,52,203494.0,3,4,2,Loyal
+315,Laki-laki,Bohemia Timur,50,45-54,28,10,37000.0,1,1,1,New / Low Value
+1069,Perempuan,Moravia Utara,59,55-64,5,37,113012.0,5,2,1,New / Low Value
+2263,Perempuan,Bohemia Utara,31,25-34,8,49,456926.0,4,3,4,Loyal
+10520,Laki-laki,Moravia Selatan,28,25-34,19,40,383455.6,1,2,3,At-Risk
+2711,Perempuan,Moravia Selatan,56,55-64,11,47,502504.0,3,3,4,Loyal
+2919,Laki-laki,Moravia Utara,20,18-24,19,43,354731.0,1,3,3,At-Risk
+9826,Laki-laki,Moravia Utara,21,18-24,3,56,1172083.0,5,4,5,Champions
+3333,Perempuan,Bohemia Timur,22,18-24,12,33,169905.0,3,1,2,New / Low Value
+3735,Laki-laki,Praha,28,25-34,18,27,175142.0,2,1,2,New / Low Value
+3454,Laki-laki,Bohemia Utara,76,65+,18,44,163608.0,2,3,2,At-Risk
+2132,Laki-laki,Moravia Utara,44,35-44,12,37,547158.0,3,2,4,New / Low Value
+141,Laki-laki,Bohemia Utara,45,45-54,2,67,760493.0,5,5,5,Champions
+2025,Perempuan,Bohemia Selatan,35,35-44,17,31,367575.0,2,1,3,At-Risk
+4109,Laki-laki,Moravia Selatan,16,<18,6,35,155188.0,4,1,2,New / Low Value
+10361,Perempuan,Bohemia Selatan,58,55-64,12,39,1136920.0,3,2,5,New / Low Value
+1879,Perempuan,Bohemia Tengah,24,18-24,12,46,70910.0,3,3,1,Loyal
+916,Laki-laki,Praha,47,45-54,22,46,405089.0,1,3,3,At-Risk
+10049,Laki-laki,Bohemia Selatan,55,55-64,4,69,288602.0,5,5,3,Loyal
+3055,Laki-laki,Bohemia Selatan,76,65+,16,54,161706.0,2,4,2,At-Risk
+2632,Laki-laki,Bohemia Barat,60,55-64,21,73,357728.0,1,5,3,At-Risk
+3962,Perempuan,Moravia Selatan,26,25-34,28,12,29700.0,1,1,1,New / Low Value
+1790,Laki-laki,Moravia Utara,56,55-64,18,59,300927.0,2,4,3,At-Risk
+8475,Perempuan,Bohemia Tengah,34,25-34,4,71,210572.0,5,5,2,Loyal
+3864,Laki-laki,Bohemia Utara,63,55-64,6,102,992568.0,4,5,5,Champions
+2191,Laki-laki,Praha,48,45-54,16,49,339826.0,2,3,3,At-Risk
+143,Perempuan,Bohemia Selatan,80,65+,5,36,111182.0,5,1,1,New / Low Value
+3897,Perempuan,Bohemia Tengah,35,35-44,19,52,535622.0,1,4,4,At-Risk
+1096,Laki-laki,Bohemia Utara,75,65+,15,43,155136.0,3,2,2,New / Low Value
+290,Laki-laki,Moravia Selatan,58,55-64,21,62,407580.0,1,5,3,At-Risk
+7180,Perempuan,Bohemia Tengah,27,25-34,6,61,640356.5,4,4,5,Champions
+3724,Perempuan,Bohemia Selatan,33,25-34,4,26,225034.0,5,1,2,New / Low Value
+18,Perempuan,Bohemia Timur,59,55-64,13,35,578793.0,3,1,4,New / Low Value
+253,Laki-laki,Bohemia Timur,60,55-64,24,37,538418.0,1,2,4,At-Risk
+2928,Laki-laki,Moravia Selatan,76,65+,13,37,133904.0,3,2,2,New / Low Value
+843,Perempuan,Bohemia Tengah,55,55-64,17,65,84250.0,2,5,1,At-Risk
+3203,Perempuan,Bohemia Barat,38,35-44,17,40,83866.0,2,2,1,New / Low Value
+786,Laki-laki,Moravia Selatan,38,35-44,5,61,454287.0,5,4,4,Champions
+11079,Laki-laki,Bohemia Selatan,28,25-34,15,55,1241160.0,3,4,5,Loyal
+4140,Laki-laki,Bohemia Barat,63,55-64,23,32,533027.0,1,1,4,At-Risk
+655,Laki-laki,Moravia Selatan,20,18-24,1,87,630254.0,5,5,5,Champions
+832,Perempuan,Bohemia Timur,54,45-54,4,40,75816.0,5,2,1,New / Low Value
+3889,Perempuan,Bohemia Selatan,51,45-54,10,50,70680.0,3,4,1,Loyal
+3331,Perempuan,Bohemia Selatan,33,25-34,17,59,374986.0,2,4,3,At-Risk
+1384,Laki-laki,Moravia Utara,58,55-64,9,39,797563.0,4,2,5,New / Low Value
+3842,Laki-laki,Praha,70,65+,19,33,104274.0,1,1,1,New / Low Value
+3639,Perempuan,Bohemia Tengah,62,55-64,4,36,119032.0,5,2,1,New / Low Value
+3958,Laki-laki,Moravia Selatan,47,45-54,9,27,554481.0,4,1,4,New / Low Value
+2999,Laki-laki,Moravia Selatan,59,55-64,25,46,158102.0,1,3,2,At-Risk
+1586,Perempuan,Praha,52,45-54,9,46,418186.0,4,3,3,Loyal
+2121,Laki-laki,Moravia Selatan,52,45-54,5,55,592457.0,4,4,4,Champions
+6636,Laki-laki,Moravia Utara,56,55-64,3,63,891265.0,5,5,5,Champions
+313,Perempuan,Moravia Utara,21,18-24,11,36,76812.0,3,1,1,New / Low Value
+3437,Laki-laki,Praha,26,25-34,7,82,1684116.0,4,5,5,Champions
+3859,Laki-laki,Moravia Selatan,36,35-44,3,49,844448.2,5,3,5,Loyal
+325,Laki-laki,Moravia Utara,68,65+,10,37,137780.0,4,2,2,New / Low Value
+2635,Laki-laki,Bohemia Barat,55,55-64,13,43,796133.0,3,3,5,Loyal
+1636,Laki-laki,Moravia Selatan,21,18-24,7,49,604098.0,4,3,4,Loyal
+656,Laki-laki,Bohemia Tengah,51,45-54,18,50,368976.0,2,3,3,At-Risk
+9703,Laki-laki,Moravia Utara,37,35-44,15,52,903464.0,3,4,5,Loyal
+7437,Perempuan,Bohemia Selatan,58,55-64,13,88,450527.4,3,5,4,Loyal
+2385,Laki-laki,Moravia Selatan,46,45-54,17,36,490824.0,2,2,4,At-Risk
+2520,Perempuan,Bohemia Selatan,30,25-34,17,32,84666.0,2,1,1,New / Low Value
+8533,Perempuan,Bohemia Timur,46,45-54,18,50,593190.0,2,4,4,At-Risk
+2678,Laki-laki,Praha,18,18-24,1,46,980075.0,5,3,5,Loyal
+1225,Laki-laki,Bohemia Tengah,29,25-34,18,40,482866.0,2,2,4,At-Risk
+706,Laki-laki,Bohemia Timur,19,18-24,20,28,454686.0,1,1,4,At-Risk
+5228,Perempuan,Moravia Utara,41,35-44,5,64,1316251.0,4,5,5,Champions
+2500,Laki-laki,Moravia Selatan,20,18-24,24,22,65218.0,1,1,1,New / Low Value
+2558,Laki-laki,Bohemia Timur,24,18-24,22,31,66732.0,1,1,1,New / Low Value
+268,Laki-laki,Bohemia Tengah,38,35-44,1,35,296299.0,5,1,3,New / Low Value
+3259,Laki-laki,Praha,53,45-54,8,58,94560.0,4,4,1,Loyal
+1452,Laki-laki,Bohemia Timur,50,45-54,18,35,491558.0,2,1,4,At-Risk
+2004,Perempuan,Bohemia Timur,53,45-54,10,48,601501.0,3,3,4,Loyal
+3354,Perempuan,Moravia Selatan,46,45-54,14,82,287468.0,3,5,3,Loyal
+101,Perempuan,Bohemia Utara,35,35-44,24,59,513476.0,1,4,4,At-Risk
+332,Laki-laki,Bohemia Utara,21,18-24,17,49,114794.0,2,3,1,At-Risk
+2716,Perempuan,Moravia Selatan,44,35-44,18,53,514128.0,2,4,4,At-Risk
+1009,Laki-laki,Praha,32,25-34,20,50,1131337.0,1,3,5,At-Risk
+2718,Laki-laki,Bohemia Barat,17,<18,14,36,141472.0,3,2,2,New / Low Value
+3946,Laki-laki,Moravia Utara,63,55-64,12,54,447394.0,3,4,4,Loyal
+339,Perempuan,Bohemia Timur,51,45-54,19,79,1225331.4,2,5,5,At-Risk
+2725,Laki-laki,Bohemia Timur,51,45-54,14,84,513386.0,3,5,4,Loyal
+2799,Laki-laki,Moravia Selatan,44,35-44,5,56,689799.0,4,4,5,Champions
+3213,Perempuan,Bohemia Timur,33,25-34,21,50,72656.0,1,4,1,At-Risk
+2700,Perempuan,Moravia Utara,38,35-44,18,76,794207.0,2,5,5,At-Risk
+848,Laki-laki,Bohemia Barat,58,55-64,18,68,249200.0,2,5,3,At-Risk
+35,Laki-laki,Moravia Utara,78,65+,12,43,123900.0,3,2,2,New / Low Value
+1682,Laki-laki,Bohemia Timur,16,<18,15,39,105708.0,3,2,1,New / Low Value
+2863,Perempuan,Bohemia Selatan,34,25-34,16,59,295312.0,2,4,3,At-Risk
+4589,Laki-laki,Bohemia Tengah,19,18-24,23,38,147990.0,1,2,2,New / Low Value
+118,Laki-laki,Moravia Utara,61,55-64,20,41,102878.0,1,2,1,New / Low Value
+651,Laki-laki,Moravia Utara,53,45-54,7,57,567901.0,4,4,4,Champions
+704,Laki-laki,Moravia Selatan,53,45-54,6,54,423718.0,4,4,4,Champions
+190,Perempuan,Moravia Utara,31,25-34,17,84,434748.0,2,5,4,At-Risk
+4128,Perempuan,Moravia Selatan,30,25-34,7,43,689793.0,4,3,5,Loyal
+496,Laki-laki,Moravia Utara,50,45-54,17,47,204236.0,2,3,2,At-Risk
+466,Perempuan,Moravia Utara,31,25-34,27,12,25400.0,1,1,1,New / Low Value
+1701,Laki-laki,Praha,26,25-34,20,26,204824.0,1,1,2,New / Low Value
+2504,Laki-laki,Bohemia Selatan,39,35-44,17,38,570844.0,2,2,4,At-Risk
+3996,Laki-laki,Praha,66,65+,4,46,148724.0,5,3,2,Loyal
+2449,Laki-laki,Bohemia Barat,20,18-24,33,14,129706.0,1,1,2,New / Low Value
+829,Laki-laki,Moravia Selatan,48,45-54,11,29,67002.0,3,1,1,New / Low Value
+2987,Perempuan,Bohemia Selatan,52,45-54,14,43,570265.0,3,3,4,Loyal
+4134,Laki-laki,Bohemia Tengah,61,55-64,1,42,706979.0,5,2,5,New / Low Value
+129,Laki-laki,Moravia Utara,65,65+,15,37,167436.0,3,2,2,New / Low Value
+1358,Perempuan,Bohemia Utara,37,35-44,13,50,178470.0,3,3,2,Loyal
+855,Laki-laki,Praha,51,45-54,22,52,381054.0,1,4,3,At-Risk
+2294,Perempuan,Bohemia Timur,28,25-34,3,45,364354.0,5,3,3,Loyal
+1652,Perempuan,Moravia Utara,80,65+,8,32,146706.0,4,1,2,New / Low Value
+10906,Perempuan,Moravia Utara,20,18-24,16,42,914486.0,2,2,5,At-Risk
+4385,Laki-laki,Bohemia Barat,16,<18,8,36,160463.0,4,2,2,New / Low Value
+10613,Laki-laki,Moravia Selatan,33,25-34,3,50,885641.8,5,4,5,Champions
+1018,Perempuan,Bohemia Tengah,59,55-64,9,51,106250.0,4,4,1,Loyal
+3229,Laki-laki,Moravia Selatan,62,55-64,20,59,618915.8,1,4,5,At-Risk
+3146,Laki-laki,Moravia Utara,56,55-64,20,38,100190.0,1,2,1,New / Low Value
+2724,Perempuan,Bohemia Tengah,29,25-34,2,45,401370.0,5,3,3,Loyal
+6511,Laki-laki,Moravia Utara,39,35-44,27,25,261708.0,1,1,3,At-Risk
+3601,Laki-laki,Moravia Selatan,73,65+,2,44,133762.0,5,3,2,Loyal
+11349,Perempuan,Praha,53,45-54,5,65,1101392.0,4,5,5,Champions
+2468,Perempuan,Bohemia Tengah,37,35-44,21,30,68790.0,1,1,1,New / Low Value
+2874,Perempuan,Bohemia Utara,44,35-44,11,35,75572.0,3,1,1,New / Low Value
+622,Perempuan,Bohemia Barat,45,45-54,17,82,609962.0,2,5,4,At-Risk
+2332,Laki-laki,Moravia Utara,32,25-34,17,42,228302.0,2,2,2,New / Low Value
+1516,Laki-laki,Moravia Utara,41,35-44,21,33,76326.0,1,1,1,New / Low Value
+2291,Perempuan,Bohemia Timur,79,65+,8,35,155636.0,4,1,2,New / Low Value
+4533,Perempuan,Moravia Utara,54,45-54,7,84,1650431.0,4,5,5,Champions
+154,Perempuan,Bohemia Timur,37,35-44,17,48,365780.0,2,3,3,At-Risk
+2758,Perempuan,Moravia Utara,28,25-34,8,49,263410.0,4,3,3,Loyal
+186,Laki-laki,Praha,56,55-64,6,65,1206301.0,4,5,5,Champions
+2474,Laki-laki,Bohemia Utara,37,35-44,17,53,86632.0,2,4,1,At-Risk
+48,Laki-laki,Bohemia Selatan,38,35-44,19,57,575806.0,2,4,4,At-Risk
+3086,Perempuan,Praha,52,45-54,19,43,518078.0,1,3,4,At-Risk
+1476,Perempuan,Moravia Selatan,65,65+,3,41,150586.0,5,2,2,New / Low Value
+3058,Laki-laki,Bohemia Timur,27,25-34,3,34,518469.0,5,1,4,New / Low Value
+2854,Laki-laki,Praha,44,35-44,18,48,514086.0,2,3,4,At-Risk
+565,Perempuan,Bohemia Utara,65,65+,12,34,119056.0,3,1,1,New / Low Value
+4413,Laki-laki,Moravia Utara,30,25-34,11,53,882827.0,3,4,5,Loyal
+2099,Laki-laki,Bohemia Tengah,54,45-54,1,36,584974.0,5,1,4,New / Low Value
+2395,Perempuan,Bohemia Tengah,57,55-64,2,47,194115.0,5,3,2,Loyal
+2138,Perempuan,Moravia Utara,27,25-34,12,50,661670.0,3,4,5,Loyal
+1086,Laki-laki,Bohemia Utara,62,55-64,6,61,66180.0,4,4,1,Loyal
+4035,Perempuan,Praha,24,18-24,2,43,826387.0,5,3,5,Loyal
+2898,Laki-laki,Moravia Selatan,46,45-54,5,46,446150.0,4,3,4,Loyal
+159,Laki-laki,Moravia Utara,27,25-34,22,45,521830.0,1,3,4,At-Risk
+3328,Laki-laki,Praha,72,65+,17,37,121332.0,2,2,1,New / Low Value
+1237,Perempuan,Bohemia Tengah,30,25-34,1,51,870929.0,5,4,5,Champions
+1687,Perempuan,Bohemia Barat,70,65+,22,37,103100.0,1,2,1,New / Low Value
+3129,Perempuan,Bohemia Tengah,78,65+,17,45,168788.0,2,3,2,At-Risk
+3344,Perempuan,Moravia Utara,45,45-54,3,76,1278836.0,5,5,5,Champions
+1305,Laki-laki,Moravia Selatan,35,35-44,8,42,295506.0,4,2,3,New / Low Value
+6281,Perempuan,Moravia Selatan,25,25-34,8,34,284423.0,4,1,3,New / Low Value
+435,Laki-laki,Bohemia Utara,76,65+,10,36,127126.0,4,1,2,New / Low Value
+2727,Perempuan,Praha,45,45-54,10,39,391574.0,3,2,3,New / Low Value
+2722,Laki-laki,Moravia Utara,72,65+,18,36,137872.0,2,2,2,New / Low Value
+492,Perempuan,Bohemia Tengah,24,18-24,19,36,155450.0,2,1,2,New / Low Value
+677,Laki-laki,Moravia Utara,34,25-34,1,30,571122.0,5,1,4,New / Low Value
+487,Perempuan,Bohemia Utara,56,55-64,3,55,1014278.0,5,4,5,Champions
+10134,Laki-laki,Bohemia Barat,29,25-34,1,71,994058.6,5,5,5,Champions
+1699,Laki-laki,Moravia Selatan,72,65+,4,47,124332.0,5,3,2,Loyal
+561,Perempuan,Bohemia Tengah,71,65+,19,61,152116.0,2,4,2,At-Risk
+1571,Laki-laki,Moravia Selatan,57,55-64,24,34,333237.0,1,1,3,At-Risk
+2609,Laki-laki,Moravia Utara,56,55-64,4,27,605762.0,5,1,4,New / Low Value
+10451,Perempuan,Praha,22,18-24,18,72,401482.0,2,5,3,At-Risk
+1734,Laki-laki,Bohemia Utara,50,45-54,1,50,610746.0,5,3,4,Loyal
+20,Perempuan,Moravia Utara,29,25-34,17,33,73296.0,2,1,1,New / Low Value
+2354,Laki-laki,Bohemia Tengah,46,45-54,12,41,483452.0,3,2,4,New / Low Value
+2977,Laki-laki,Bohemia Barat,33,25-34,11,50,984434.0,3,4,5,Loyal
+8320,Perempuan,Bohemia Timur,40,35-44,9,57,792092.4,4,4,5,Champions
+1076,Perempuan,Praha,34,25-34,18,61,320246.0,2,4,3,At-Risk
+3114,Perempuan,Praha,18,18-24,15,44,231220.0,3,3,3,Loyal
+1083,Laki-laki,Bohemia Timur,19,18-24,14,80,318956.0,3,5,3,Loyal
+1750,Perempuan,Praha,28,25-34,19,63,723658.0,1,5,5,At-Risk
+1289,Laki-laki,Moravia Utara,58,55-64,17,48,596033.0,2,3,4,At-Risk
+3144,Laki-laki,Moravia Utara,73,65+,19,38,149242.0,1,2,2,New / Low Value
+1244,Laki-laki,Moravia Utara,52,45-54,17,78,129960.0,2,5,2,At-Risk
+3084,Perempuan,Moravia Selatan,53,45-54,1,63,810133.0,5,5,5,Champions
+3513,Perempuan,Bohemia Selatan,48,45-54,8,56,485018.0,4,4,4,Champions
+306,Laki-laki,Bohemia Selatan,62,55-64,17,29,124442.0,2,1,2,New / Low Value
+6927,Perempuan,Moravia Utara,23,18-24,1,26,367147.0,5,1,3,New / Low Value
+5011,Laki-laki,Bohemia Barat,49,45-54,10,47,624621.0,3,3,5,Loyal
+75,Perempuan,Praha,47,45-54,13,42,329658.0,3,2,3,New / Low Value
+4082,Perempuan,Bohemia Timur,47,45-54,4,39,506132.0,5,2,4,New / Low Value
+2586,Perempuan,Moravia Selatan,42,35-44,19,60,1244831.0,1,4,5,At-Risk
+1518,Perempuan,Moravia Utara,45,45-54,24,40,429844.0,1,2,4,At-Risk
+3495,Laki-laki,Moravia Selatan,28,25-34,8,51,706701.0,4,4,5,Champions
+2598,Laki-laki,Praha,60,55-64,4,64,1500946.0,5,5,5,Champions
+3697,Perempuan,Bohemia Timur,48,45-54,22,51,307895.0,1,4,3,At-Risk
+3736,Laki-laki,Moravia Selatan,77,65+,4,39,173466.0,5,2,2,New / Low Value
+3620,Laki-laki,Bohemia Selatan,16,<18,3,29,63987.0,5,1,1,New / Low Value
+2290,Laki-laki,Bohemia Utara,78,65+,14,44,162606.0,3,3,2,Loyal
+3109,Laki-laki,Bohemia Selatan,43,35-44,13,38,452823.0,3,2,4,New / Low Value
+65,Perempuan,Bohemia Utara,31,25-34,12,72,625094.0,3,5,5,Loyal
+845,Perempuan,Bohemia Selatan,52,45-54,13,36,576764.0,3,1,4,New / Low Value
+10351,Perempuan,Bohemia Barat,38,35-44,16,43,177484.0,2,3,2,At-Risk
+2583,Perempuan,Moravia Selatan,57,55-64,20,12,29500.0,1,1,1,New / Low Value
+335,Laki-laki,Moravia Utara,73,65+,18,46,136884.0,2,3,2,At-Risk
+2293,Perempuan,Bohemia Barat,64,55-64,19,33,133844.0,1,1,2,New / Low Value
+2890,Perempuan,Moravia Utara,33,25-34,7,56,591280.0,4,4,4,Champions
+557,Laki-laki,Praha,39,35-44,18,37,78240.0,2,2,1,New / Low Value
+744,Perempuan,Bohemia Timur,76,65+,11,43,135090.0,3,2,2,New / Low Value
+3682,Laki-laki,Moravia Utara,23,18-24,3,45,214378.0,5,3,2,Loyal
+3166,Laki-laki,Moravia Utara,26,25-34,10,68,1048422.6,3,5,5,Loyal
+2713,Laki-laki,Bohemia Barat,69,65+,15,37,147878.0,3,2,2,New / Low Value
+1637,Laki-laki,Praha,72,65+,8,49,134882.0,4,3,2,Loyal
+2010,Laki-laki,Praha,70,65+,10,33,135352.0,3,1,2,New / Low Value
+850,Laki-laki,Bohemia Barat,42,35-44,16,46,755660.0,2,3,5,At-Risk
+582,Laki-laki,Bohemia Tengah,69,65+,21,35,101900.0,1,1,1,New / Low Value
+3746,Perempuan,Moravia Utara,47,45-54,19,55,466054.0,1,4,4,At-Risk
+2796,Laki-laki,Bohemia Tengah,41,35-44,19,54,1073681.0,1,4,5,At-Risk
+1910,Laki-laki,Moravia Selatan,47,45-54,14,63,532342.0,3,5,4,Loyal
+523,Laki-laki,Praha,22,18-24,1,38,311034.0,5,2,3,New / Low Value
+209,Perempuan,Bohemia Utara,29,25-34,13,71,99202.0,3,5,1,Loyal
+2016,Laki-laki,Praha,31,25-34,18,73,96686.0,2,5,1,At-Risk
+791,Laki-laki,Bohemia Timur,74,65+,18,35,110286.0,2,1,1,New / Low Value
+1558,Perempuan,Bohemia Utara,41,35-44,2,58,166186.0,5,4,2,Loyal
+2974,Laki-laki,Bohemia Tengah,68,65+,17,38,130626.0,2,2,2,New / Low Value
+817,Laki-laki,Bohemia Tengah,38,35-44,10,55,542484.0,4,4,4,Champions
+1644,Laki-laki,Praha,23,18-24,19,77,396334.0,1,5,3,At-Risk
+873,Perempuan,Moravia Utara,27,25-34,2,82,224610.0,5,5,2,Loyal
+3922,Laki-laki,Moravia Utara,78,65+,15,32,137333.0,3,1,2,New / Low Value
+2535,Laki-laki,Moravia Selatan,38,35-44,18,71,394344.0,2,5,3,At-Risk
+8159,Perempuan,Bohemia Barat,29,25-34,10,69,286634.0,3,5,3,Loyal
+2990,Perempuan,Bohemia Barat,26,25-34,17,59,165570.0,2,4,2,At-Risk
+104,Laki-laki,Bohemia Utara,62,55-64,20,47,75120.0,1,3,1,At-Risk
+149,Laki-laki,Bohemia Timur,18,18-24,1,33,94811.0,5,1,1,New / Low Value
+3877,Perempuan,Moravia Selatan,20,18-24,19,46,525312.0,1,3,4,At-Risk
+1447,Perempuan,Moravia Selatan,33,25-34,14,53,339751.4,3,4,3,Loyal
+4473,Laki-laki,Bohemia Timur,36,35-44,19,71,632253.0,1,5,5,At-Risk
+1538,Laki-laki,Bohemia Barat,50,45-54,10,61,1600321.0,4,4,5,Champions
+3941,Laki-laki,Bohemia Tengah,59,55-64,17,50,75436.0,2,4,1,At-Risk
+1109,Laki-laki,Moravia Selatan,30,25-34,22,37,451033.0,1,2,4,At-Risk
+2236,Laki-laki,Moravia Utara,40,35-44,52,36,454961.3,1,2,4,At-Risk
+2937,Perempuan,Praha,74,65+,18,32,116880.0,2,1,1,New / Low Value
+1226,Laki-laki,Praha,42,35-44,17,33,143732.0,2,1,2,New / Low Value
+9422,Perempuan,Moravia Utara,58,55-64,6,79,1131078.0,4,5,5,Champions
+3738,Perempuan,Bohemia Timur,53,45-54,8,42,537382.0,4,2,4,New / Low Value
+512,Perempuan,Moravia Utara,49,45-54,16,48,544218.0,2,3,4,At-Risk
+2355,Perempuan,Praha,29,25-34,17,44,1051900.0,2,3,5,At-Risk
+3609,Perempuan,Bohemia Barat,19,18-24,15,62,547443.0,3,5,4,Loyal
+3795,Perempuan,Bohemia Utara,34,25-34,16,55,501586.0,2,4,4,At-Risk
+3376,Perempuan,Moravia Selatan,37,35-44,10,43,486844.0,3,3,4,Loyal
+2968,Perempuan,Bohemia Selatan,56,55-64,8,61,936234.0,4,4,5,Champions
+9307,Laki-laki,Moravia Utara,24,18-24,4,87,983060.0,5,5,5,Champions
+7907,Laki-laki,Moravia Utara,38,35-44,1,76,1182534.6,5,5,5,Champions
+1705,Perempuan,Moravia Utara,26,25-34,19,33,355785.0,1,1,3,At-Risk
+2471,Perempuan,Bohemia Tengah,25,25-34,21,89,1122991.0,1,5,5,At-Risk
+160,Laki-laki,Bohemia Barat,36,35-44,12,65,414649.0,3,5,3,Loyal
+2307,Laki-laki,Moravia Selatan,77,65+,18,47,127166.0,2,3,2,At-Risk
+3796,Laki-laki,Moravia Selatan,40,35-44,5,51,398786.0,4,4,3,Loyal
+1471,Perempuan,Praha,52,45-54,18,59,441080.0,2,4,4,At-Risk
+3443,Perempuan,Bohemia Timur,74,65+,5,33,99726.0,4,1,1,New / Low Value
+1281,Perempuan,Bohemia Tengah,52,45-54,3,39,334242.0,5,2,3,New / Low Value
+4439,Perempuan,Bohemia Barat,31,25-34,24,31,120346.0,1,1,1,New / Low Value
+216,Perempuan,Bohemia Utara,61,55-64,20,57,157878.0,1,4,2,At-Risk
+2234,Laki-laki,Bohemia Tengah,31,25-34,12,51,65496.0,3,4,1,Loyal
+3631,Laki-laki,Praha,67,65+,23,34,122472.0,1,1,1,New / Low Value
+255,Perempuan,Moravia Utara,22,18-24,23,56,945950.0,1,4,5,At-Risk
+914,Laki-laki,Moravia Utara,52,45-54,10,36,80592.0,4,1,1,New / Low Value
+2751,Laki-laki,Bohemia Barat,50,45-54,8,61,197360.0,4,4,2,Loyal
+1108,Laki-laki,Bohemia Barat,80,65+,2,48,107922.0,5,3,1,Loyal
+720,Perempuan,Moravia Selatan,30,25-34,8,38,163046.0,4,2,2,New / Low Value
+3668,Perempuan,Praha,54,45-54,59,11,21100.0,1,1,1,New / Low Value
+8519,Perempuan,Bohemia Barat,53,45-54,19,55,955275.0,1,4,5,At-Risk
+396,Laki-laki,Bohemia Selatan,20,18-24,18,83,590068.0,2,5,4,At-Risk
+3184,Perempuan,Praha,66,65+,1,38,128790.0,5,2,2,New / Low Value
+2738,Perempuan,Bohemia Utara,27,25-34,9,58,376158.0,4,4,3,Loyal
+2027,Laki-laki,Bohemia Selatan,64,55-64,14,35,123740.0,3,1,1,New / Low Value
+2310,Laki-laki,Bohemia Selatan,24,18-24,11,46,216525.0,3,3,2,Loyal
+407,Laki-laki,Moravia Utara,63,55-64,2,61,531473.0,5,4,4,Champions
+1330,Perempuan,Moravia Utara,56,55-64,17,34,395995.0,2,1,3,At-Risk
+3256,Laki-laki,Bohemia Utara,45,45-54,19,51,260336.0,1,4,3,At-Risk
+8212,Perempuan,Bohemia Timur,33,25-34,5,39,719062.0,4,2,5,New / Low Value
+1813,Perempuan,Bohemia Timur,36,35-44,2,81,1286413.0,5,5,5,Champions
+3421,Laki-laki,Bohemia Barat,39,35-44,19,47,479479.0,1,3,4,At-Risk
+3369,Perempuan,Bohemia Tengah,54,45-54,6,57,163046.0,4,4,2,Loyal
+3518,Perempuan,Bohemia Tengah,23,18-24,10,49,568185.0,3,3,4,Loyal
+390,Laki-laki,Bohemia Timur,21,18-24,2,72,1351625.0,5,5,5,Champions
+3574,Perempuan,Moravia Utara,19,18-24,25,43,104150.0,1,3,1,At-Risk
+2787,Perempuan,Praha,32,25-34,11,38,507942.0,3,2,4,New / Low Value
+1227,Laki-laki,Moravia Utara,55,55-64,1,81,385477.0,5,5,3,Loyal
+3151,Laki-laki,Bohemia Tengah,46,45-54,1,62,300614.0,5,5,3,Loyal
+2295,Laki-laki,Moravia Selatan,34,25-34,9,61,1258284.0,4,4,5,Champions
+3849,Perempuan,Moravia Utara,42,35-44,2,51,436714.0,5,4,4,Champions
+1438,Perempuan,Bohemia Barat,39,35-44,25,36,379359.0,1,1,3,At-Risk
+902,Laki-laki,Moravia Utara,25,25-34,11,59,202322.0,3,4,2,Loyal
+626,Laki-laki,Moravia Utara,54,45-54,10,51,218275.0,4,4,2,Loyal
+1304,Perempuan,Bohemia Utara,27,25-34,11,32,220351.0,3,1,2,New / Low Value
+883,Perempuan,Praha,47,45-54,5,66,430138.0,5,5,4,Champions
+204,Perempuan,Moravia Utara,28,25-34,18,36,64452.0,2,1,1,New / Low Value
+3039,Perempuan,Praha,47,45-54,17,61,283294.0,2,4,3,At-Risk
+3654,Perempuan,Bohemia Timur,39,35-44,2,56,650242.0,5,4,5,Champions
+1911,Perempuan,Moravia Utara,30,25-34,9,36,434892.0,4,1,4,New / Low Value
+3373,Laki-laki,Bohemia Barat,43,35-44,11,51,483307.0,3,4,4,Loyal
+1532,Perempuan,Moravia Selatan,30,25-34,13,49,413704.0,3,3,3,Loyal
+3088,Laki-laki,Bohemia Selatan,60,55-64,13,49,560957.0,3,3,4,Loyal
+9242,Perempuan,Moravia Selatan,19,18-24,14,49,240808.0,3,3,3,Loyal
+1659,Perempuan,Bohemia Timur,73,65+,2,41,140086.0,5,2,2,New / Low Value
+1845,Laki-laki,Bohemia Timur,40,35-44,10,55,868986.0,4,4,5,Champions
+3279,Perempuan,Bohemia Timur,18,18-24,26,37,544074.0,1,2,4,At-Risk
+2794,Laki-laki,Moravia Utara,44,35-44,19,36,326478.0,1,2,3,At-Risk
+6051,Laki-laki,Moravia Selatan,49,45-54,5,47,260450.0,4,3,3,Loyal
+1245,Laki-laki,Moravia Utara,25,25-34,6,36,258909.0,4,1,3,New / Low Value
+73,Perempuan,Moravia Utara,52,45-54,18,53,500635.0,2,4,4,At-Risk
+2592,Perempuan,Moravia Utara,54,45-54,11,48,351494.0,3,3,3,Loyal
+1287,Perempuan,Bohemia Utara,39,35-44,4,70,588765.0,5,5,4,Champions
+2086,Laki-laki,Moravia Utara,59,55-64,14,49,1218702.0,3,3,5,Loyal
+2746,Perempuan,Bohemia Barat,67,65+,9,48,162730.0,4,3,2,Loyal
+3470,Perempuan,Bohemia Tengah,61,55-64,12,38,118438.0,3,2,1,New / Low Value
+1114,Perempuan,Bohemia Tengah,37,35-44,3,46,809069.0,5,3,5,Loyal
+984,Perempuan,Bohemia Tengah,51,45-54,12,47,301196.0,3,3,3,Loyal
+11327,Perempuan,Bohemia Tengah,19,18-24,18,47,494837.0,2,3,4,At-Risk
+177,Laki-laki,Praha,38,35-44,19,27,489350.0,2,1,4,At-Risk
+1093,Perempuan,Moravia Selatan,42,35-44,9,69,1264760.6,4,5,5,Champions
+3228,Perempuan,Bohemia Barat,59,55-64,1,65,1024847.0,5,5,5,Champions
+1104,Laki-laki,Bohemia Utara,53,45-54,5,50,416286.0,5,3,3,Loyal
+2775,Laki-laki,Bohemia Barat,48,45-54,14,39,826918.0,3,2,5,New / Low Value
+2791,Laki-laki,Bohemia Barat,79,65+,4,28,111999.0,5,1,1,New / Low Value
+1747,Perempuan,Bohemia Barat,38,35-44,20,43,63607.0,1,2,1,New / Low Value
+1403,Laki-laki,Bohemia Selatan,43,35-44,15,42,403978.0,3,2,3,New / Low Value
+9138,Perempuan,Bohemia Barat,52,45-54,3,71,965685.6,5,5,5,Champions
+2458,Laki-laki,Bohemia Utara,36,35-44,8,33,664263.0,4,1,5,New / Low Value
+1724,Perempuan,Bohemia Timur,70,65+,2,51,169162.0,5,4,2,Loyal
+992,Laki-laki,Bohemia Barat,55,55-64,20,70,269586.0,1,5,3,At-Risk
+2020,Laki-laki,Bohemia Tengah,74,65+,13,30,141848.0,3,1,2,New / Low Value
+85,Laki-laki,Moravia Utara,55,55-64,18,45,188351.0,2,3,2,At-Risk
+307,Laki-laki,Bohemia Barat,31,25-34,22,35,575440.0,1,1,4,At-Risk
+2628,Laki-laki,Moravia Selatan,47,45-54,5,28,268972.0,4,1,3,New / Low Value
+9030,Perempuan,Moravia Utara,27,25-34,17,68,442976.0,2,5,4,At-Risk
+2110,Laki-laki,Moravia Selatan,57,55-64,17,34,76062.0,2,1,1,New / Low Value
+1443,Laki-laki,Moravia Selatan,39,35-44,2,41,518792.0,5,2,4,New / Low Value
+3280,Laki-laki,Praha,32,25-34,5,50,366362.0,4,4,3,Loyal
+3044,Laki-laki,Moravia Utara,67,65+,7,38,107850.0,4,2,1,New / Low Value
+2515,Laki-laki,Moravia Selatan,56,55-64,8,45,561338.0,4,3,4,Loyal
+991,Perempuan,Bohemia Utara,59,55-64,21,48,588025.0,1,3,4,At-Risk
+131,Perempuan,Bohemia Timur,55,55-64,18,34,276676.0,2,1,3,At-Risk
+162,Laki-laki,Moravia Selatan,79,65+,2,32,129422.0,5,1,2,New / Low Value
+854,Perempuan,Moravia Selatan,44,35-44,14,70,247130.0,3,5,3,Loyal
+2065,Laki-laki,Moravia Selatan,48,45-54,1,46,506464.0,5,3,4,Loyal
+3857,Perempuan,Moravia Selatan,33,25-34,10,29,66290.0,3,1,1,New / Low Value
+691,Laki-laki,Bohemia Barat,41,35-44,5,36,130154.0,5,1,2,New / Low Value
+2760,Perempuan,Bohemia Tengah,49,45-54,10,62,415320.0,3,5,3,Loyal
+4580,Perempuan,Bohemia Tengah,25,25-34,6,82,1470398.0,4,5,5,Champions
+624,Perempuan,Moravia Utara,42,35-44,10,43,775046.0,4,2,5,New / Low Value
+2301,Laki-laki,Bohemia Barat,36,35-44,21,47,508210.0,1,3,4,At-Risk
+837,Laki-laki,Bohemia Timur,42,35-44,19,47,549320.0,1,3,4,At-Risk
+9,Laki-laki,Moravia Utara,17,<18,18,33,115601.0,2,1,1,New / Low Value
+996,Perempuan,Bohemia Timur,67,65+,7,48,158906.0,4,3,2,Loyal
+2807,Laki-laki,Bohemia Timur,27,25-34,14,23,290779.0,3,1,3,New / Low Value
+1978,Perempuan,Moravia Selatan,35,35-44,5,80,874973.0,4,5,5,Champions
+1129,Perempuan,Bohemia Utara,22,18-24,4,62,628266.0,5,5,5,Champions
+9513,Perempuan,Moravia Selatan,47,45-54,17,53,526675.0,2,4,4,At-Risk
+4088,Laki-laki,Bohemia Timur,47,45-54,15,59,385561.0,3,4,3,Loyal
+2956,Perempuan,Bohemia Selatan,53,45-54,21,47,385457.0,1,3,3,At-Risk
+1139,Perempuan,Bohemia Utara,33,25-34,2,103,1303346.0,5,5,5,Champions
+3870,Laki-laki,Bohemia Utara,77,65+,14,37,139326.0,3,2,2,New / Low Value
+3589,Laki-laki,Bohemia Tengah,39,35-44,1,65,1104440.0,5,5,5,Champions
+3010,Laki-laki,Bohemia Timur,20,18-24,35,18,128104.0,1,1,2,New / Low Value
+3161,Laki-laki,Bohemia Timur,45,45-54,15,56,1076232.0,3,4,5,Loyal
+888,Perempuan,Moravia Selatan,60,55-64,3,48,152308.0,5,3,2,Loyal
+326,Perempuan,Moravia Selatan,73,65+,4,45,129368.0,5,3,2,Loyal
+1703,Perempuan,Moravia Utara,68,65+,7,33,124518.0,4,1,2,New / Low Value
+5944,Perempuan,Bohemia Barat,54,45-54,7,59,557202.0,4,4,4,Champions
+3132,Perempuan,Moravia Selatan,43,35-44,3,67,184534.0,5,5,2,Loyal
+901,Perempuan,Moravia Selatan,66,65+,19,36,97296.0,1,1,1,New / Low Value
+805,Perempuan,Bohemia Tengah,45,45-54,4,42,455174.0,5,2,4,New / Low Value
+7965,Laki-laki,Moravia Selatan,53,45-54,14,72,795538.0,3,5,5,Loyal
+3174,Laki-laki,Moravia Selatan,69,65+,10,25,97008.0,3,1,1,New / Low Value
+2986,Laki-laki,Moravia Selatan,40,35-44,9,70,574525.0,4,5,4,Champions
+942,Perempuan,Bohemia Tengah,22,18-24,13,52,175955.0,3,4,2,Loyal
+6922,Laki-laki,Bohemia Tengah,29,25-34,6,54,919339.7,4,4,5,Champions
+195,Laki-laki,Moravia Utara,37,35-44,16,45,370188.0,3,3,3,Loyal
+218,Laki-laki,Moravia Utara,36,35-44,7,68,1509891.0,4,5,5,Champions
+1821,Perempuan,Moravia Utara,37,35-44,17,38,521213.0,2,2,4,At-Risk
+430,Perempuan,Moravia Selatan,19,18-24,16,12,22100.0,2,1,1,New / Low Value
+3710,Laki-laki,Praha,54,45-54,22,47,331960.0,1,3,3,At-Risk
+5477,Laki-laki,Moravia Selatan,44,35-44,7,88,1435644.6,4,5,5,Champions
+1296,Laki-laki,Bohemia Timur,68,65+,7,33,99024.0,4,1,1,New / Low Value
+2382,Laki-laki,Moravia Selatan,66,65+,5,35,146986.0,4,1,2,New / Low Value
+2539,Perempuan,Bohemia Barat,77,65+,3,53,147796.0,5,4,2,Loyal
+322,Perempuan,Praha,48,45-54,13,43,426138.0,3,2,4,New / Low Value
+1830,Perempuan,Bohemia Tengah,46,45-54,6,37,287218.0,4,2,3,New / Low Value
+7594,Laki-laki,Bohemia Selatan,24,18-24,7,104,869701.0,4,5,5,Champions
+179,Perempuan,Praha,18,18-24,18,85,1021402.0,2,5,5,At-Risk
+3489,Perempuan,Bohemia Tengah,47,45-54,20,53,415735.0,1,4,3,At-Risk
+2989,Laki-laki,Bohemia Tengah,79,65+,8,39,129616.0,4,2,2,New / Low Value
+2559,Laki-laki,Bohemia Utara,30,25-34,19,45,298980.0,1,3,3,At-Risk
+3391,Laki-laki,Moravia Utara,43,35-44,19,62,445140.0,1,5,4,At-Risk
+2553,Laki-laki,Bohemia Utara,27,25-34,16,41,444693.0,2,2,4,At-Risk
+2613,Laki-laki,Bohemia Barat,74,65+,17,42,116610.0,2,2,1,New / Low Value
+224,Perempuan,Bohemia Selatan,75,65+,14,43,140028.0,3,2,2,New / Low Value
+3908,Perempuan,Bohemia Tengah,80,65+,18,51,123866.0,2,4,1,At-Risk
+90,Laki-laki,Praha,26,25-34,9,79,628782.0,4,5,5,Champions
+3029,Perempuan,Bohemia Timur,68,65+,18,42,136184.0,2,2,2,New / Low Value
+1941,Perempuan,Moravia Selatan,52,45-54,18,22,409467.0,2,1,3,At-Risk
+1524,Perempuan,Bohemia Tengah,74,65+,8,35,100284.0,4,1,1,New / Low Value
+1190,Laki-laki,Bohemia Timur,45,45-54,15,49,344350.0,3,3,3,Loyal
+2866,Laki-laki,Bohemia Timur,45,45-54,17,48,464506.0,2,3,4,At-Risk
+1961,Laki-laki,Bohemia Tengah,65,65+,17,42,149034.0,2,2,2,New / Low Value
+1566,Laki-laki,Moravia Utara,37,35-44,14,84,427248.0,3,5,4,Loyal
+3440,Perempuan,Bohemia Barat,26,25-34,4,81,418816.0,5,5,3,Loyal
+191,Laki-laki,Bohemia Utara,57,55-64,8,39,1113280.0,4,2,5,New / Low Value
+1920,Perempuan,Bohemia Utara,50,45-54,4,44,238508.0,5,3,3,Loyal
+453,Perempuan,Moravia Utara,25,25-34,17,52,592806.0,2,4,4,At-Risk
+3713,Laki-laki,Bohemia Selatan,41,35-44,12,53,1271051.0,3,4,5,Loyal
+3731,Perempuan,Moravia Utara,51,45-54,13,39,69222.0,3,2,1,New / Low Value
+7824,Perempuan,Moravia Selatan,28,25-34,9,77,1111177.0,4,5,5,Champions
+1973,Perempuan,Moravia Utara,43,35-44,13,48,69786.0,3,3,1,Loyal
+1178,Perempuan,Bohemia Utara,24,18-24,18,52,529040.0,2,4,4,At-Risk
+199,Laki-laki,Moravia Utara,39,35-44,19,31,66642.0,2,1,1,New / Low Value
+1645,Perempuan,Bohemia Timur,57,55-64,20,48,387958.0,1,3,3,At-Risk
+1394,Laki-laki,Bohemia Utara,75,65+,11,46,135302.0,3,3,2,Loyal
+295,Laki-laki,Moravia Selatan,28,25-34,1,40,545308.0,5,2,4,New / Low Value
+385,Laki-laki,Bohemia Tengah,46,45-54,17,63,82362.0,2,5,1,At-Risk
+4254,Perempuan,Moravia Utara,23,18-24,3,26,177699.0,5,1,2,New / Low Value
+286,Laki-laki,Moravia Utara,39,35-44,17,43,599138.0,2,2,4,At-Risk
+3471,Perempuan,Moravia Selatan,58,55-64,9,60,545088.0,4,4,4,Champions
+1932,Perempuan,Bohemia Utara,55,55-64,3,35,347396.0,5,1,3,New / Low Value
+4330,Laki-laki,Bohemia Timur,22,18-24,6,61,1086766.0,4,4,5,Champions
+3813,Laki-laki,Praha,58,55-64,2,60,289245.0,5,4,3,Loyal
+3320,Perempuan,Praha,47,45-54,14,38,74676.0,3,2,1,New / Low Value
+386,Perempuan,Praha,51,45-54,7,48,457814.0,4,3,4,Loyal
+234,Perempuan,Moravia Utara,60,55-64,6,34,142048.0,4,1,2,New / Low Value
+3158,Laki-laki,Moravia Utara,56,55-64,15,35,76672.0,3,1,1,New / Low Value
+2864,Laki-laki,Moravia Selatan,40,35-44,17,73,390699.0,2,5,3,At-Risk
+2955,Laki-laki,Moravia Utara,65,65+,7,38,125700.0,4,2,2,New / Low Value
+1414,Laki-laki,Moravia Selatan,53,45-54,21,70,412640.0,1,5,3,At-Risk
+485,Perempuan,Bohemia Tengah,33,25-34,2,84,1123598.0,5,5,5,Champions
+3542,Perempuan,Bohemia Timur,41,35-44,9,35,78426.0,4,1,1,New / Low Value
+578,Laki-laki,Bohemia Barat,43,35-44,17,82,498238.0,2,5,4,At-Risk
+3306,Perempuan,Moravia Utara,48,45-54,19,51,312862.0,1,4,3,At-Risk
+1151,Perempuan,Bohemia Utara,45,45-54,18,52,619550.0,2,4,5,At-Risk
+3175,Perempuan,Bohemia Timur,65,65+,4,33,116710.0,5,1,1,New / Low Value
+760,Laki-laki,Praha,37,35-44,18,67,272713.0,2,5,3,At-Risk
+1220,Perempuan,Praha,67,65+,3,36,118208.0,5,1,1,New / Low Value
+2405,Perempuan,Moravia Selatan,52,45-54,7,47,348759.0,4,3,3,Loyal
+2604,Laki-laki,Moravia Utara,79,65+,21,38,148796.0,1,2,2,New / Low Value
+9236,Laki-laki,Bohemia Tengah,37,35-44,17,72,384338.0,2,5,3,At-Risk
+3422,Laki-laki,Bohemia Selatan,49,45-54,16,44,624163.0,2,3,5,At-Risk
+7454,Perempuan,Bohemia Tengah,42,35-44,19,51,107397.0,1,4,1,At-Risk
+7011,Laki-laki,Moravia Utara,51,45-54,6,60,1225400.0,4,4,5,Champions
+1698,Perempuan,Moravia Utara,48,45-54,17,59,505550.0,2,4,4,At-Risk
+205,Laki-laki,Praha,41,35-44,21,40,182148.0,1,2,2,New / Low Value
+1806,Laki-laki,Bohemia Utara,65,65+,12,40,129982.0,3,2,2,New / Low Value
+1322,Laki-laki,Bohemia Selatan,73,65+,5,47,112222.0,5,3,1,Loyal
+331,Perempuan,Moravia Selatan,64,55-64,10,42,166500.0,4,2,2,New / Low Value
+2335,Perempuan,Moravia Utara,52,45-54,11,76,367128.0,3,5,3,Loyal
+4255,Laki-laki,Moravia Utara,35,35-44,6,52,890889.0,4,4,5,Champions
+2280,Perempuan,Moravia Utara,23,18-24,23,50,453916.0,1,4,4,At-Risk
+1695,Laki-laki,Moravia Utara,27,25-34,11,72,1705631.0,3,5,5,Loyal
+122,Perempuan,Bohemia Barat,37,35-44,1,29,582326.0,5,1,4,New / Low Value
+2489,Laki-laki,Moravia Utara,67,65+,7,39,138900.0,4,2,2,New / Low Value
+1146,Perempuan,Moravia Utara,57,55-64,11,65,682058.0,3,5,5,Loyal
+4650,Laki-laki,Bohemia Tengah,18,18-24,4,70,297454.0,5,5,3,Loyal
+2690,Laki-laki,Moravia Selatan,67,65+,18,48,172178.0,2,3,2,At-Risk
+3884,Perempuan,Praha,49,45-54,1,38,215161.0,5,2,2,New / Low Value
+3061,Laki-laki,Moravia Utara,46,45-54,21,35,73990.0,1,1,1,New / Low Value
+6062,Laki-laki,Bohemia Barat,23,18-24,1,72,1031290.0,5,5,5,Champions
+3774,Perempuan,Moravia Utara,56,55-64,23,58,347392.0,1,4,3,At-Risk
+2185,Laki-laki,Moravia Utara,78,65+,17,43,137470.0,2,2,2,New / Low Value
+3511,Laki-laki,Moravia Utara,78,65+,17,41,130566.0,2,2,2,New / Low Value
+1585,Laki-laki,Bohemia Timur,23,18-24,15,20,124738.0,3,1,2,New / Low Value
+1575,Laki-laki,Praha,78,65+,4,35,118032.0,5,1,1,New / Low Value
+774,Laki-laki,Praha,17,<18,3,51,161847.0,5,4,2,Loyal
+3078,Perempuan,Praha,42,35-44,20,33,73340.0,1,1,1,New / Low Value
+4377,Laki-laki,Bohemia Barat,48,45-54,5,63,1607396.0,4,5,5,Champions
+3615,Laki-laki,Bohemia Timur,43,35-44,18,46,258076.0,2,3,3,At-Risk
+1363,Perempuan,Bohemia Tengah,32,25-34,10,81,625017.0,4,5,5,Champions
+473,Laki-laki,Moravia Utara,36,35-44,11,85,305962.0,3,5,3,Loyal
+3880,Perempuan,Bohemia Tengah,77,65+,5,45,164576.0,4,3,2,Loyal
+7894,Laki-laki,Bohemia Barat,29,25-34,1,73,718021.4,5,5,5,Champions
+1869,Perempuan,Praha,32,25-34,19,49,648826.0,1,3,5,At-Risk
+4119,Laki-laki,Moravia Utara,19,18-24,17,42,111462.0,2,2,1,New / Low Value
+2891,Laki-laki,Bohemia Timur,29,25-34,2,56,485228.0,5,4,4,Champions
+1234,Laki-laki,Bohemia Tengah,70,65+,2,35,150752.0,5,1,2,New / Low Value
+3291,Perempuan,Bohemia Timur,79,65+,6,42,138450.0,4,2,2,New / Low Value
+270,Perempuan,Bohemia Barat,31,25-34,3,48,618806.0,5,3,5,Loyal
+10663,Laki-laki,Bohemia Tengah,22,18-24,17,69,1126041.0,2,5,5,At-Risk
+538,Perempuan,Moravia Utara,63,55-64,8,35,98102.0,4,1,1,New / Low Value
+1828,Perempuan,Praha,26,25-34,16,94,1315847.0,2,5,5,At-Risk
+2924,Laki-laki,Moravia Selatan,63,55-64,18,35,277806.0,2,1,3,At-Risk
+2131,Laki-laki,Moravia Utara,80,65+,11,47,140728.0,3,3,2,Loyal
+1253,Perempuan,Bohemia Tengah,56,55-64,16,60,469734.0,2,4,4,At-Risk
+2960,Perempuan,Bohemia Selatan,52,45-54,11,35,338546.0,3,1,3,New / Low Value
+10940,Perempuan,Bohemia Timur,28,25-34,4,61,618396.0,5,4,5,Champions
+6686,Laki-laki,Moravia Selatan,40,35-44,5,43,761237.6,4,3,5,Loyal
+627,Perempuan,Moravia Selatan,51,45-54,9,47,566074.0,4,3,4,Loyal
+730,Laki-laki,Bohemia Tengah,38,35-44,28,55,1091688.0,1,4,5,At-Risk
+3243,Perempuan,Praha,70,65+,10,34,162658.0,3,1,2,New / Low Value
+3216,Laki-laki,Bohemia Tengah,40,35-44,8,47,443059.0,4,3,4,Loyal
+2982,Laki-laki,Bohemia Selatan,60,55-64,2,105,1273996.0,5,5,5,Champions
+446,Laki-laki,Bohemia Timur,63,55-64,16,43,609412.0,2,2,4,At-Risk
+2040,Perempuan,Moravia Utara,41,35-44,12,41,256933.0,3,2,3,New / Low Value
+520,Perempuan,Moravia Selatan,20,18-24,16,33,80010.0,2,1,1,New / Low Value
+368,Perempuan,Moravia Utara,28,25-34,13,73,219490.0,3,5,2,Loyal
+2671,Laki-laki,Praha,47,45-54,4,43,109720.0,5,3,1,Loyal
+1671,Perempuan,Bohemia Tengah,75,65+,18,52,163652.0,2,4,2,At-Risk
+759,Laki-laki,Bohemia Barat,23,18-24,3,52,114180.0,5,4,1,Loyal
+1470,Laki-laki,Bohemia Selatan,50,45-54,18,42,291922.0,2,2,3,At-Risk
+3214,Laki-laki,Moravia Utara,78,65+,8,32,97226.0,4,1,1,New / Low Value
+1880,Perempuan,Moravia Utara,20,18-24,13,49,142424.0,3,3,2,Loyal
+1080,Perempuan,Moravia Selatan,39,35-44,9,51,606377.0,4,4,4,Champions
+1239,Perempuan,Praha,67,65+,11,34,158734.0,3,1,2,New / Low Value
+2002,Perempuan,Praha,74,65+,23,36,140386.0,1,1,2,New / Low Value
+1189,Perempuan,Moravia Selatan,39,35-44,15,50,83382.0,3,3,1,Loyal
+2161,Perempuan,Bohemia Selatan,53,45-54,19,44,174683.0,1,3,2,At-Risk
+9883,Laki-laki,Praha,44,35-44,4,80,1286028.0,5,5,5,Champions
+11186,Perempuan,Bohemia Tengah,18,18-24,17,67,1089624.4,2,5,5,At-Risk
+3614,Perempuan,Bohemia Selatan,33,25-34,11,70,660070.0,3,5,5,Loyal
+3242,Perempuan,Bohemia Barat,40,35-44,2,59,278930.0,5,4,3,Loyal
+1812,Perempuan,Bohemia Barat,43,35-44,10,51,86932.0,4,4,1,Loyal
+4092,Laki-laki,Moravia Utara,55,55-64,26,33,299836.0,1,1,3,At-Risk
+4659,Perempuan,Moravia Selatan,40,35-44,11,44,877642.0,3,3,5,Loyal
+10036,Perempuan,Praha,58,55-64,45,17,61876.0,1,1,1,New / Low Value
+1650,Perempuan,Bohemia Utara,56,55-64,5,48,453295.0,5,3,4,Loyal
+1833,Laki-laki,Moravia Selatan,66,65+,18,32,132338.0,2,1,2,New / Low Value
+374,Perempuan,Bohemia Utara,49,45-54,1,41,579898.0,5,2,4,New / Low Value
+1209,Perempuan,Bohemia Barat,65,65+,4,35,122306.0,5,1,1,New / Low Value
+1324,Perempuan,Bohemia Timur,29,25-34,10,51,460141.0,4,4,4,Champions
+3502,Perempuan,Moravia Utara,37,35-44,12,44,562912.0,3,3,4,Loyal
+1556,Laki-laki,Moravia Selatan,72,65+,19,43,135424.0,1,2,2,New / Low Value
+7815,Laki-laki,Bohemia Selatan,53,45-54,1,70,399895.0,5,5,3,Loyal
+3867,Perempuan,Praha,54,45-54,8,49,369366.0,4,3,3,Loyal
+4102,Perempuan,Moravia Selatan,19,18-24,6,14,77287.0,4,1,1,New / Low Value
+2644,Perempuan,Praha,78,65+,8,51,115842.0,4,4,1,Loyal
+2420,Perempuan,Bohemia Utara,21,18-24,13,36,85976.0,3,2,1,New / Low Value
+2923,Laki-laki,Bohemia Timur,78,65+,8,40,108210.0,4,2,1,New / Low Value
+941,Laki-laki,Bohemia Tengah,46,45-54,3,34,145183.0,5,1,2,New / Low Value
+1876,Laki-laki,Praha,19,18-24,6,60,496971.0,4,4,4,Champions
+349,Laki-laki,Moravia Utara,61,55-64,19,52,223714.0,2,4,2,At-Risk
+2912,Laki-laki,Moravia Utara,49,45-54,1,71,1437202.0,5,5,5,Champions
+2208,Perempuan,Bohemia Tengah,58,55-64,9,37,76710.0,4,2,1,New / Low Value
+1160,Perempuan,Bohemia Utara,52,45-54,6,74,770766.0,4,5,5,Champions
+2343,Perempuan,Moravia Utara,18,18-24,22,54,332248.0,1,4,3,At-Risk
+3131,Perempuan,Bohemia Selatan,20,18-24,20,47,543888.0,1,3,4,At-Risk
+3444,Laki-laki,Moravia Selatan,43,35-44,9,39,482150.0,4,2,4,New / Low Value
+5263,Laki-laki,Moravia Selatan,22,18-24,18,62,358006.0,2,5,3,At-Risk
+5126,Perempuan,Moravia Selatan,50,45-54,19,56,233882.0,1,4,3,At-Risk
+4078,Laki-laki,Bohemia Utara,35,35-44,12,31,609468.0,3,1,4,New / Low Value
+1028,Laki-laki,Bohemia Barat,23,18-24,87,10,18200.0,1,1,1,New / Low Value
+1295,Perempuan,Bohemia Selatan,32,25-34,1,38,147950.0,5,2,2,New / Low Value
+2012,Laki-laki,Bohemia Tengah,64,55-64,6,44,180860.0,4,3,2,Loyal
+617,Laki-laki,Moravia Utara,57,55-64,20,50,713675.0,1,3,5,At-Risk
+2868,Perempuan,Praha,62,55-64,4,34,113322.0,5,1,1,New / Low Value
+1045,Perempuan,Bohemia Tengah,59,55-64,17,43,154856.0,2,2,2,New / Low Value
+2540,Perempuan,Moravia Selatan,16,<18,6,51,252857.0,4,4,3,Loyal
+2473,Laki-laki,Bohemia Selatan,46,45-54,20,50,68712.0,1,4,1,At-Risk
+1678,Perempuan,Praha,18,18-24,12,62,567468.0,3,5,4,Loyal
+3718,Perempuan,Moravia Selatan,32,25-34,6,49,109296.0,4,3,1,Loyal
+475,Laki-laki,Bohemia Tengah,74,65+,17,36,110988.0,2,1,1,New / Low Value
+10266,Laki-laki,Moravia Selatan,40,35-44,135,14,163906.0,1,1,2,New / Low Value
+3742,Perempuan,Moravia Selatan,78,65+,1,31,111916.0,5,1,1,New / Low Value
+4442,Laki-laki,Moravia Selatan,56,55-64,18,45,337186.0,2,3,3,At-Risk
+3872,Laki-laki,Bohemia Barat,57,55-64,21,93,429939.0,1,5,4,At-Risk
+15,Laki-laki,Moravia Utara,19,18-24,5,47,434470.0,5,3,4,Loyal
+3802,Laki-laki,Bohemia Timur,80,65+,18,44,128250.0,2,3,2,At-Risk
+8073,Perempuan,Bohemia Barat,53,45-54,17,82,1001307.0,2,5,5,At-Risk
+1333,Laki-laki,Bohemia Selatan,60,55-64,1,49,271114.0,5,3,3,Loyal
+1550,Laki-laki,Praha,24,18-24,18,44,202948.0,2,3,2,At-Risk
+3603,Perempuan,Bohemia Tengah,25,25-34,17,39,459606.0,2,2,4,At-Risk
+378,Laki-laki,Moravia Utara,37,35-44,18,118,1490588.4,2,5,5,At-Risk
+1507,Laki-laki,Bohemia Utara,61,55-64,2,48,545737.0,5,3,4,Loyal
+7520,Perempuan,Bohemia Tengah,38,35-44,17,28,438298.0,2,1,4,At-Risk
+2199,Perempuan,Praha,37,35-44,13,60,117920.0,3,4,1,Loyal
+1836,Laki-laki,Bohemia Timur,23,18-24,17,64,446884.0,2,5,4,At-Risk
+1407,Perempuan,Bohemia Selatan,52,45-54,5,93,1602554.7,5,5,5,Champions
+1936,Perempuan,Moravia Utara,21,18-24,17,37,73656.0,2,2,1,New / Low Value
+1565,Perempuan,Bohemia Utara,29,25-34,18,73,208526.0,2,5,2,At-Risk
+596,Laki-laki,Bohemia Barat,28,25-34,5,41,659637.0,5,2,5,New / Low Value
+3976,Perempuan,Moravia Utara,73,65+,3,47,133074.0,5,3,2,Loyal
+4156,Perempuan,Bohemia Timur,48,45-54,12,30,378891.0,3,1,3,New / Low Value
+1862,Perempuan,Bohemia Selatan,48,45-54,10,51,1014002.4,4,4,5,Champions
+3245,Perempuan,Bohemia Timur,62,55-64,21,41,161958.0,1,2,2,New / Low Value
+2997,Laki-laki,Bohemia Utara,43,35-44,19,48,89964.0,1,3,1,At-Risk
+3706,Perempuan,Bohemia Tengah,25,25-34,7,49,209586.0,4,3,2,Loyal
+516,Laki-laki,Bohemia Tengah,78,65+,10,44,166966.0,4,3,2,Loyal
+9188,Laki-laki,Bohemia Timur,62,55-64,2,66,328257.1,5,5,3,Loyal
+1976,Perempuan,Bohemia Barat,50,45-54,23,61,364438.0,1,4,3,At-Risk
+1274,Laki-laki,Moravia Selatan,19,18-24,8,64,1175113.0,4,5,5,Champions
+1684,Perempuan,Bohemia Utara,37,35-44,3,50,951335.0,5,3,5,Loyal
+2116,Perempuan,Moravia Utara,24,18-24,4,62,485096.6,5,5,4,Champions
+2057,Laki-laki,Praha,26,25-34,18,77,547926.0,2,5,4,At-Risk
+1176,Laki-laki,Bohemia Selatan,71,65+,21,32,108556.0,1,1,1,New / Low Value
+3187,Perempuan,Moravia Selatan,18,18-24,4,31,70054.0,5,1,1,New / Low Value
+4240,Laki-laki,Bohemia Timur,39,35-44,23,30,683518.0,1,1,5,At-Risk
+533,Perempuan,Bohemia Utara,36,35-44,21,46,205894.0,1,3,2,At-Risk
+413,Perempuan,Bohemia Selatan,63,55-64,19,34,122266.0,2,1,1,New / Low Value
+1105,Perempuan,Moravia Selatan,42,35-44,9,47,216114.0,4,3,2,Loyal
+7401,Laki-laki,Praha,53,45-54,13,62,547687.0,3,5,4,Loyal
+2393,Laki-laki,Bohemia Tengah,55,55-64,16,51,279165.0,2,4,3,At-Risk
+1393,Perempuan,Praha,51,45-54,8,40,235621.0,4,2,3,New / Low Value
+2792,Laki-laki,Praha,28,25-34,10,50,106496.0,3,4,1,Loyal
+3534,Laki-laki,Moravia Selatan,20,18-24,18,62,356746.0,2,5,3,At-Risk
+2773,Perempuan,Bohemia Utara,20,18-24,17,84,412118.0,2,5,3,At-Risk
+9140,Perempuan,Bohemia Utara,33,25-34,18,83,393435.0,2,5,3,At-Risk
+3608,Laki-laki,Moravia Utara,27,25-34,17,73,944653.0,2,5,5,At-Risk
+1061,Laki-laki,Bohemia Timur,22,18-24,18,33,159806.0,2,1,2,New / Low Value
+9504,Laki-laki,Bohemia Tengah,49,45-54,17,43,978817.0,2,3,5,At-Risk
+887,Perempuan,Praha,72,65+,12,31,111056.0,3,1,1,New / Low Value
+1537,Laki-laki,Moravia Selatan,46,45-54,10,31,293986.0,4,1,3,New / Low Value
+2299,Laki-laki,Praha,58,55-64,18,39,216828.0,2,2,2,New / Low Value
+454,Laki-laki,Bohemia Tengah,45,45-54,17,48,253067.0,2,3,3,At-Risk
+3637,Perempuan,Moravia Selatan,53,45-54,13,72,401572.0,3,5,3,Loyal
+3160,Laki-laki,Bohemia Barat,59,55-64,9,53,562806.0,4,4,4,Champions
+1543,Perempuan,Praha,18,18-24,13,43,175225.0,3,2,2,New / Low Value
+4937,Laki-laki,Bohemia Tengah,47,45-54,7,68,812768.0,4,5,5,Champions
+1110,Laki-laki,Moravia Selatan,35,35-44,3,49,356322.0,5,3,3,Loyal
+2278,Laki-laki,Praha,52,45-54,23,59,363168.0,1,4,3,At-Risk
+1598,Perempuan,Bohemia Selatan,43,35-44,2,80,1487733.0,5,5,5,Champions
+1090,Laki-laki,Moravia Utara,44,35-44,12,52,202238.0,3,4,2,Loyal
+1916,Perempuan,Moravia Utara,53,45-54,15,43,186480.0,3,2,2,New / Low Value
+3613,Laki-laki,Bohemia Timur,48,45-54,19,53,252482.0,1,4,3,At-Risk
+3297,Perempuan,Moravia Selatan,24,18-24,3,33,423666.0,5,1,4,New / Low Value
+3730,Laki-laki,Bohemia Selatan,74,65+,5,33,112732.0,4,1,1,New / Low Value
+4090,Perempuan,Moravia Utara,43,35-44,31,12,23300.0,1,1,1,New / Low Value
+3059,Laki-laki,Praha,30,25-34,17,73,596045.0,2,5,4,At-Risk
+2949,Laki-laki,Praha,67,65+,5,61,171582.0,4,4,2,Loyal
+2441,Laki-laki,Bohemia Timur,20,18-24,3,74,481228.0,5,5,4,Champions
+2954,Laki-laki,Praha,57,55-64,18,49,599034.0,2,3,4,At-Risk
+4981,Laki-laki,Moravia Selatan,25,25-34,19,58,618762.0,1,4,5,At-Risk
+3623,Laki-laki,Moravia Selatan,59,55-64,2,54,112626.0,5,4,1,Loyal
+678,Laki-laki,Bohemia Selatan,39,35-44,18,63,203172.0,2,5,2,At-Risk
+2915,Laki-laki,Moravia Selatan,35,35-44,21,50,1238576.0,1,4,5,At-Risk
+2075,Perempuan,Bohemia Utara,56,55-64,8,63,79380.0,4,5,1,Loyal
+1127,Laki-laki,Bohemia Barat,39,35-44,21,47,653610.0,1,3,5,At-Risk
+1040,Laki-laki,Bohemia Selatan,27,25-34,18,42,589536.0,2,2,4,At-Risk
+2302,Laki-laki,Bohemia Barat,47,45-54,4,57,329706.0,5,4,3,Loyal
+953,Perempuan,Bohemia Selatan,22,18-24,17,60,89396.0,2,4,1,At-Risk
+3704,Perempuan,Moravia Utara,76,65+,6,38,147326.0,4,2,2,New / Low Value
+347,Laki-laki,Moravia Selatan,51,45-54,10,55,861448.0,4,4,5,Champions
+6512,Laki-laki,Bohemia Utara,63,55-64,14,42,347232.0,3,2,3,New / Low Value
+1589,Laki-laki,Bohemia Utara,60,55-64,112,5,9000.0,1,1,1,New / Low Value
+2070,Perempuan,Moravia Utara,39,35-44,17,49,323658.0,2,3,3,At-Risk
+3881,Laki-laki,Bohemia Selatan,30,25-34,15,54,187678.0,3,4,2,Loyal
+241,Perempuan,Bohemia Selatan,40,35-44,2,71,121992.0,5,5,1,Loyal
+1251,Perempuan,Bohemia Utara,50,45-54,5,57,1021522.0,5,4,5,Champions
+2165,Laki-laki,Bohemia Timur,42,35-44,16,58,550718.6,2,4,4,At-Risk
+2869,Perempuan,Moravia Utara,64,55-64,11,44,138642.0,3,3,2,Loyal
+9731,Laki-laki,Moravia Selatan,27,25-34,20,62,496243.7,1,5,4,At-Risk
+3149,Laki-laki,Moravia Selatan,55,55-64,8,37,257346.0,4,2,3,New / Low Value
+3871,Perempuan,Bohemia Barat,72,65+,2,47,87068.0,5,3,1,Loyal
+7082,Perempuan,Moravia Selatan,53,45-54,3,93,356509.0,5,5,3,Loyal
+1221,Perempuan,Bohemia Timur,27,25-34,7,40,573594.0,4,2,4,New / Low Value
+795,Laki-laki,Bohemia Barat,61,55-64,23,48,153844.0,1,3,2,At-Risk
+545,Laki-laki,Moravia Selatan,42,35-44,19,44,277470.0,2,3,3,At-Risk
+3332,Laki-laki,Bohemia Selatan,31,25-34,6,38,198422.0,4,2,2,New / Low Value
+34,Laki-laki,Moravia Utara,63,55-64,4,58,832307.0,5,4,5,Champions
+2508,Perempuan,Bohemia Utara,66,65+,1,35,104138.0,5,1,1,New / Low Value
+2060,Laki-laki,Bohemia Tengah,54,45-54,20,46,399646.0,1,3,3,At-Risk
+2522,Laki-laki,Bohemia Utara,53,45-54,1,39,595318.0,5,2,4,New / Low Value
+5357,Laki-laki,Moravia Utara,54,45-54,10,38,256426.0,3,2,3,New / Low Value
+2584,Perempuan,Bohemia Timur,62,55-64,1,50,95518.0,5,4,1,Loyal
+5063,Perempuan,Bohemia Timur,40,35-44,22,21,142980.0,1,1,2,New / Low Value
+3935,Perempuan,Bohemia Barat,50,45-54,10,84,600714.0,3,5,4,Loyal
+784,Perempuan,Moravia Selatan,54,45-54,6,82,609712.0,4,5,4,Champions
+773,Laki-laki,Bohemia Selatan,39,35-44,1,61,322522.0,5,4,3,Loyal
+2709,Laki-laki,Bohemia Tengah,24,18-24,5,62,74682.0,4,5,1,Loyal
+5628,Perempuan,Moravia Selatan,50,45-54,19,45,352658.0,1,3,3,At-Risk
+3885,Laki-laki,Bohemia Timur,42,35-44,15,32,134092.0,3,1,2,New / Low Value
+2836,Laki-laki,Bohemia Timur,18,18-24,24,48,506948.0,1,3,4,At-Risk
+1165,Laki-laki,Bohemia Timur,62,55-64,4,40,337566.0,5,2,3,New / Low Value
+957,Perempuan,Moravia Utara,18,18-24,14,48,104070.0,3,3,1,Loyal
+3596,Perempuan,Moravia Selatan,21,18-24,10,39,491245.0,3,2,4,New / Low Value
+1187,Perempuan,Moravia Selatan,68,65+,14,46,167116.0,3,3,2,Loyal
+2457,Perempuan,Moravia Utara,37,35-44,17,39,155684.0,2,2,2,New / Low Value
+2899,Laki-laki,Bohemia Utara,46,45-54,19,49,588762.0,1,3,4,At-Risk
+825,Laki-laki,Bohemia Selatan,50,45-54,17,61,440377.0,2,4,4,At-Risk
+1549,Perempuan,Bohemia Selatan,54,45-54,11,51,364898.0,3,4,3,Loyal
+11111,Perempuan,Praha,35,35-44,2,79,1266086.0,5,5,5,Champions
+243,Laki-laki,Moravia Selatan,30,25-34,17,24,247419.0,2,1,3,At-Risk
+1994,Laki-laki,Bohemia Timur,41,35-44,18,80,913953.0,2,5,5,At-Risk
+7045,Laki-laki,Bohemia Timur,55,55-64,1,57,964351.6,5,4,5,Champions
+9897,Laki-laki,Praha,37,35-44,7,87,588633.0,4,5,4,Champions
+428,Laki-laki,Praha,66,65+,9,38,160742.0,4,2,2,New / Low Value
+181,Perempuan,Bohemia Selatan,21,18-24,16,48,294596.0,3,3,3,Loyal
+2068,Perempuan,Bohemia Selatan,46,45-54,17,62,99312.0,2,5,1,At-Risk
+10911,Laki-laki,Praha,44,35-44,6,66,645292.0,4,5,5,Champions
+3359,Laki-laki,Bohemia Tengah,20,18-24,17,45,99834.0,2,3,1,At-Risk
+1786,Laki-laki,Praha,57,55-64,7,49,492578.0,4,3,4,Loyal
+2206,Laki-laki,Bohemia Timur,62,55-64,8,46,239168.0,4,3,3,Loyal
+1501,Perempuan,Bohemia Timur,70,65+,18,38,135430.0,2,2,2,New / Low Value
+1078,Laki-laki,Praha,71,65+,19,40,161420.0,1,2,2,New / Low Value
+5196,Laki-laki,Bohemia Tengah,42,35-44,10,73,1238075.0,3,5,5,Loyal
+2932,Laki-laki,Moravia Utara,62,55-64,7,85,602882.0,4,5,4,Champions
+1877,Laki-laki,Moravia Utara,77,65+,5,57,144564.0,4,4,2,Loyal
+2257,Perempuan,Moravia Selatan,45,45-54,20,35,90688.0,1,1,1,New / Low Value
+2069,Perempuan,Moravia Utara,33,25-34,10,73,428876.0,3,5,4,Loyal
+1841,Laki-laki,Bohemia Utara,31,25-34,13,53,156006.0,3,4,2,Loyal
+2800,Perempuan,Bohemia Utara,56,55-64,1,53,521714.0,5,4,4,Champions
+713,Laki-laki,Moravia Selatan,68,65+,19,32,134472.0,2,1,2,New / Low Value
+1252,Perempuan,Bohemia Tengah,36,35-44,13,45,617201.4,3,3,5,Loyal
+1168,Perempuan,Bohemia Barat,50,45-54,8,80,253093.0,4,5,3,Loyal
+4258,Laki-laki,Bohemia Timur,31,25-34,53,10,36668.0,1,1,1,New / Low Value
+2377,Perempuan,Moravia Utara,65,65+,18,50,104530.0,2,4,1,At-Risk
+3536,Perempuan,Bohemia Barat,62,55-64,14,41,150924.0,3,2,2,New / Low Value
+45,Laki-laki,Moravia Selatan,21,18-24,1,33,102731.0,5,1,1,New / Low Value
+2094,Laki-laki,Moravia Utara,41,35-44,16,39,86232.0,2,2,1,New / Low Value
+2422,Laki-laki,Bohemia Barat,64,55-64,9,42,139356.0,4,2,2,New / Low Value
+3049,Perempuan,Moravia Selatan,36,35-44,7,48,104206.0,4,3,1,Loyal
+3728,Laki-laki,Bohemia Tengah,27,25-34,7,34,290443.0,4,1,3,New / Low Value
+2597,Perempuan,Bohemia Barat,25,25-34,5,62,535582.0,4,5,4,Champions
+3451,Perempuan,Bohemia Timur,20,18-24,19,36,466561.0,1,2,4,At-Risk
+7795,Laki-laki,Moravia Selatan,53,45-54,19,71,1453796.0,1,5,5,At-Risk
+1715,Laki-laki,Moravia Selatan,35,35-44,18,33,376229.0,2,1,3,At-Risk
+3688,Perempuan,Moravia Utara,56,55-64,11,39,407654.0,3,2,3,New / Low Value
+267,Laki-laki,Bohemia Utara,65,65+,21,36,118152.0,1,1,1,New / Low Value
+934,Perempuan,Bohemia Tengah,64,55-64,14,26,117408.0,3,1,1,New / Low Value
+2081,Laki-laki,Bohemia Utara,39,35-44,20,49,109670.0,1,3,1,At-Risk
+10436,Laki-laki,Moravia Selatan,59,55-64,3,50,189580.0,5,4,2,Loyal
+3927,Perempuan,Moravia Selatan,55,55-64,20,59,191829.0,1,4,2,At-Risk
+1339,Perempuan,Moravia Utara,46,45-54,9,35,691010.0,4,1,5,New / Low Value
+3947,Perempuan,Moravia Utara,27,25-34,17,59,545455.0,2,4,4,At-Risk
+924,Laki-laki,Bohemia Tengah,22,18-24,6,41,77412.0,4,2,1,New / Low Value
+3459,Perempuan,Moravia Utara,34,25-34,13,35,458014.0,3,1,4,New / Low Value
+342,Perempuan,Moravia Selatan,28,25-34,21,38,86340.0,1,2,1,New / Low Value
+2444,Perempuan,Moravia Utara,48,45-54,4,46,779160.0,5,3,5,Loyal
+3035,Laki-laki,Bohemia Selatan,27,25-34,6,69,1220036.0,4,5,5,Champions
+2812,Perempuan,Bohemia Selatan,21,18-24,17,37,601262.0,2,2,4,At-Risk
+846,Perempuan,Moravia Utara,21,18-24,8,67,1254093.5,4,5,5,Champions
+2414,Laki-laki,Praha,26,25-34,5,43,66230.0,4,3,1,Loyal
+8926,Perempuan,Praha,26,25-34,5,99,503686.0,4,5,4,Champions
+1437,Perempuan,Bohemia Timur,29,25-34,16,69,75168.0,2,5,1,At-Risk
+2901,Perempuan,Praha,37,35-44,19,43,231838.0,1,3,3,At-Risk
+1387,Perempuan,Moravia Utara,56,55-64,9,11,21000.0,4,1,1,New / Low Value
+1493,Laki-laki,Bohemia Utara,79,65+,18,48,120438.0,2,3,1,At-Risk
+1991,Perempuan,Praha,44,35-44,5,73,526066.0,4,5,4,Champions
+650,Laki-laki,Bohemia Tengah,74,65+,5,48,170542.0,5,3,2,Loyal
+2305,Perempuan,Praha,47,45-54,23,24,90404.0,1,1,1,New / Low Value
+1967,Laki-laki,Bohemia Barat,43,35-44,7,75,1410934.0,4,5,5,Champions
+2743,Laki-laki,Bohemia Timur,44,35-44,17,72,544310.0,2,5,4,At-Risk
+2806,Perempuan,Moravia Selatan,26,25-34,10,44,253200.0,3,3,3,Loyal
+345,Laki-laki,Bohemia Tengah,52,45-54,16,49,412030.0,2,3,3,At-Risk
+3776,Perempuan,Praha,53,45-54,13,61,606604.0,3,4,4,Loyal
+554,Perempuan,Bohemia Barat,17,<18,8,51,221116.0,4,4,2,Loyal
+1050,Perempuan,Moravia Selatan,53,45-54,19,48,612098.0,1,3,4,At-Risk
+107,Perempuan,Moravia Selatan,51,45-54,5,72,192584.0,5,5,2,Loyal
+1359,Laki-laki,Bohemia Tengah,32,25-34,25,12,32700.0,1,1,1,New / Low Value
+7274,Perempuan,Bohemia Tengah,45,45-54,1,53,549462.0,5,4,4,Champions
+3337,Laki-laki,Moravia Selatan,61,55-64,2,73,1560970.0,5,5,5,Champions
+2233,Laki-laki,Bohemia Timur,74,65+,16,30,116632.0,2,1,1,New / Low Value
+2531,Laki-laki,Bohemia Timur,67,65+,11,46,142186.0,3,3,2,Loyal
+3917,Perempuan,Praha,57,55-64,18,82,530244.0,2,5,4,At-Risk
+3985,Perempuan,Praha,63,55-64,2,34,93038.0,5,1,1,New / Low Value
+8153,Laki-laki,Bohemia Tengah,24,18-24,2,55,1245686.0,5,4,5,Champions
+693,Laki-laki,Bohemia Tengah,50,45-54,19,39,463446.0,2,2,4,At-Risk
+521,Laki-laki,Bohemia Tengah,18,18-24,6,86,1749008.0,4,5,5,Champions
+2562,Laki-laki,Bohemia Utara,32,25-34,9,39,78786.0,4,2,1,New / Low Value
+372,Perempuan,Moravia Selatan,45,45-54,17,56,567004.0,2,4,4,At-Risk
+2855,Laki-laki,Bohemia Barat,70,65+,9,31,93346.0,4,1,1,New / Low Value
+1412,Perempuan,Moravia Selatan,36,35-44,20,66,357959.0,1,5,3,At-Risk
+3680,Laki-laki,Bohemia Barat,78,65+,23,50,141640.0,1,4,2,At-Risk
+3406,Perempuan,Moravia Selatan,80,65+,13,33,132308.0,3,1,2,New / Low Value
+528,Perempuan,Bohemia Selatan,71,65+,20,33,108238.0,1,1,1,New / Low Value
+9159,Laki-laki,Moravia Selatan,29,25-34,19,95,432637.0,1,5,4,At-Risk
+852,Laki-laki,Moravia Selatan,19,18-24,5,36,64734.0,5,1,1,New / Low Value
+9337,Perempuan,Bohemia Barat,39,35-44,20,43,399726.0,1,3,3,At-Risk
+2650,Perempuan,Moravia Utara,20,18-24,17,50,443036.0,2,4,4,At-Risk
+3424,Laki-laki,Moravia Utara,29,25-34,16,88,1075121.0,2,5,5,At-Risk
+6609,Laki-laki,Bohemia Selatan,22,18-24,10,67,916490.0,3,5,5,Loyal
+1260,Laki-laki,Bohemia Tengah,19,18-24,6,51,350433.0,4,4,3,Loyal
+4447,Laki-laki,Moravia Selatan,34,25-34,3,49,611312.0,5,3,4,Loyal
+633,Perempuan,Moravia Selatan,62,55-64,18,37,118146.0,2,2,1,New / Low Value
+3701,Laki-laki,Moravia Utara,75,65+,9,38,144122.0,4,2,2,New / Low Value
+7559,Perempuan,Moravia Selatan,25,25-34,3,59,200438.0,5,4,2,Loyal
+5572,Laki-laki,Bohemia Selatan,41,35-44,9,53,590398.0,4,4,4,Champions
+7857,Perempuan,Moravia Utara,21,18-24,14,88,989122.0,3,5,5,Loyal
+3225,Laki-laki,Praha,55,55-64,10,49,534794.0,3,3,4,Loyal
+1824,Laki-laki,Bohemia Timur,26,25-34,7,61,611552.0,4,4,4,Champions
+7819,Laki-laki,Bohemia Utara,50,45-54,16,84,234886.0,2,5,3,At-Risk
+108,Laki-laki,Moravia Selatan,56,55-64,6,43,409455.0,4,2,3,New / Low Value
+13,Laki-laki,Moravia Utara,64,55-64,12,43,173570.0,3,2,2,New / Low Value
+2902,Perempuan,Bohemia Utara,52,45-54,6,58,525950.0,4,4,4,Champions
+1588,Laki-laki,Moravia Utara,60,55-64,14,37,96666.0,3,2,1,New / Low Value
+1047,Perempuan,Bohemia Timur,43,35-44,17,36,158525.0,2,1,2,New / Low Value
+185,Laki-laki,Bohemia Utara,62,55-64,20,48,482314.0,1,3,4,At-Risk
+6472,Perempuan,Moravia Selatan,22,18-24,1,59,1007300.0,5,4,5,Champions
+1607,Perempuan,Moravia Utara,59,55-64,17,43,615878.0,2,2,5,At-Risk
+2802,Perempuan,Praha,58,55-64,6,52,121672.0,4,4,1,Loyal
+1656,Laki-laki,Bohemia Timur,58,55-64,1,61,630285.6,5,4,5,Champions
+230,Laki-laki,Praha,41,35-44,17,72,488769.0,2,5,4,At-Risk
+7721,Perempuan,Bohemia Tengah,51,45-54,19,51,603223.1,1,4,4,At-Risk
+1946,Perempuan,Bohemia Timur,45,45-54,10,42,488177.0,3,2,4,New / Low Value
+2572,Perempuan,Moravia Selatan,25,25-34,12,58,1243947.0,3,4,5,Loyal
+1679,Perempuan,Moravia Utara,29,25-34,1,47,344763.0,5,3,3,Loyal
+729,Perempuan,Bohemia Selatan,46,45-54,4,62,71446.0,5,5,1,Loyal
+595,Perempuan,Bohemia Selatan,18,18-24,7,67,1170948.0,4,5,5,Champions
+2214,Perempuan,Bohemia Timur,27,25-34,2,38,340171.0,5,2,3,New / Low Value
+1740,Perempuan,Moravia Selatan,74,65+,21,35,99466.0,1,1,1,New / Low Value
+2619,Laki-laki,Bohemia Selatan,47,45-54,19,39,294438.0,1,2,3,At-Risk
+1996,Perempuan,Bohemia Tengah,21,18-24,17,40,629205.0,2,2,5,At-Risk
+1986,Laki-laki,Bohemia Timur,37,35-44,12,45,299100.0,3,3,3,Loyal
+1362,Laki-laki,Praha,45,45-54,7,32,587096.0,4,1,4,New / Low Value
+2844,Laki-laki,Bohemia Timur,56,55-64,7,36,545793.0,4,2,4,New / Low Value
+1013,Laki-laki,Moravia Selatan,61,55-64,6,33,67566.0,4,1,1,New / Low Value
+3431,Laki-laki,Moravia Selatan,26,25-34,20,49,549037.0,1,3,4,At-Risk
+3362,Laki-laki,Moravia Utara,56,55-64,25,49,312574.0,1,3,3,At-Risk
+10005,Laki-laki,Moravia Selatan,20,18-24,12,49,901086.0,3,3,5,Loyal
+2122,Perempuan,Moravia Utara,35,35-44,3,48,631588.0,5,3,5,Loyal
+2009,Laki-laki,Bohemia Selatan,63,55-64,11,55,603994.0,3,4,4,Loyal
+1885,Laki-laki,Bohemia Timur,19,18-24,13,51,243620.0,3,4,3,Loyal
+3093,Laki-laki,Bohemia Selatan,62,55-64,21,45,547816.0,1,3,4,At-Risk
+648,Laki-laki,Bohemia Tengah,58,55-64,1,54,717228.0,5,4,5,Champions
+604,Perempuan,Bohemia Tengah,41,35-44,18,38,232556.0,2,2,3,At-Risk
+1486,Perempuan,Moravia Selatan,55,55-64,17,68,609206.0,2,5,4,At-Risk
+686,Laki-laki,Bohemia Utara,42,35-44,7,61,264629.0,4,4,3,Loyal
+4342,Perempuan,Moravia Utara,50,45-54,2,77,1153783.0,5,5,5,Champions
+166,Perempuan,Bohemia Selatan,68,65+,17,34,114630.0,2,1,1,New / Low Value
+875,Laki-laki,Moravia Selatan,74,65+,3,36,146938.0,5,1,2,New / Low Value
+933,Laki-laki,Bohemia Selatan,70,65+,2,44,156674.0,5,3,2,Loyal
+2668,Laki-laki,Bohemia Selatan,21,18-24,20,46,399046.0,1,3,3,At-Risk
+7418,Perempuan,Bohemia Selatan,59,55-64,14,39,368006.0,3,2,3,New / Low Value
+2603,Perempuan,Bohemia Tengah,73,65+,23,38,127362.0,1,2,2,New / Low Value
+2007,Laki-laki,Bohemia Timur,62,55-64,3,60,1189973.0,5,4,5,Champions
+1901,Perempuan,Bohemia Selatan,22,18-24,15,50,473062.0,3,3,4,Loyal
+860,Perempuan,Praha,33,25-34,19,43,341897.0,1,2,3,At-Risk
+3547,Laki-laki,Moravia Selatan,67,65+,10,31,93970.0,3,1,1,New / Low Value
+1212,Perempuan,Moravia Utara,62,55-64,4,34,160692.0,5,1,2,New / Low Value
+2764,Laki-laki,Moravia Selatan,46,45-54,19,60,396174.0,1,4,3,At-Risk
+309,Perempuan,Bohemia Selatan,25,25-34,12,49,501743.0,3,3,4,Loyal
+2808,Perempuan,Praha,23,18-24,17,23,154755.0,2,1,2,New / Low Value
+103,Laki-laki,Bohemia Timur,31,25-34,18,57,965012.2,2,4,5,At-Risk
+3097,Laki-laki,Moravia Selatan,23,18-24,22,50,118929.0,1,4,1,At-Risk
+1794,Perempuan,Moravia Utara,46,45-54,17,76,212816.0,2,5,2,At-Risk
+11382,Perempuan,Moravia Utara,45,45-54,6,41,791839.0,4,2,5,New / Low Value
+256,Perempuan,Bohemia Utara,29,25-34,7,33,504080.0,4,1,4,New / Low Value
+1668,Laki-laki,Moravia Selatan,64,55-64,5,32,124096.0,5,1,2,New / Low Value
+2845,Laki-laki,Moravia Selatan,31,25-34,7,45,562762.0,4,3,4,Loyal
+1716,Perempuan,Bohemia Timur,26,25-34,18,48,377088.0,2,3,3,At-Risk
+10670,Perempuan,Moravia Selatan,20,18-24,2,50,894712.0,5,4,5,Champions
+3647,Laki-laki,Moravia Utara,40,35-44,2,44,267696.0,5,3,3,Loyal
+1247,Perempuan,Bohemia Barat,27,25-34,4,73,1183139.0,5,5,5,Champions
+2347,Perempuan,Bohemia Utara,79,65+,13,46,172320.0,3,3,2,Loyal
+371,Laki-laki,Bohemia Tengah,19,18-24,4,35,91737.0,5,1,1,New / Low Value
+800,Perempuan,Bohemia Tengah,36,35-44,4,47,131824.0,5,3,2,Loyal
+2913,Perempuan,Bohemia Tengah,70,65+,2,48,106932.0,5,3,1,Loyal
+305,Laki-laki,Bohemia Utara,66,65+,17,33,105456.0,2,1,1,New / Low Value
+2875,Laki-laki,Bohemia Selatan,41,35-44,23,38,430302.0,1,2,4,At-Risk
+2427,Perempuan,Moravia Utara,58,55-64,19,63,339542.0,1,5,3,At-Risk
+8260,Laki-laki,Bohemia Barat,22,18-24,8,62,1452745.0,4,5,5,Champions
+489,Perempuan,Bohemia Selatan,38,35-44,23,40,400250.0,1,2,3,At-Risk
+3283,Laki-laki,Moravia Utara,60,55-64,6,34,479210.0,4,1,4,New / Low Value
+3329,Laki-laki,Bohemia Tengah,34,25-34,3,62,501229.0,5,5,4,Champions
+3792,Perempuan,Bohemia Tengah,62,55-64,11,34,124760.0,3,1,2,New / Low Value
+1810,Perempuan,Bohemia Timur,37,35-44,5,47,484514.0,5,3,4,Loyal
+3866,Perempuan,Moravia Selatan,23,18-24,17,6,47504.0,2,1,1,New / Low Value
+1094,Perempuan,Bohemia Utara,63,55-64,17,55,152476.0,2,4,2,At-Risk
+31,Laki-laki,Moravia Utara,30,25-34,49,34,741359.0,1,1,5,At-Risk
+1122,Laki-laki,Bohemia Tengah,44,35-44,7,24,250492.0,4,1,3,New / Low Value
+1536,Perempuan,Bohemia Utara,21,18-24,19,49,691599.0,1,3,5,At-Risk
+3275,Laki-laki,Moravia Utara,56,55-64,13,52,183512.0,3,4,2,Loyal
+1337,Perempuan,Bohemia Barat,19,18-24,20,50,208816.0,1,3,2,At-Risk
+922,Laki-laki,Moravia Selatan,19,18-24,7,73,159844.0,4,5,2,Loyal
+2830,Laki-laki,Bohemia Selatan,51,45-54,13,62,391442.0,3,5,3,Loyal
+188,Perempuan,Moravia Selatan,42,35-44,18,50,482502.0,2,3,4,At-Risk
+2656,Perempuan,Praha,77,65+,18,52,119196.0,2,4,1,At-Risk
+926,Perempuan,Bohemia Utara,78,65+,15,38,109424.0,3,2,1,New / Low Value
+3532,Perempuan,Moravia Utara,26,25-34,19,36,326742.0,1,2,3,At-Risk
+3911,Laki-laki,Bohemia Utara,54,45-54,21,24,53158.0,1,1,1,New / Low Value
+10079,Perempuan,Moravia Selatan,28,25-34,19,53,886337.6,1,4,5,At-Risk
+1997,Laki-laki,Moravia Utara,71,65+,13,55,179084.0,3,4,2,Loyal
+1351,Perempuan,Bohemia Utara,44,35-44,8,33,74206.0,4,1,1,New / Low Value
+3856,Perempuan,Bohemia Timur,70,65+,1,41,122336.0,5,2,1,New / Low Value
+2447,Perempuan,Bohemia Utara,39,35-44,9,47,311834.0,4,3,3,Loyal
+78,Perempuan,Moravia Utara,32,25-34,1,47,442482.0,5,3,4,Loyal
+468,Perempuan,Bohemia Timur,23,18-24,8,58,592368.0,4,4,4,Champions
+1797,Perempuan,Bohemia Barat,56,55-64,7,52,394215.0,4,4,3,Loyal
+3595,Laki-laki,Bohemia Barat,54,45-54,5,44,307015.0,4,3,3,Loyal
+1832,Perempuan,Moravia Utara,55,55-64,18,87,563070.0,2,5,4,At-Risk
+3902,Laki-laki,Praha,43,35-44,5,56,264710.0,4,4,3,Loyal
+32,Perempuan,Bohemia Tengah,41,35-44,5,34,406024.0,5,1,3,New / Low Value
+3841,Perempuan,Bohemia Tengah,65,65+,21,50,109970.0,1,4,1,At-Risk
+1506,Perempuan,Bohemia Timur,24,18-24,19,29,170478.0,1,1,2,New / Low Value
+3383,Perempuan,Bohemia Barat,16,<18,6,54,136910.0,4,4,2,Loyal
+4626,Perempuan,Bohemia Tengah,28,25-34,14,51,1146174.2,3,4,5,Loyal
+55,Laki-laki,Bohemia Selatan,72,65+,11,34,108100.0,3,1,1,New / Low Value
+422,Laki-laki,Moravia Selatan,27,25-34,1,35,622271.0,5,1,5,New / Low Value
+2167,Perempuan,Bohemia Selatan,33,25-34,3,55,635248.0,5,4,5,Champions
+10365,Perempuan,Bohemia Barat,49,45-54,15,132,1705266.0,3,5,5,Loyal
+458,Laki-laki,Bohemia Tengah,37,35-44,7,47,434008.0,4,3,4,Loyal
+1619,Laki-laki,Bohemia Utara,53,45-54,1,50,179090.0,5,3,2,Loyal
+3147,Perempuan,Moravia Selatan,31,25-34,1,83,321330.0,5,5,3,Loyal
+958,Laki-laki,Moravia Utara,74,65+,11,44,172432.0,3,3,2,Loyal
+3675,Laki-laki,Moravia Selatan,53,45-54,1,57,1229391.0,5,4,5,Champions
+3075,Laki-laki,Moravia Utara,73,65+,17,45,121714.0,2,3,1,At-Risk
+592,Laki-laki,Bohemia Barat,73,65+,6,53,134372.0,4,4,2,Loyal
+3220,Laki-laki,Bohemia Barat,57,55-64,12,38,536163.0,3,2,4,New / Low Value
+5194,Laki-laki,Praha,56,55-64,14,58,526952.0,3,4,4,Loyal
+2911,Perempuan,Bohemia Utara,43,35-44,18,66,297460.0,2,5,3,At-Risk
+27,Perempuan,Moravia Utara,50,45-54,23,44,215998.0,1,3,2,At-Risk
+2795,Perempuan,Bohemia Tengah,53,45-54,11,71,504533.0,3,5,4,Loyal
+938,Perempuan,Moravia Utara,58,55-64,8,43,139570.0,4,2,2,New / Low Value
+1815,Laki-laki,Moravia Selatan,45,45-54,19,59,458404.0,1,4,4,At-Risk
+1831,Perempuan,Praha,64,55-64,8,46,155874.0,4,3,2,Loyal
+227,Perempuan,Bohemia Barat,26,25-34,19,46,1109780.0,2,3,5,At-Risk
+949,Perempuan,Moravia Selatan,30,25-34,6,39,359046.0,4,2,3,New / Low Value
+6434,Perempuan,Praha,40,35-44,2,54,788390.0,5,4,5,Champions
+4462,Laki-laki,Moravia Utara,63,55-64,7,62,1244733.9,4,5,5,Champions
+2747,Perempuan,Praha,51,45-54,3,29,134812.0,5,1,2,New / Low Value
+194,Perempuan,Bohemia Timur,55,55-64,19,47,121402.0,2,3,1,At-Risk
+1587,Perempuan,Praha,40,35-44,12,27,373409.0,3,1,3,New / Low Value
+338,Perempuan,Bohemia Timur,26,25-34,15,37,83310.0,3,2,1,New / Low Value
+1939,Perempuan,Bohemia Tengah,50,45-54,10,73,1309351.0,4,5,5,Champions
+1288,Perempuan,Bohemia Tengah,71,65+,2,39,139104.0,5,2,2,New / Low Value
+1327,Laki-laki,Moravia Selatan,16,<18,13,34,91222.0,3,1,1,New / Low Value
+4347,Laki-laki,Praha,21,18-24,10,29,164926.0,3,1,2,New / Low Value
+1499,Perempuan,Bohemia Timur,45,45-54,5,53,252492.0,5,4,3,Loyal
+47,Perempuan,Bohemia Timur,50,45-54,5,77,871273.0,5,5,5,Champions
+1100,Perempuan,Bohemia Utara,21,18-24,18,55,75656.0,2,4,1,At-Risk
+3612,Laki-laki,Moravia Utara,56,55-64,6,74,384862.0,4,5,3,Loyal
+1822,Perempuan,Bohemia Barat,71,65+,19,39,128562.0,1,2,2,New / Low Value
+1481,Perempuan,Bohemia Selatan,58,55-64,18,41,79566.0,2,2,1,New / Low Value
+844,Laki-laki,Moravia Selatan,53,45-54,9,57,1195731.0,4,4,5,Champions
+4276,Perempuan,Bohemia Timur,23,18-24,10,64,1570098.0,3,5,5,Loyal
+2476,Perempuan,Bohemia Utara,60,55-64,15,30,105720.0,3,1,1,New / Low Value
+1865,Laki-laki,Praha,64,55-64,26,46,166662.0,1,3,2,At-Risk
+272,Laki-laki,Bohemia Tengah,34,25-34,23,42,505782.0,1,2,4,At-Risk
+1228,Perempuan,Moravia Selatan,65,65+,11,40,129302.0,3,2,2,New / Low Value
+2614,Perempuan,Bohemia Timur,25,25-34,19,31,75712.0,1,1,1,New / Low Value
+683,Laki-laki,Moravia Utara,40,35-44,1,42,594375.0,5,2,4,New / Low Value
+2487,Perempuan,Bohemia Timur,43,35-44,19,84,162554.0,1,5,2,At-Risk
+2361,Perempuan,Bohemia Barat,42,35-44,5,42,203912.0,4,2,2,New / Low Value
+3099,Perempuan,Moravia Utara,68,65+,3,42,149038.0,5,2,2,New / Low Value
+3209,Perempuan,Bohemia Timur,51,45-54,5,37,413926.0,4,2,3,New / Low Value
+3828,Perempuan,Bohemia Timur,38,35-44,11,32,66612.0,3,1,1,New / Low Value
+3091,Perempuan,Bohemia Tengah,42,35-44,1,60,409092.0,5,4,3,Loyal
+1238,Laki-laki,Praha,76,65+,20,40,136964.0,1,2,2,New / Low Value
+1912,Laki-laki,Moravia Selatan,70,65+,19,37,137180.0,1,2,2,New / Low Value
+7890,Perempuan,Bohemia Barat,47,45-54,19,56,270426.0,1,4,3,At-Risk
+279,Perempuan,Bohemia Utara,34,25-34,5,48,68352.0,5,3,1,Loyal
+3819,Perempuan,Moravia Utara,52,45-54,5,43,285174.0,4,3,3,Loyal
+59,Laki-laki,Bohemia Timur,52,45-54,2,61,369358.0,5,4,3,Loyal
+6453,Laki-laki,Bohemia Utara,47,45-54,1,79,150773.0,5,5,2,Loyal
+2790,Laki-laki,Praha,46,45-54,7,51,497498.0,4,4,4,Champions
+1293,Perempuan,Bohemia Utara,51,45-54,16,47,589652.0,2,3,4,At-Risk
+3811,Perempuan,Praha,43,35-44,25,52,109216.0,1,4,1,At-Risk
+1600,Laki-laki,Praha,73,65+,17,31,146602.0,2,1,2,New / Low Value
+10022,Perempuan,Praha,54,45-54,19,72,725017.4,1,5,5,At-Risk
+719,Laki-laki,Bohemia Barat,46,45-54,1,50,104376.0,5,3,1,Loyal
+1733,Perempuan,Bohemia Selatan,54,45-54,21,45,648725.0,1,3,5,At-Risk
+2580,Perempuan,Moravia Selatan,27,25-34,4,61,353486.0,5,4,3,Loyal
+2442,Laki-laki,Bohemia Selatan,55,55-64,17,45,72444.0,2,3,1,At-Risk
+302,Perempuan,Bohemia Tengah,68,65+,13,45,161048.0,3,3,2,Loyal
+2351,Laki-laki,Moravia Utara,40,35-44,22,46,516717.0,1,3,4,At-Risk
+2005,Perempuan,Bohemia Selatan,55,55-64,17,73,119022.0,2,5,1,At-Risk
+1250,Perempuan,Moravia Selatan,56,55-64,18,59,589647.4,2,4,4,At-Risk
+2353,Laki-laki,Bohemia Timur,36,35-44,17,60,405438.0,2,4,3,At-Risk
+11317,Laki-laki,Bohemia Timur,23,18-24,9,90,1452754.8,4,5,5,Champions
+1509,Perempuan,Bohemia Timur,56,55-64,7,54,368540.0,4,4,3,Loyal
+776,Perempuan,Moravia Selatan,47,45-54,13,73,501184.0,3,5,4,Loyal
+1256,Perempuan,Bohemia Utara,52,45-54,14,61,395802.0,3,4,3,Loyal
+3855,Laki-laki,Bohemia Utara,34,25-34,7,73,588926.0,4,5,4,Champions
+3486,Perempuan,Moravia Selatan,73,65+,11,35,93996.0,3,1,1,New / Low Value
+2380,Laki-laki,Bohemia Timur,62,55-64,15,44,207498.0,3,3,2,Loyal
+4086,Laki-laki,Moravia Selatan,36,35-44,8,39,1047185.0,4,2,5,New / Low Value
+1125,Laki-laki,Praha,39,35-44,6,96,1404636.0,4,5,5,Champions
+1818,Perempuan,Moravia Selatan,52,45-54,4,32,453750.0,5,1,4,New / Low Value
+2039,Perempuan,Bohemia Timur,16,<18,26,27,141664.0,1,1,2,New / Low Value
+5164,Laki-laki,Bohemia Tengah,58,55-64,17,44,175817.0,2,3,2,At-Risk
+10711,Laki-laki,Bohemia Utara,60,55-64,18,88,565228.0,2,5,4,At-Risk
+1700,Laki-laki,Moravia Selatan,20,18-24,21,46,577158.0,1,3,4,At-Risk
+3339,Perempuan,Praha,32,25-34,4,49,205480.0,5,3,2,Loyal
+2873,Perempuan,Moravia Utara,52,45-54,21,88,426308.0,1,5,4,At-Risk
+524,Laki-laki,Moravia Selatan,46,45-54,15,37,453958.0,3,2,4,New / Low Value
+3913,Laki-laki,Bohemia Barat,61,55-64,19,47,367906.0,1,3,3,At-Risk
+1581,Perempuan,Bohemia Utara,56,55-64,17,47,316978.0,2,3,3,At-Risk
+2196,Laki-laki,Bohemia Tengah,65,65+,10,46,146020.0,3,3,2,Loyal
+1891,Perempuan,Bohemia Utara,46,45-54,13,73,115930.0,3,5,1,Loyal
+1517,Perempuan,Bohemia Tengah,62,55-64,22,38,116210.0,1,2,1,New / Low Value
+4158,Perempuan,Bohemia Barat,26,25-34,19,39,714966.0,1,2,5,At-Risk
+1073,Laki-laki,Moravia Utara,26,25-34,6,50,284801.0,4,3,3,Loyal
+1809,Perempuan,Praha,42,35-44,15,72,581542.0,3,5,4,Loyal
+10105,Laki-laki,Moravia Selatan,33,25-34,1,80,1391634.0,5,5,5,Champions
+2575,Perempuan,Moravia Utara,70,65+,10,59,159462.0,3,4,2,Loyal
+10807,Laki-laki,Bohemia Utara,63,55-64,4,49,861899.0,5,3,5,Loyal
+701,Laki-laki,Moravia Utara,17,<18,13,42,184942.0,3,2,2,New / Low Value
+3346,Perempuan,Praha,54,45-54,10,64,626478.0,3,5,5,Loyal
+3953,Perempuan,Praha,38,35-44,2,57,886070.3,5,4,5,Champions
+1068,Laki-laki,Bohemia Timur,62,55-64,8,74,400663.5,4,5,3,Loyal
+1514,Laki-laki,Bohemia Tengah,71,65+,20,50,150502.0,1,3,2,At-Risk
+3651,Laki-laki,Bohemia Barat,69,65+,10,37,124968.0,3,2,2,New / Low Value
+1439,Perempuan,Bohemia Tengah,39,35-44,10,32,70430.0,4,1,1,New / Low Value
+2569,Laki-laki,Bohemia Tengah,67,65+,23,57,171182.0,1,4,2,At-Risk
+3140,Laki-laki,Bohemia Tengah,45,45-54,14,61,223804.0,3,4,2,Loyal
+261,Laki-laki,Moravia Selatan,31,25-34,2,45,83428.0,5,3,1,Loyal
+282,Laki-laki,Moravia Utara,21,18-24,19,58,551409.0,2,4,4,At-Risk
+1174,Perempuan,Moravia Utara,24,18-24,17,75,592164.0,2,5,4,At-Risk
+67,Perempuan,Bohemia Selatan,54,45-54,10,71,1100814.0,4,5,5,Champions
+2141,Laki-laki,Bohemia Selatan,35,35-44,14,52,611000.0,3,4,4,Loyal
+3822,Laki-laki,Bohemia Tengah,61,55-64,6,40,469596.0,4,2,4,New / Low Value
+2371,Laki-laki,Bohemia Selatan,50,45-54,7,42,404708.0,4,2,3,New / Low Value
+2570,Laki-laki,Praha,57,55-64,2,40,76146.0,5,2,1,New / Low Value
+1341,Laki-laki,Bohemia Utara,35,35-44,20,39,78420.0,1,2,1,New / Low Value
+2411,Laki-laki,Moravia Utara,36,35-44,1,38,608159.0,5,2,4,New / Low Value
+2124,Laki-laki,Moravia Utara,50,45-54,8,60,539111.0,4,4,4,Champions
+1485,Laki-laki,Bohemia Utara,39,35-44,2,69,864680.0,5,5,5,Champions
+4332,Perempuan,Moravia Utara,58,55-64,7,40,654724.0,4,2,5,New / Low Value
+112,Laki-laki,Bohemia Tengah,66,65+,7,31,122136.0,4,1,1,New / Low Value
+3959,Laki-laki,Praha,24,18-24,10,45,548794.0,3,3,4,Loyal
+1562,Perempuan,Praha,51,45-54,11,35,72036.0,3,1,1,New / Low Value
+535,Perempuan,Bohemia Utara,37,35-44,19,70,551226.0,2,5,4,At-Risk
+3196,Perempuan,Praha,59,55-64,10,39,135704.0,3,2,2,New / Low Value
+10644,Perempuan,Bohemia Selatan,19,18-24,17,71,1141429.2,2,5,5,At-Risk
+8114,Perempuan,Moravia Selatan,25,25-34,17,62,474570.0,2,5,4,At-Risk
+910,Perempuan,Praha,72,65+,19,40,121260.0,1,2,1,New / Low Value
+3491,Perempuan,Bohemia Timur,54,45-54,5,76,503344.0,4,5,4,Champions
+954,Perempuan,Moravia Utara,53,45-54,20,69,181246.0,1,5,2,At-Risk
+7101,Laki-laki,Moravia Selatan,63,55-64,11,27,221155.0,3,1,2,New / Low Value
+879,Perempuan,Bohemia Tengah,23,18-24,21,32,72120.0,1,1,1,New / Low Value
+376,Laki-laki,Bohemia Barat,58,55-64,17,49,611885.0,2,3,4,At-Risk
+3692,Perempuan,Moravia Utara,74,65+,13,35,114326.0,3,1,1,New / Low Value
+316,Laki-laki,Moravia Selatan,18,18-24,11,46,166338.0,3,3,2,Loyal
+1054,Perempuan,Bohemia Tengah,46,45-54,16,44,257162.0,2,3,3,At-Risk
+1709,Perempuan,Bohemia Barat,37,35-44,10,50,455722.0,4,3,4,Loyal
+1962,Perempuan,Moravia Utara,53,45-54,18,73,1157657.0,2,5,5,At-Risk
+3299,Laki-laki,Bohemia Tengah,31,25-34,8,43,744677.0,4,3,5,Loyal
+802,Perempuan,Bohemia Selatan,67,65+,19,46,133434.0,2,3,2,At-Risk
+3323,Perempuan,Bohemia Tengah,27,25-34,17,47,541793.0,2,3,4,At-Risk
+1497,Perempuan,Praha,21,18-24,6,41,216518.0,4,2,2,New / Low Value
+2620,Laki-laki,Bohemia Barat,18,18-24,20,47,189258.0,1,3,2,At-Risk
+8169,Perempuan,Bohemia Barat,18,18-24,5,65,279848.0,4,5,3,Loyal
+2041,Perempuan,Bohemia Timur,58,55-64,12,37,146923.0,3,2,2,New / Low Value
+6924,Laki-laki,Moravia Utara,19,18-24,14,62,641285.0,3,5,5,Loyal
+8680,Laki-laki,Bohemia Selatan,60,55-64,19,59,383172.4,1,4,3,At-Risk
+2847,Laki-laki,Moravia Utara,40,35-44,23,49,239134.0,1,3,3,At-Risk
+3493,Perempuan,Moravia Selatan,57,55-64,15,31,79766.0,3,1,1,New / Low Value
+2453,Laki-laki,Praha,60,55-64,10,31,77670.0,3,1,1,New / Low Value
+4352,Laki-laki,Bohemia Tengah,28,25-34,2,43,625218.0,5,3,5,Loyal
+117,Laki-laki,Bohemia Barat,73,65+,15,40,124814.0,3,2,2,New / Low Value
+3733,Perempuan,Bohemia Utara,33,25-34,18,48,720536.0,2,3,5,At-Risk
+11027,Laki-laki,Bohemia Utara,40,35-44,17,59,381891.4,2,4,3,At-Risk
+62,Laki-laki,Bohemia Timur,75,65+,22,41,125704.0,1,2,2,New / Low Value
+81,Laki-laki,Moravia Utara,26,25-34,9,76,101650.0,4,5,1,Loyal
+3933,Perempuan,Moravia Selatan,49,45-54,20,32,311711.0,1,1,3,At-Risk
+387,Laki-laki,Moravia Utara,39,35-44,2,33,656387.0,5,1,5,New / Low Value
+2772,Laki-laki,Bohemia Tengah,62,55-64,15,49,329624.0,3,3,3,Loyal
+827,Laki-laki,Bohemia Utara,27,25-34,19,37,76782.0,2,2,1,New / Low Value
+3784,Laki-laki,Bohemia Barat,33,25-34,11,58,225010.0,3,4,2,Loyal
+9673,Laki-laki,Moravia Utara,54,45-54,4,61,417575.8,5,4,3,Loyal
+9859,Perempuan,Bohemia Barat,34,25-34,1,87,774475.0,5,5,5,Champions
+3074,Laki-laki,Moravia Utara,45,45-54,9,48,802764.0,4,3,5,Loyal
+3336,Laki-laki,Bohemia Timur,73,65+,4,32,143612.0,5,1,2,New / Low Value
+4055,Laki-laki,Bohemia Barat,19,18-24,1,36,533233.0,5,2,4,New / Low Value
+7966,Perempuan,Moravia Selatan,31,25-34,4,62,874347.3,5,5,5,Champions
+1329,Laki-laki,Moravia Selatan,57,55-64,20,61,323563.6,1,4,3,At-Risk
+3766,Laki-laki,Bohemia Barat,44,35-44,14,49,830546.0,3,3,5,Loyal
+7774,Laki-laki,Moravia Utara,36,35-44,11,50,684552.0,3,4,5,Loyal
+956,Laki-laki,Moravia Utara,17,<18,11,38,164452.0,3,2,2,New / Low Value
+133,Perempuan,Moravia Selatan,56,55-64,4,72,999446.0,5,5,5,Champions
+1432,Laki-laki,Bohemia Barat,43,35-44,2,45,874116.0,5,3,5,Loyal
+3815,Perempuan,Praha,46,45-54,22,27,318582.0,1,1,3,At-Risk
+2971,Perempuan,Moravia Utara,45,45-54,4,44,883713.0,5,3,5,Loyal
+1242,Perempuan,Moravia Utara,47,45-54,4,108,1074217.4,5,5,5,Champions
+2961,Perempuan,Bohemia Tengah,61,55-64,3,51,113256.0,5,4,1,Loyal
+1886,Perempuan,Bohemia Utara,41,35-44,12,53,692379.4,3,4,5,Loyal
+465,Perempuan,Bohemia Utara,26,25-34,17,29,325718.0,2,1,3,At-Risk
+9167,Perempuan,Moravia Selatan,58,55-64,17,97,995564.0,2,5,5,At-Risk
+1561,Laki-laki,Moravia Selatan,70,65+,9,53,128984.0,4,4,2,Loyal
+2958,Perempuan,Bohemia Timur,70,65+,18,36,126152.0,2,2,2,New / Low Value
+1264,Laki-laki,Praha,55,55-64,5,48,423047.0,5,3,4,Loyal
+3371,Perempuan,Moravia Utara,43,35-44,1,22,363534.0,5,1,3,New / Low Value
+341,Laki-laki,Bohemia Barat,32,25-34,8,28,404110.0,4,1,3,New / Low Value
+2627,Laki-laki,Moravia Utara,77,65+,5,50,130414.0,4,4,2,Loyal
+1380,Laki-laki,Moravia Selatan,37,35-44,5,64,603434.0,5,5,4,Champions
+1366,Laki-laki,Moravia Selatan,35,35-44,19,70,227226.0,1,5,2,At-Risk
+3756,Laki-laki,Bohemia Utara,45,45-54,1,69,1516944.0,5,5,5,Champions
+2590,Laki-laki,Bohemia Timur,60,55-64,19,65,75430.0,1,5,1,At-Risk
+1057,Laki-laki,Bohemia Tengah,68,65+,12,36,109472.0,3,1,1,New / Low Value
+3001,Perempuan,Praha,16,<18,12,50,212209.0,3,4,2,Loyal
+3080,Perempuan,Moravia Selatan,73,65+,20,38,128208.0,1,2,2,New / Low Value
+1426,Laki-laki,Bohemia Utara,66,65+,14,35,98706.0,3,1,1,New / Low Value
+3384,Perempuan,Bohemia Selatan,65,65+,17,42,144832.0,2,2,2,New / Low Value
+4999,Perempuan,Praha,40,35-44,11,78,868197.0,3,5,5,Loyal
+7,Laki-laki,Moravia Selatan,63,55-64,10,47,585330.0,4,3,4,Loyal
+978,Perempuan,Moravia Utara,68,65+,10,34,137556.0,4,1,2,New / Low Value
+462,Laki-laki,Bohemia Barat,52,45-54,7,50,561635.0,4,3,4,Loyal
+3064,Perempuan,Bohemia Utara,33,25-34,12,73,261650.0,3,5,3,Loyal
+3727,Laki-laki,Moravia Selatan,19,18-24,15,68,365776.0,3,5,3,Loyal
+4743,Perempuan,Moravia Selatan,39,35-44,1,64,1305219.0,5,5,5,Champions
+7156,Perempuan,Moravia Utara,57,55-64,15,52,618810.0,3,4,5,Loyal
+1568,Laki-laki,Bohemia Barat,33,25-34,14,74,352214.0,3,5,3,Loyal
+3850,Laki-laki,Bohemia Tengah,40,35-44,17,62,500734.0,2,5,4,At-Risk
+3667,Laki-laki,Moravia Selatan,41,35-44,8,37,118479.0,4,2,1,New / Low Value
+1491,Laki-laki,Bohemia Timur,63,55-64,14,52,402020.0,3,4,3,Loyal
+4161,Perempuan,Praha,52,45-54,1,36,276922.0,5,2,3,New / Low Value
+3719,Laki-laki,Bohemia Utara,43,35-44,19,51,342150.0,1,4,3,At-Risk
+3380,Perempuan,Moravia Selatan,52,45-54,12,31,164844.0,3,1,2,New / Low Value
+2672,Perempuan,Moravia Selatan,48,45-54,1,44,78462.0,5,3,1,Loyal
+207,Perempuan,Bohemia Tengah,19,18-24,18,62,138903.0,2,5,2,At-Risk
+3869,Laki-laki,Moravia Utara,56,55-64,1,72,1503718.0,5,5,5,Champions
+2044,Laki-laki,Bohemia Tengah,50,45-54,20,45,508998.0,1,3,4,At-Risk
+6157,Perempuan,Bohemia Utara,56,55-64,13,86,1710228.4,3,5,5,Loyal
+2880,Perempuan,Moravia Utara,57,55-64,7,51,449583.0,4,4,4,Champions
+3726,Laki-laki,Moravia Selatan,46,45-54,4,79,1290985.0,5,5,5,Champions
+3679,Laki-laki,Moravia Selatan,34,25-34,8,75,535114.0,4,5,4,Champions
+1192,Perempuan,Bohemia Barat,35,35-44,5,32,307242.0,5,1,3,New / Low Value
+1712,Perempuan,Bohemia Timur,68,65+,13,41,142250.0,3,2,2,New / Low Value
+2970,Laki-laki,Moravia Selatan,55,55-64,18,21,229154.0,2,1,2,New / Low Value
+236,Laki-laki,Moravia Utara,44,35-44,30,4,8300.0,1,1,1,New / Low Value
+2788,Perempuan,Moravia Selatan,39,35-44,11,35,357004.0,3,1,3,New / Low Value
+2555,Perempuan,Moravia Selatan,52,45-54,5,59,497386.0,4,4,4,Champions
+601,Laki-laki,Bohemia Barat,44,35-44,9,39,81490.0,4,2,1,New / Low Value
+1582,Laki-laki,Bohemia Barat,72,65+,21,47,150860.0,1,3,2,At-Risk
+2076,Laki-laki,Bohemia Selatan,74,65+,8,56,155982.0,4,4,2,Loyal
+438,Laki-laki,Bohemia Utara,21,18-24,16,10,125649.0,2,1,2,New / Low Value
+1451,Laki-laki,Moravia Selatan,75,65+,14,36,152568.0,3,1,2,New / Low Value
+1161,Perempuan,Moravia Selatan,77,65+,2,31,128256.0,5,1,2,New / Low Value
+273,Perempuan,Bohemia Barat,54,45-54,16,73,412847.0,3,5,3,Loyal
+312,Laki-laki,Bohemia Utara,25,25-34,17,48,305258.0,2,3,3,At-Risk
+4026,Laki-laki,Moravia Selatan,59,55-64,22,63,705566.0,1,5,5,At-Risk
+1764,Laki-laki,Moravia Utara,18,18-24,17,49,292764.0,2,3,3,At-Risk
+3896,Laki-laki,Bohemia Timur,35,35-44,8,57,893036.0,4,4,5,Champions
+2378,Perempuan,Bohemia Selatan,23,18-24,10,45,656332.0,3,3,5,Loyal
+1326,Perempuan,Bohemia Timur,18,18-24,18,76,134661.0,2,5,2,At-Risk
+3980,Perempuan,Moravia Utara,52,45-54,8,61,286027.0,4,4,3,Loyal
+751,Laki-laki,Bohemia Tengah,79,65+,19,40,112346.0,2,2,1,New / Low Value
+2781,Laki-laki,Bohemia Selatan,23,18-24,13,53,176892.0,3,4,2,Loyal
+2981,Perempuan,Bohemia Timur,55,55-64,12,46,88730.0,3,3,1,Loyal
+2621,Laki-laki,Moravia Selatan,38,35-44,6,34,113045.0,4,1,1,New / Low Value
+3357,Laki-laki,Moravia Selatan,74,65+,17,41,152374.0,2,2,2,New / Low Value
+472,Perempuan,Bohemia Tengah,38,35-44,9,55,1336325.4,4,4,5,Champions
+1964,Laki-laki,Bohemia Barat,74,65+,22,43,162880.0,1,2,2,New / Low Value
+2207,Perempuan,Bohemia Utara,26,25-34,12,33,577198.0,3,1,4,New / Low Value
+1007,Laki-laki,Praha,20,18-24,13,52,293779.0,3,4,3,Loyal
+6688,Perempuan,Bohemia Selatan,48,45-54,17,86,228130.0,2,5,2,At-Risk
+690,Perempuan,Bohemia Tengah,33,25-34,14,38,491410.0,3,2,4,New / Low Value
+2534,Laki-laki,Moravia Selatan,21,18-24,16,50,148654.0,2,4,2,At-Risk
+1906,Laki-laki,Praha,28,25-34,5,73,554404.6,4,5,4,Champions
+2357,Laki-laki,Bohemia Selatan,70,65+,2,35,147046.0,5,1,2,New / Low Value
+8158,Laki-laki,Bohemia Timur,34,25-34,17,76,1052309.4,2,5,5,At-Risk
+431,Laki-laki,Bohemia Selatan,18,18-24,17,59,479425.0,2,4,4,At-Risk
+1666,Laki-laki,Moravia Utara,79,65+,21,40,143372.0,1,2,2,New / Low Value
+2494,Laki-laki,Moravia Utara,43,35-44,6,73,1075236.0,4,5,5,Champions
+2254,Laki-laki,Praha,32,25-34,5,81,1313628.0,4,5,5,Champions
+1795,Perempuan,Moravia Selatan,56,55-64,4,47,494010.0,5,3,4,Loyal
+1630,Laki-laki,Moravia Utara,80,65+,19,34,133664.0,1,1,2,New / Low Value
+3771,Perempuan,Bohemia Barat,55,55-64,15,57,1409785.0,3,4,5,Loyal
+3048,Laki-laki,Moravia Utara,24,18-24,10,19,249256.0,3,1,3,New / Low Value
+451,Perempuan,Bohemia Tengah,40,35-44,21,11,27700.0,1,1,1,New / Low Value
+2499,Laki-laki,Bohemia Tengah,57,55-64,9,69,191350.0,4,5,2,Loyal
+2267,Perempuan,Moravia Selatan,59,55-64,3,43,437474.0,5,3,4,Loyal
+2440,Perempuan,Bohemia Selatan,41,35-44,17,48,559100.0,2,3,4,At-Risk
+1240,Perempuan,Praha,56,55-64,19,39,294709.0,1,2,3,At-Risk
+2846,Perempuan,Praha,60,55-64,3,38,146058.0,5,2,2,New / Low Value
+3725,Laki-laki,Bohemia Utara,51,45-54,17,48,422753.0,2,3,4,At-Risk
+4526,Laki-laki,Moravia Selatan,37,35-44,3,26,302150.0,5,1,3,New / Low Value
+110,Laki-laki,Bohemia Utara,45,45-54,18,73,616102.0,2,5,5,At-Risk
+1373,Perempuan,Bohemia Timur,45,45-54,18,45,73512.0,2,3,1,At-Risk
+1332,Laki-laki,Moravia Selatan,37,35-44,6,49,571935.0,4,3,4,Loyal
+2300,Perempuan,Bohemia Utara,40,35-44,207,3,9500.0,1,1,1,New / Low Value
+1621,Laki-laki,Moravia Utara,59,55-64,6,49,432418.0,4,3,4,Loyal
+2850,Laki-laki,Moravia Selatan,21,18-24,2,27,58178.0,5,1,1,New / Low Value
+3930,Perempuan,Bohemia Utara,38,35-44,12,42,482838.0,3,2,4,New / Low Value
+2817,Perempuan,Moravia Selatan,58,55-64,5,38,341336.0,4,2,3,New / Low Value
+2579,Laki-laki,Bohemia Barat,59,55-64,3,42,128456.0,5,2,2,New / Low Value
+3677,Perempuan,Praha,34,25-34,15,38,82486.0,3,2,1,New / Low Value
+3052,Laki-laki,Bohemia Timur,38,35-44,14,14,110119.0,3,1,1,New / Low Value
+4368,Perempuan,Praha,36,35-44,24,40,383780.0,1,2,3,At-Risk
+2889,Perempuan,Bohemia Tengah,28,25-34,21,56,937806.0,1,4,5,At-Risk
+1969,Laki-laki,Bohemia Tengah,36,35-44,17,43,283882.0,2,2,3,At-Risk
+7859,Perempuan,Bohemia Timur,46,45-54,10,48,887643.0,3,3,5,Loyal
+1117,Perempuan,Moravia Utara,59,55-64,13,51,130250.0,3,4,2,Loyal
+1913,Perempuan,Bohemia Timur,56,55-64,12,41,120646.0,3,2,1,New / Low Value
+861,Perempuan,Bohemia Barat,37,35-44,5,51,472946.0,5,4,4,Champions
+4259,Perempuan,Moravia Selatan,39,35-44,14,78,1129858.0,3,5,5,Loyal
+2662,Laki-laki,Moravia Utara,76,65+,23,36,131470.0,1,2,2,New / Low Value
+859,Perempuan,Bohemia Tengah,27,25-34,9,81,287505.0,4,5,3,Loyal
+3790,Perempuan,Praha,59,55-64,25,22,174417.0,1,1,2,New / Low Value
+401,Laki-laki,Bohemia Utara,20,18-24,17,46,344749.0,2,3,3,At-Risk
+2841,Laki-laki,Moravia Utara,36,35-44,20,48,242742.0,1,3,3,At-Risk
+7240,Perempuan,Bohemia Selatan,50,45-54,19,47,403706.7,1,3,3,At-Risk
+3772,Laki-laki,Bohemia Tengah,40,35-44,11,49,636162.0,3,3,5,Loyal
+2346,Laki-laki,Bohemia Barat,32,25-34,17,23,130540.0,2,1,2,New / Low Value
+1884,Perempuan,Moravia Selatan,32,25-34,7,28,262822.0,4,1,3,New / Low Value
+909,Perempuan,Bohemia Barat,38,35-44,17,32,62100.0,2,1,1,New / Low Value
+2135,Laki-laki,Bohemia Timur,60,55-64,17,54,285418.0,2,4,3,At-Risk
+2697,Perempuan,Bohemia Tengah,28,25-34,15,72,247760.0,3,5,3,Loyal
+581,Perempuan,Bohemia Barat,76,65+,19,31,98074.0,2,1,1,New / Low Value
+1222,Laki-laki,Moravia Selatan,66,65+,1,44,166144.0,5,3,2,Loyal
+1277,Laki-laki,Bohemia Barat,79,65+,10,38,152006.0,4,2,2,New / Low Value
+2793,Laki-laki,Bohemia Timur,46,45-54,20,34,84186.0,1,1,1,New / Low Value
+3971,Laki-laki,Moravia Utara,52,45-54,3,74,518710.0,5,5,4,Champions
+2484,Perempuan,Moravia Utara,19,18-24,17,77,379386.0,2,5,3,At-Risk
+4863,Perempuan,Bohemia Tengah,19,18-24,2,81,1022767.9,5,5,5,Champions
+4585,Laki-laki,Bohemia Barat,51,45-54,6,58,347741.0,4,4,3,Loyal
+788,Perempuan,Bohemia Tengah,67,65+,10,37,124638.0,4,2,2,New / Low Value
+3641,Perempuan,Bohemia Tengah,26,25-34,1,39,76398.0,5,2,1,New / Low Value
+1512,Perempuan,Praha,32,25-34,7,49,375218.0,4,3,3,Loyal
+911,Perempuan,Moravia Selatan,50,45-54,4,50,491591.0,5,3,4,Loyal
+792,Laki-laki,Bohemia Tengah,22,18-24,17,68,105132.0,2,5,1,At-Risk
+3895,Perempuan,Bohemia Barat,41,35-44,17,38,265829.0,2,2,3,At-Risk
+2419,Laki-laki,Bohemia Barat,58,55-64,5,61,1108627.0,4,4,5,Champions
+3569,Laki-laki,Praha,21,18-24,4,52,143331.0,5,4,2,Loyal
+2835,Laki-laki,Moravia Utara,20,18-24,16,40,98609.0,2,2,1,New / Low Value
+768,Laki-laki,Bohemia Barat,34,25-34,12,42,143242.0,3,2,2,New / Low Value
+2338,Laki-laki,Moravia Selatan,63,55-64,2,50,1151222.0,5,4,5,Champions
+2763,Perempuan,Moravia Selatan,47,45-54,1,35,588005.0,5,1,4,New / Low Value
+1753,Laki-laki,Moravia Utara,23,18-24,25,14,178005.0,1,1,2,New / Low Value
+4214,Perempuan,Praha,37,35-44,9,34,408737.0,4,1,3,New / Low Value
+2979,Perempuan,Bohemia Tengah,65,65+,18,30,113684.0,2,1,1,New / Low Value
+1170,Laki-laki,Bohemia Barat,47,45-54,6,53,688558.0,4,4,5,Champions
+3581,Perempuan,Moravia Selatan,40,35-44,22,52,252566.0,1,4,3,At-Risk
+363,Laki-laki,Praha,39,35-44,2,67,1447200.0,5,5,5,Champions
+1617,Perempuan,Bohemia Timur,78,65+,21,32,138518.0,1,1,2,New / Low Value
+3407,Laki-laki,Bohemia Barat,20,18-24,12,56,1109274.0,3,4,5,Loyal
+8856,Laki-laki,Bohemia Selatan,35,35-44,5,66,932374.0,4,5,5,Champions
+606,Laki-laki,Moravia Utara,42,35-44,22,48,589822.0,1,3,4,At-Risk
+5541,Laki-laki,Bohemia Timur,56,55-64,18,76,261462.0,2,5,3,At-Risk
+3066,Laki-laki,Moravia Utara,57,55-64,12,51,357391.0,3,4,3,Loyal
+4301,Laki-laki,Praha,55,55-64,19,37,334520.0,1,2,3,At-Risk
+2365,Perempuan,Bohemia Timur,72,65+,8,36,118828.0,4,2,1,New / Low Value
+3456,Laki-laki,Bohemia Utara,72,65+,3,32,153446.0,5,1,2,New / Low Value
+189,Laki-laki,Moravia Utara,29,25-34,17,75,514208.0,2,5,4,At-Risk
+4484,Laki-laki,Moravia Selatan,50,45-54,23,54,1226458.0,1,4,5,At-Risk
+6495,Laki-laki,Bohemia Tengah,32,25-34,11,53,500782.0,3,4,4,Loyal
+3653,Perempuan,Bohemia Barat,47,45-54,17,64,541092.0,2,5,4,At-Risk
+1930,Perempuan,Bohemia Tengah,74,65+,5,41,146246.0,4,2,2,New / Low Value
+632,Laki-laki,Bohemia Barat,43,35-44,11,62,77436.0,3,5,1,Loyal
+1472,Perempuan,Bohemia Tengah,18,18-24,19,52,240566.0,1,4,3,At-Risk
+26,Laki-laki,Bohemia Timur,18,18-24,9,42,629821.0,4,2,5,New / Low Value
+694,Perempuan,Moravia Utara,75,65+,18,38,141968.0,2,2,2,New / Low Value
+2833,Laki-laki,Moravia Selatan,80,65+,19,29,99600.0,1,1,1,New / Low Value
+3552,Perempuan,Moravia Selatan,45,45-54,10,73,326005.0,3,5,3,Loyal
+184,Laki-laki,Moravia Utara,43,35-44,24,38,493062.0,1,2,4,At-Risk
+3982,Laki-laki,Bohemia Barat,27,25-34,11,38,70786.0,3,2,1,New / Low Value
+348,Laki-laki,Bohemia Barat,50,45-54,21,38,455718.0,1,2,4,At-Risk
+359,Perempuan,Bohemia Tengah,78,65+,15,30,121760.0,3,1,1,New / Low Value
+2728,Laki-laki,Bohemia Timur,41,35-44,19,60,719168.0,1,4,5,At-Risk
+2190,Perempuan,Bohemia Utara,49,45-54,6,91,1262380.0,4,5,5,Champions
+1144,Laki-laki,Moravia Selatan,21,18-24,3,39,81110.0,5,2,1,New / Low Value
+505,Laki-laki,Moravia Selatan,34,25-34,20,50,76286.0,1,3,1,At-Risk
+766,Laki-laki,Bohemia Tengah,40,35-44,19,52,503778.0,2,4,4,At-Risk
+3408,Perempuan,Moravia Selatan,36,35-44,1,31,506974.0,5,1,4,New / Low Value
+1026,Perempuan,Bohemia Selatan,33,25-34,5,51,461337.0,5,4,4,Champions
+8026,Laki-laki,Bohemia Utara,56,55-64,19,44,612094.0,1,3,4,At-Risk
+2542,Laki-laki,Bohemia Selatan,55,55-64,2,69,165802.0,5,5,2,Loyal
+4266,Perempuan,Moravia Selatan,45,45-54,23,44,453072.0,1,3,4,At-Risk
+2688,Laki-laki,Moravia Utara,65,65+,18,34,101192.0,2,1,1,New / Low Value
+1370,Perempuan,Bohemia Timur,69,65+,8,42,135364.0,4,2,2,New / Low Value
+3153,Perempuan,Bohemia Tengah,20,18-24,4,81,1295200.0,5,5,5,Champions
+6699,Laki-laki,Bohemia Utara,33,25-34,1,77,702317.4,5,5,5,Champions
+2556,Perempuan,Bohemia Timur,39,35-44,20,32,66158.0,1,1,1,New / Low Value
+2550,Laki-laki,Moravia Utara,55,55-64,17,84,388822.0,2,5,3,At-Risk
+1674,Laki-laki,Praha,55,55-64,12,48,232018.0,3,3,3,Loyal
+3968,Laki-laki,Bohemia Utara,36,35-44,17,36,423264.0,2,2,4,At-Risk
+2431,Laki-laki,Moravia Utara,49,45-54,4,76,235210.0,5,5,3,Loyal
+6985,Perempuan,Bohemia Utara,30,25-34,5,59,1049190.0,4,4,5,Champions
+1776,Perempuan,Bohemia Utara,49,45-54,10,61,360018.0,4,4,3,Loyal
+3200,Perempuan,Bohemia Selatan,52,45-54,3,62,1434030.0,5,5,5,Champions
+3112,Perempuan,Bohemia Utara,21,18-24,18,68,440166.6,2,5,4,At-Risk
+1624,Perempuan,Moravia Selatan,72,65+,6,54,149786.0,4,4,2,Loyal
+3382,Laki-laki,Bohemia Barat,27,25-34,23,26,470235.0,1,1,4,At-Risk
+1348,Perempuan,Moravia Selatan,26,25-34,9,56,234957.0,4,4,3,Loyal
+7231,Laki-laki,Bohemia Tengah,45,45-54,1,61,1414281.0,5,4,5,Champions
+3338,Perempuan,Bohemia Barat,22,18-24,3,32,330920.0,5,1,3,New / Low Value
+2424,Laki-laki,Praha,40,35-44,13,67,1212520.0,3,5,5,Loyal
+71,Perempuan,Praha,20,18-24,2,85,560910.0,5,5,4,Champions
+1574,Perempuan,Moravia Utara,70,65+,13,32,90626.0,3,1,1,New / Low Value
+235,Laki-laki,Bohemia Utara,24,18-24,18,51,80350.0,2,4,1,At-Risk
+3659,Laki-laki,Moravia Selatan,48,45-54,8,88,396042.0,4,5,3,Loyal
+2546,Laki-laki,Praha,40,35-44,21,49,182504.0,1,3,2,At-Risk
+3754,Laki-laki,Bohemia Utara,22,18-24,15,93,746975.0,3,5,5,Loyal
+3281,Laki-laki,Praha,68,65+,19,40,154344.0,1,2,2,New / Low Value
+96,Perempuan,Moravia Utara,29,25-34,10,95,1126776.0,4,5,5,Champions
+3781,Perempuan,Bohemia Barat,40,35-44,19,41,594661.0,1,2,4,At-Risk
+8092,Laki-laki,Moravia Selatan,40,35-44,10,43,242924.0,3,3,3,Loyal
+3696,Laki-laki,Praha,55,55-64,19,51,583286.0,1,4,4,At-Risk
+6158,Perempuan,Moravia Utara,41,35-44,2,49,807317.2,5,3,5,Loyal
+4681,Perempuan,Moravia Utara,41,35-44,19,68,529211.0,1,5,4,At-Risk
+2225,Perempuan,Bohemia Selatan,71,65+,17,32,98386.0,2,1,1,New / Low Value
+3995,Laki-laki,Bohemia Tengah,29,25-34,15,72,263258.0,3,5,3,Loyal
+6075,Perempuan,Bohemia Selatan,24,18-24,23,27,137587.0,1,1,2,New / Low Value
+3296,Laki-laki,Moravia Utara,38,35-44,10,68,1242169.0,3,5,5,Loyal
+1206,Laki-laki,Moravia Utara,70,65+,7,32,125794.0,4,1,2,New / Low Value
+417,Laki-laki,Moravia Utara,39,35-44,21,23,362303.0,1,1,3,At-Risk
+5250,Laki-laki,Bohemia Tengah,44,35-44,8,24,328690.0,4,1,3,New / Low Value
+1572,Perempuan,Moravia Utara,49,45-54,3,37,373751.0,5,2,3,New / Low Value
+2485,Perempuan,Bohemia Utara,70,65+,10,32,89122.0,3,1,1,New / Low Value
+2373,Laki-laki,Bohemia Selatan,65,65+,9,36,112768.0,4,2,1,New / Low Value
+1477,Laki-laki,Praha,45,45-54,2,35,79532.0,5,1,1,New / Low Value
+2306,Laki-laki,Bohemia Utara,23,18-24,13,62,325118.0,3,5,3,Loyal
+1153,Perempuan,Bohemia Utara,21,18-24,3,48,299568.0,5,3,3,Loyal
+3436,Perempuan,Bohemia Tengah,36,35-44,17,33,82266.0,2,1,1,New / Low Value
+1425,Laki-laki,Moravia Utara,51,45-54,14,52,238380.0,3,4,3,Loyal
+3179,Perempuan,Moravia Utara,35,35-44,11,53,383650.0,3,4,3,Loyal
+1029,Perempuan,Bohemia Barat,31,25-34,9,93,1825070.0,4,5,5,Champions
+299,Perempuan,Moravia Utara,56,55-64,15,22,271346.0,3,1,3,New / Low Value
+1369,Laki-laki,Bohemia Utara,63,55-64,16,62,362690.0,2,5,3,At-Risk
+943,Perempuan,Praha,21,18-24,5,37,76272.0,5,2,1,New / Low Value
+3401,Laki-laki,Bohemia Utara,24,18-24,7,42,631786.0,4,2,5,New / Low Value
+4010,Perempuan,Bohemia Barat,27,25-34,3,52,348760.0,5,4,3,Loyal
+2077,Perempuan,Bohemia Barat,28,25-34,21,36,110866.0,1,1,1,New / Low Value
+643,Laki-laki,Moravia Selatan,54,45-54,3,30,178194.0,5,1,2,New / Low Value
+3520,Perempuan,Moravia Utara,37,35-44,19,31,416432.0,1,1,3,At-Risk
+3537,Perempuan,Bohemia Timur,43,35-44,8,77,204449.0,4,5,2,Loyal
+3423,Perempuan,Bohemia Tengah,30,25-34,1,41,162944.0,5,2,2,New / Low Value
+443,Laki-laki,Moravia Selatan,41,35-44,13,58,78912.0,3,4,1,Loyal
+9548,Laki-laki,Moravia Selatan,32,25-34,12,55,436518.0,3,4,4,Loyal
+2692,Perempuan,Bohemia Barat,69,65+,3,36,145040.0,5,2,2,New / Low Value
+3261,Laki-laki,Praha,23,18-24,21,60,254346.0,1,4,3,At-Risk
+884,Laki-laki,Bohemia Tengah,41,35-44,10,43,89296.0,4,2,1,New / Low Value
+526,Laki-laki,Moravia Utara,52,45-54,11,50,447626.0,3,3,4,Loyal
+1839,Laki-laki,Bohemia Tengah,29,25-34,19,42,318810.0,1,2,3,At-Risk
+2940,Perempuan,Moravia Selatan,29,25-34,6,35,320893.0,4,1,3,New / Low Value
+576,Perempuan,Moravia Selatan,62,55-64,2,40,154458.0,5,2,2,New / Low Value
+585,Laki-laki,Bohemia Tengah,39,35-44,33,12,28500.0,1,1,1,New / Low Value
+2107,Perempuan,Moravia Utara,59,55-64,3,58,297660.0,5,4,3,Loyal
+2761,Laki-laki,Praha,31,25-34,19,42,460270.0,1,2,4,At-Risk
+2497,Laki-laki,Moravia Selatan,46,45-54,7,32,146108.0,4,1,2,New / Low Value
+231,Perempuan,Bohemia Barat,26,25-34,18,42,77826.0,2,2,1,New / Low Value
+2591,Perempuan,Praha,78,65+,16,41,137868.0,2,2,2,New / Low Value
+1597,Perempuan,Moravia Utara,69,65+,15,46,169344.0,3,3,2,Loyal
+1200,Laki-laki,Bohemia Utara,49,45-54,8,68,596742.0,4,5,4,Champions
+222,Laki-laki,Bohemia Utara,31,25-34,14,30,881029.0,3,1,5,New / Low Value
+10411,Laki-laki,Bohemia Utara,34,25-34,6,101,929248.0,4,5,5,Champions
+4350,Laki-laki,Moravia Selatan,20,18-24,5,46,1006685.0,4,3,5,Loyal
+2205,Laki-laki,Bohemia Timur,71,65+,8,30,124976.0,4,1,2,New / Low Value
+577,Laki-laki,Bohemia Barat,62,55-64,10,49,289522.0,4,3,3,Loyal
+1504,Perempuan,Praha,20,18-24,6,57,636678.0,4,4,5,Champions
+7033,Perempuan,Moravia Utara,46,45-54,20,32,125514.0,1,1,2,New / Low Value
+2211,Laki-laki,Moravia Selatan,37,35-44,23,41,1256917.0,1,2,5,At-Risk
+995,Perempuan,Moravia Selatan,22,18-24,7,50,78462.0,4,3,1,Loyal
+1938,Laki-laki,Praha,31,25-34,1,49,607782.0,5,3,4,Loyal
+3191,Perempuan,Moravia Utara,46,45-54,3,60,264782.0,5,4,3,Loyal
+559,Perempuan,Bohemia Timur,69,65+,17,37,132014.0,2,2,2,New / Low Value
+4480,Perempuan,Moravia Selatan,22,18-24,1,37,214008.0,5,2,2,New / Low Value
+2770,Laki-laki,Bohemia Timur,37,35-44,11,73,120800.0,3,5,1,Loyal
+3294,Perempuan,Moravia Utara,19,18-24,21,49,323382.0,1,3,3,At-Risk
+9627,Laki-laki,Moravia Selatan,28,25-34,16,67,1425864.6,2,5,5,At-Risk
+2966,Laki-laki,Bohemia Utara,31,25-34,6,69,1252278.0,4,5,5,Champions
+674,Laki-laki,Bohemia Timur,79,65+,5,46,124426.0,5,3,2,Loyal
+9493,Perempuan,Moravia Selatan,33,25-34,19,59,580461.6,1,4,4,At-Risk
+10963,Laki-laki,Bohemia Selatan,45,45-54,4,58,887337.4,5,4,5,Champions
+1,Perempuan,Bohemia Selatan,28,25-34,18,39,91232.0,2,2,1,New / Low Value
+1887,Perempuan,Moravia Utara,44,35-44,19,38,227852.0,1,2,2,New / Low Value
+10320,Laki-laki,Moravia Utara,19,18-24,13,57,687152.6,3,4,5,Loyal
+3622,Laki-laki,Moravia Selatan,33,25-34,4,46,425554.0,5,3,4,Loyal
+9225,Laki-laki,Bohemia Tengah,26,25-34,2,74,1556268.0,5,5,5,Champions
+3876,Laki-laki,Moravia Utara,46,45-54,7,49,905289.0,4,3,5,Loyal
+263,Perempuan,Moravia Selatan,41,35-44,11,52,546473.0,3,4,4,Loyal
+2128,Perempuan,Bohemia Barat,66,65+,19,38,133520.0,1,2,2,New / Low Value
+2430,Perempuan,Bohemia Tengah,53,45-54,2,34,223816.0,5,1,2,New / Low Value
+5362,Perempuan,Moravia Utara,58,55-64,9,61,649775.6,4,4,5,Champions
+3903,Perempuan,Moravia Selatan,55,55-64,6,47,447574.0,4,3,4,Loyal
+3031,Laki-laki,Bohemia Timur,66,65+,14,34,96936.0,3,1,1,New / Low Value
+4414,Perempuan,Bohemia Barat,47,45-54,19,71,339574.0,1,5,3,At-Risk
+1757,Laki-laki,Moravia Utara,36,35-44,2,46,1152710.0,5,3,5,Loyal
+1949,Perempuan,Bohemia Utara,42,35-44,1,83,317685.0,5,5,3,Loyal
+2633,Perempuan,Bohemia Barat,29,25-34,12,63,1733621.0,3,5,5,Loyal
+7632,Perempuan,Moravia Utara,55,55-64,7,54,568690.0,4,4,4,Champions
+1881,Laki-laki,Moravia Selatan,25,25-34,3,52,223176.0,5,4,2,Loyal
+4852,Laki-laki,Bohemia Timur,34,25-34,4,55,279010.0,5,4,3,Loyal
+1783,Laki-laki,Moravia Utara,53,45-54,2,41,247118.0,5,2,3,New / Low Value
+3004,Perempuan,Bohemia Tengah,71,65+,4,42,105570.0,5,2,1,New / Low Value
+294,Perempuan,Bohemia Tengah,39,35-44,13,78,387846.0,3,5,3,Loyal
+1000,Perempuan,Moravia Utara,24,18-24,12,82,782122.0,3,5,5,Loyal
+2876,Perempuan,Bohemia Timur,30,25-34,3,52,440178.0,5,4,4,Champions
+8713,Laki-laki,Moravia Selatan,27,25-34,7,57,504588.0,4,4,4,Champions
+2809,Perempuan,Moravia Utara,44,35-44,2,57,386478.0,5,4,3,Loyal
+1591,Perempuan,Moravia Selatan,43,35-44,7,95,1371341.0,4,5,5,Champions
+3920,Perempuan,Moravia Utara,28,25-34,6,39,900222.0,4,2,5,New / Low Value
+7136,Perempuan,Bohemia Tengah,59,55-64,3,85,659718.0,5,5,5,Champions
+2216,Perempuan,Moravia Utara,45,45-54,2,59,1051061.0,5,4,5,Champions
+8085,Perempuan,Moravia Utara,48,45-54,12,62,755529.0,3,5,5,Loyal
+2524,Perempuan,Praha,73,65+,17,34,141776.0,2,1,2,New / Low Value
+2645,Perempuan,Moravia Selatan,23,18-24,16,78,316746.0,2,5,3,At-Risk
+2408,Laki-laki,Bohemia Barat,62,55-64,1,56,419252.0,5,4,3,Loyal
+165,Laki-laki,Bohemia Barat,75,65+,14,43,159334.0,3,2,2,New / Low Value
+2451,Laki-laki,Moravia Selatan,41,35-44,21,47,401752.0,1,3,3,At-Risk
+1035,Perempuan,Moravia Utara,54,45-54,13,60,470292.0,3,4,4,Loyal
+4245,Laki-laki,Bohemia Timur,23,18-24,8,42,408170.0,4,2,3,New / Low Value

@@ -1,0 +1,162 @@
+{
+  "judul": "Model Klasifikasi Risiko Gagal Bayar Pinjaman (Decision Tree)",
+  "dibuat": "2026-11-29 19:24:15",
+  "algoritma": "Decision Tree Classifier",
+  "parameter_kunci": {
+    "max_depth": 3,
+    "min_samples_leaf": 15,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "pembagian_data": "75% Train (511 nasabah), 25% Test (171 nasabah) Stratified"
+  },
+  "karakteristik_dataset": {
+    "total_pinjaman": 682,
+    "pinjaman_lancar_A_C": 606,
+    "pinjaman_bermasalah_B_D": 76,
+    "rasio_ketidakseimbangan": "1 : 8 (11.14% minoritas bermasalah)",
+    "pencegahan_data_leakage": "Fitur rekening dan saldo diekstrak hanya dari transaksi SEBELUM tanggal pengajuan pinjaman"
+  },
+  "metrik_evaluasi_test_set": {
+    "accuracy": 0.807,
+    "precision": 0.3333,
+    "recall_sensitivitas": 0.7368,
+    "specificity": 0.8158,
+    "f1_score": 0.459,
+    "roc_auc": 0.8033
+  },
+  "evaluasi_cross_validation_5fold": {
+    "mean_accuracy": 0.7785,
+    "mean_recall": 0.605,
+    "mean_f1": 0.3815,
+    "mean_roc_auc": 0.7727
+  },
+  "confusion_matrix": {
+    "true_negative": 124,
+    "false_positive": 28,
+    "false_negative": 5,
+    "true_positive": 14,
+    "total_test": 171
+  },
+  "fitur_paling_berpengaruh": [
+    {
+      "fitur": "min_balance_3m",
+      "nama_id": "Saldo Minimum 3 Bulan Terakhir",
+      "skor_importance": 0.4739,
+      "persen_importance": 47.39
+    },
+    {
+      "fitur": "n_trans_prior",
+      "nama_id": "Frekuensi Transaksi Sebelum Pinjaman",
+      "skor_importance": 0.2454,
+      "persen_importance": 24.54
+    },
+    {
+      "fitur": "min_balance_prior",
+      "nama_id": "Saldo Minimum Sebelum Pinjaman",
+      "skor_importance": 0.0955,
+      "persen_importance": 9.55
+    },
+    {
+      "fitur": "avg_balance_3m",
+      "nama_id": "Rata-rata Saldo 3 Bulan Terakhir",
+      "skor_importance": 0.0762,
+      "persen_importance": 7.62
+    },
+    {
+      "fitur": "ratio_payments_salary",
+      "nama_id": "Rasio Angsuran terhadap Gaji Wilayah",
+      "skor_importance": 0.0643,
+      "persen_importance": 6.43
+    },
+    {
+      "fitur": "has_negative_balance",
+      "nama_id": "Pernah Mengalami Saldo Negatif / Cerukan",
+      "skor_importance": 0.0447,
+      "persen_importance": 4.47
+    }
+  ],
+  "aturan_keputusan": [
+    {
+      "jalur_kondisi": [
+        "Saldo Minimum 3 Bulan Terakhir <= 12523.60",
+        "Pernah Mengalami Saldo Negatif / Cerukan <= 0.50",
+        "Rasio Angsuran terhadap Gaji Wilayah <= 0.62"
+      ],
+      "prediksi": "Bermasalah (Risiko Tinggi)",
+      "probabilitas_bermasalah": 0.515,
+      "probabilitas_lancar": 0.485,
+      "sampel_daun": 51
+    },
+    {
+      "jalur_kondisi": [
+        "Saldo Minimum 3 Bulan Terakhir <= 12523.60",
+        "Pernah Mengalami Saldo Negatif / Cerukan <= 0.50",
+        "Rasio Angsuran terhadap Gaji Wilayah > 0.62"
+      ],
+      "prediksi": "Bermasalah (Risiko Tinggi)",
+      "probabilitas_bermasalah": 0.9119,
+      "probabilitas_lancar": 0.0881,
+      "sampel_daun": 23
+    },
+    {
+      "jalur_kondisi": [
+        "Saldo Minimum 3 Bulan Terakhir <= 12523.60",
+        "Pernah Mengalami Saldo Negatif / Cerukan > 0.50"
+      ],
+      "prediksi": "Bermasalah (Risiko Tinggi)",
+      "probabilitas_bermasalah": 1.0,
+      "probabilitas_lancar": 0.0,
+      "sampel_daun": 16
+    },
+    {
+      "jalur_kondisi": [
+        "Saldo Minimum 3 Bulan Terakhir > 12523.60",
+        "Frekuensi Transaksi Sebelum Pinjaman <= 33.50",
+        "Rata-rata Saldo 3 Bulan Terakhir <= 36468.88"
+      ],
+      "prediksi": "Bermasalah (Risiko Tinggi)",
+      "probabilitas_bermasalah": 0.8996,
+      "probabilitas_lancar": 0.1004,
+      "sampel_daun": 17
+    },
+    {
+      "jalur_kondisi": [
+        "Saldo Minimum 3 Bulan Terakhir > 12523.60",
+        "Frekuensi Transaksi Sebelum Pinjaman <= 33.50",
+        "Rata-rata Saldo 3 Bulan Terakhir > 36468.88"
+      ],
+      "prediksi": "Lancar (Risiko Rendah)",
+      "probabilitas_bermasalah": 0.4434,
+      "probabilitas_lancar": 0.5566,
+      "sampel_daun": 66
+    },
+    {
+      "jalur_kondisi": [
+        "Saldo Minimum 3 Bulan Terakhir > 12523.60",
+        "Frekuensi Transaksi Sebelum Pinjaman > 33.50",
+        "Saldo Minimum Sebelum Pinjaman <= 250.00"
+      ],
+      "prediksi": "Lancar (Risiko Rendah)",
+      "probabilitas_bermasalah": 0.4808,
+      "probabilitas_lancar": 0.5192,
+      "sampel_daun": 48
+    },
+    {
+      "jalur_kondisi": [
+        "Saldo Minimum 3 Bulan Terakhir > 12523.60",
+        "Frekuensi Transaksi Sebelum Pinjaman > 33.50",
+        "Saldo Minimum Sebelum Pinjaman > 250.00"
+      ],
+      "prediksi": "Lancar (Risiko Rendah)",
+      "probabilitas_bermasalah": 0.0524,
+      "probabilitas_lancar": 0.9476,
+      "sampel_daun": 290
+    }
+  ],
+  "keterbatasan_model": [
+    "Ukuran sampel total relatif kecil (hanya 682 pinjaman sepanjang 1993-1998).",
+    "Ketidakseimbangan kelas tinggi (hanya 76 kasus pinjaman bermasalah atau 11.14%).",
+    "Model cenderung mengorbankan sebagian Precision demi memperoleh Recall tinggi (agar tidak meloloskan nasabah berisiko gagal bayar).",
+    "Perlu kalibrasi ambang batas probabilitas (threshold) sesuai kebijakan toleransi risiko masing-masing bank."
+  ]
+}

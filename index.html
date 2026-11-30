@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Berka - Business Intelligence Dashboard</title>
+  
+  <!-- Font Google & Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Pustaka Eksternal Versi Dipin (CDN) -->
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+
+  <!-- ===================================================================== -->
+  <!-- PORTAL LOGIN EKSEKUTIF BANK BERKA                                     -->
+  <!-- ===================================================================== -->
+  <div id="login-overlay" class="login-overlay">
+    <div class="login-modal-card">
+      <div class="login-header">
+        <div class="brand-icon" style="margin: 0 auto 1.25rem auto; width: 50px; height: 50px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="21" x2="21" y2="21"></line><line x1="3" y1="10" x2="21" y2="10"></line><polyline points="5 10 12 3 19 10"></polyline><line x1="7" y1="10" x2="7" y2="21"></line><line x1="12" y1="10" x2="12" y2="21"></line><line x1="17" y1="10" x2="17" y2="21"></line></svg>
+        </div>
+        <h2>Bank Berka BI Portal</h2>
+        <p>Autentikasi Eksekutif &amp; Analis Portofolio Perbankan</p>
+      </div>
+
+      <form id="form-login">
+        <div class="form-group">
+          <label for="login-username">ID Pengguna / Email</label>
+          <div class="input-with-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <input type="text" id="login-username" value="executive.analyst@bankberka.cz" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Kata Sandi</label>
+          <div class="input-with-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            <input type="password" id="login-password" value="berka1998" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="login-role">Hak Akses Sistem</label>
+          <select id="login-role" class="filter-select" style="width: 100%;">
+            <option value="Executive Management">Executive Management &amp; Board of Directors</option>
+            <option value="Risk Committee">Credit Risk &amp; NPL Committee</option>
+            <option value="BI Analyst">BI &amp; Portfolio Analyst</option>
+          </select>
+        </div>
+
+        <button type="submit" class="login-btn-primary">
+          Masuk ke Portal Eksekutif
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+
+        <div class="login-demo-note">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+          Kredensial terisi otomatis. Klik tombol masuk untuk memulai sesi.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- NAVIGASI UTAMA (Pill Navigation Gaya Raxon)                           -->
+  <!-- ===================================================================== -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand">
+        <div class="brand-icon">
+          <!-- SVG Minimalist Bank Icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="21" x2="21" y2="21"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+            <polyline points="5 10 12 3 19 10"></polyline>
+            <line x1="7" y1="10" x2="7" y2="21"></line>
+            <line x1="12" y1="10" x2="12" y2="21"></line>
+            <line x1="17" y1="10" x2="17" y2="21"></line>
+          </svg>
+        </div>
+        <div class="brand-info">
+          <h1>Bank Berka</h1>
+          <p>Business Intelligence Dashboard</p>
+        </div>
+      </div>
+
+      <!-- Navigasi Kapsul / Pill -->
+      <nav class="nav-tabs">
+        <button class="nav-link active" data-target="overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+          Overview
+        </button>
+        <button class="nav-link" data-target="olap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+          Eksplorasi OLAP
+        </button>
+        <button class="nav-link" data-target="rfm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          Segmentasi RFM
+        </button>
+        <button class="nav-link" data-target="loan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v20"></path><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          Prediksi Pinjaman
+        </button>
+        <button class="nav-link" data-target="quality">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+          Kualitas Data
+        </button>
+        <button class="nav-link" data-target="architecture">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          Arsitektur BI
+        </button>
+      </nav>
+
+      <!-- Profile Eksekutif & Tombol Keluar -->
+      <div class="user-profile-menu">
+        <div class="user-badge">
+          <div class="user-avatar" id="nav-avatar">EA</div>
+          <div class="user-text">
+            <span class="user-name" id="nav-username">Executive Analyst</span>
+            <span class="user-role" id="nav-role">Risk &amp; BI Division</span>
+          </div>
+        </div>
+        <button id="btn-logout" class="btn-icon-subtle" title="Keluar / Kunci Sesi Portal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- KONTEN DASHBOARD UTAMA                                                -->
+  <!-- ===================================================================== -->
+  <main class="main-content">
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- 1. OVERVIEW KPI                                                     -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="page-overview" class="page-section active">
+      <div class="page-hero">
+        <div>
+          <h2>Financial Overview</h2>
+          <p>Wawasan analitis data perbankan komprehensif untuk mendukung keputusan strategis manajemen.</p>
+        </div>
+        <div class="live-pill">
+          <span class="live-dot"></span>
+          <span>Data Historis 1993 - 1998</span>
+        </div>
+      </div>
+
+      <!-- Baris Kartu Saldo Utama (Raxon Big Balance Card Layout) -->
+      <div class="charts-grid two-one" style="align-items: stretch;">
+        
+        <!-- Big Balance Card -->
+        <div class="stat-card" style="padding: 2rem;">
+          <div>
+            <div class="stat-header">
+              <span class="stat-label">Total Saldo Simpanan Mengendap</span>
+              <span class="stat-badge orange">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                Likuiditas Sehat
+              </span>
+            </div>
+            <div class="stat-value" style="font-size: 2.6rem; margin-bottom: 0.25rem;">
+              <span id="kpi-saldo">-</span>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1.5rem;">
+              Rata-rata saldo akhir mengendap per rekening nasabah di seluruh 77 distrik.
+            </p>
+          </div>
+
+          <!-- Metrik Cepat Finansial di Dalam Kartu -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; border-top: 1px solid var(--border-light); padding-top: 1.25rem;">
+            <div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">SURPLUS KAS</div>
+              <div id="kpi-surplus" style="font-size: 1.15rem; font-weight: 800; color: #ff6b00; margin-top: 0.2rem;">-</div>
+            </div>
+            <div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">TOTAL REKENING</div>
+              <div id="kpi-rekening" style="font-size: 1.15rem; font-weight: 800; color: var(--text-main); margin-top: 0.2rem;">-</div>
+            </div>
+            <div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">TOTAL NASABAH</div>
+              <div id="kpi-nasabah" style="font-size: 1.15rem; font-weight: 800; color: var(--text-main); margin-top: 0.2rem;">-</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Income & Expenses Stack -->
+        <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+          <div class="stat-card">
+            <div class="stat-header">
+              <span class="stat-label">Total Uang Masuk</span>
+              <div class="stat-icon orange">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+              </div>
+            </div>
+            <div class="stat-value" id="kpi-masuk" style="color: #ff6b00;">-</div>
+            <div class="stat-badge orange">Setoran Tunai &amp; Transfer Masuk</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-header">
+              <span class="stat-label">Total Uang Keluar</span>
+              <div class="stat-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+              </div>
+            </div>
+            <div class="stat-value" id="kpi-keluar" style="color: var(--text-main);">-</div>
+            <div class="stat-badge subtle">Penarikan Tunai &amp; Kliring Biaya</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Stat Cards Tambahan -->
+      <div class="grid-cards">
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Volume Transaksi</span>
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="kpi-transaksi">-</div>
+          <div class="stat-badge subtle">Transaksi Finansial Tervalidasi</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Rasio Kredit Bermasalah (NPL)</span>
+            <div class="stat-icon rose">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="kpi-npl" style="color: #ef4444;">-</div>
+          <div class="stat-badge rose">76 Kontrak Status B &amp; D</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Total Plafon Kredit</span>
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="kpi-pinjaman">-</div>
+          <div class="stat-badge subtle">682 Pinjaman Terealisasi</div>
+        </div>
+      </div>
+
+      <!-- Grafik Utama: Dinamika Keuangan Bulanan -->
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Dinamika Arus Kas &amp; Volume Transaksi Bulanan (1993 - 1998)</h3>
+              <p>Perbandingan volume uang masuk (oranye), uang keluar (abu-abu), dan garis tren transaksi (hitam).</p>
+            </div>
+          </div>
+          <div id="plot-monthly-trend" class="plot-container"></div>
+        </div>
+      </div>
+
+      <!-- Grafik Saldo & Status Pinjaman -->
+      <div class="charts-grid two-cols">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Tren Pertumbuhan Rata-rata Saldo Rekening</h3>
+              <p>Perkembangan saldo rata-rata per nasabah sepanjang 72 bulan.</p>
+            </div>
+          </div>
+          <div id="plot-saldo-trend" class="plot-container"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Distribusi Status Portofolio Pinjaman</h3>
+              <p>Proporsi pinjaman lancar versus bermasalah / gagal bayar.</p>
+            </div>
+          </div>
+          <div id="plot-loan-dist" class="plot-container"></div>
+        </div>
+      </div>
+
+      <!-- Banner Demografi & Kartu -->
+      <div class="charts-grid two-cols">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Komposisi Gender Pemilik Rekening</h3>
+              <p>Didekode dari kolom birth_number (bulan +50 untuk perempuan).</p>
+            </div>
+          </div>
+          <div id="plot-gender-dist" class="plot-container" style="min-height: 280px;"></div>
+        </div>
+
+        <div class="gradient-banner">
+          <h3>Penetrasi Produk Kartu Bank</h3>
+          <p>
+            Pada periode perbankan Ceko 1990-an, sebagian besar nasabah (80.2%) beroperasi tanpa kartu pembayaran fisik:
+          </p>
+          <div style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 0.65rem;">
+            <div style="background: rgba(255,255,255,0.2); padding: 0.6rem 1rem; border-radius: var(--radius-xs); display: flex; justify-content: space-between;">
+              <span>Classic Card (Reguler)</span>
+              <strong>659 Nasabah (14.6%)</strong>
+            </div>
+            <div style="background: rgba(255,255,255,0.2); padding: 0.6rem 1rem; border-radius: var(--radius-xs); display: flex; justify-content: space-between;">
+              <span>Junior Card (Pelajar/Muda)</span>
+              <strong>145 Nasabah (3.2%)</strong>
+            </div>
+            <div style="background: rgba(255,255,255,0.2); padding: 0.6rem 1rem; border-radius: var(--radius-xs); display: flex; justify-content: space-between;">
+              <span>Gold Card (Prioritas/VIP)</span>
+              <strong>88 Nasabah (2.0%)</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- 2. EKSPLORASI OLAP                                                  -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="page-olap" class="page-section">
+      <div class="page-hero">
+        <div>
+          <h2>Eksplorasi Kubus Data OLAP</h2>
+          <p>Analisis multi-dimensi dengan operasi Roll-Up (agregasi), Drill-Down (perincian), dan Slicing &amp; Dicing.</p>
+        </div>
+        <div class="live-pill">
+          <span class="live-dot"></span>
+          <span>Kubus 6.371 Titik Agregasi</span>
+        </div>
+      </div>
+
+      <div class="info-card cyan">
+        <div class="info-card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+          Landasan Konseptual: Paradigma Pemrosesan Data OLTP vs OLAP
+        </div>
+        <p>
+          <strong>Sistem OLTP:</strong> Fokus pada operasional transaksi harian (insert/update cepat, ternormalisasi 3NF).<br>
+          <strong>Sistem OLAP:</strong> Menggunakan struktur Star Schema denormalisasi yang dioptimalkan untuk query pelaporan multi-dimensi (waktu, wilayah, gender, dan jenis transaksi) secara instan tanpa membebani basis data operasional.
+        </p>
+      </div>
+
+      <!-- Filter Bar Slicing Controls -->
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label>Filter Tahun</label>
+          <select id="olap-filter-tahun" class="filter-select">
+            <option value="SEMUA">Semua Tahun (1993 - 1998)</option>
+            <option value="1993">1993</option>
+            <option value="1994">1994</option>
+            <option value="1995">1995</option>
+            <option value="1996">1996</option>
+            <option value="1997">1997</option>
+            <option value="1998">1998</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Filter Wilayah</label>
+          <select id="olap-filter-wilayah" class="filter-select">
+            <option value="SEMUA">Semua Wilayah</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Arah Arus Kas</label>
+          <select id="olap-filter-arah" class="filter-select">
+            <option value="SEMUA">Semua Arah</option>
+            <option value="Masuk">Masuk (Pemasukan)</option>
+            <option value="Keluar">Keluar (Pengeluaran)</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Granularitas (Roll-Up / Drill-Down)</label>
+          <select id="olap-filter-waktu" class="filter-select">
+            <option value="tahun">Tahunan (Roll-Up)</option>
+            <option value="kuartal">Kuartalan (Sedang)</option>
+            <option value="tahun_bulan" selected>Bulanan (Drill-Down)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Grafik OLAP -->
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Dinamika Transaksi Berdasarkan Dimensi Waktu</h3>
+              <p>Respon otomatis terhadap aksi drill-down bulanan atau roll-up tahunan.</p>
+            </div>
+          </div>
+          <div id="plot-olap-time" class="plot-container"></div>
+        </div>
+      </div>
+
+      <div class="charts-grid two-cols">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Perbandingan Arus Kas per Wilayah</h3>
+              <p>Uang masuk versus uang keluar di 8 wilayah utama Republik Ceko.</p>
+            </div>
+          </div>
+          <div id="plot-olap-region" class="plot-container"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Proporsi Jenis Operasi Transaksi</h3>
+              <p>Komposisi setoran tunai, transfer, dan penarikan kas.</p>
+            </div>
+          </div>
+          <div id="plot-olap-operation" class="plot-container"></div>
+        </div>
+      </div>
+
+      <!-- Tabel Kubus Ringkas -->
+      <div class="table-card">
+        <div style="padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--border-light); display: flex; justify-content: space-between; align-items: center;">
+          <h3 style="font-size: 0.95rem; font-weight: 700; color: var(--text-main);">Sampel Data Kubus Agregat Teratas</h3>
+          <span style="font-size: 0.78rem; color: var(--text-muted); font-weight: 600;">15 Kombinasi Dimensi Aktif</span>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Tahun-Bulan</th>
+                <th>Kuartal</th>
+                <th>Wilayah</th>
+                <th>Gender</th>
+                <th>Arah</th>
+                <th>Operasi</th>
+                <th style="text-align: right;">Jumlah Transaksi</th>
+                <th style="text-align: right;">Nominal Total</th>
+              </tr>
+            </thead>
+            <tbody id="olap-table-body">
+              <!-- Diisi via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- 3. SEGMENTASI RFM                                                   -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="page-rfm" class="page-section">
+      <div class="page-hero">
+        <div>
+          <h2>Segmentasi Nasabah: Model RFM</h2>
+          <p>Segmentasi perilaku transaksi berbasis Recency, Frequency, dan Monetary pada jendela 12 bulan.</p>
+        </div>
+        <div class="live-pill">
+          <span class="live-dot"></span>
+          <span>4 Segmen Perbankan</span>
+        </div>
+      </div>
+
+      <div class="info-card emerald">
+        <div class="info-card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><path d="M16 12l-4-4-4 4M12 8v8"></path></svg>
+          Metodologi Perhitungan RFM Bebas Distorsi Otomatis
+        </div>
+        <p>
+          Transaksi otomatis perbankan (Bunga simpanan UROK, Biaya layanan SLUZBY, Denda SANKC. UROK) <strong>dieliminasi dari perhitungan</strong> agar skor <em>Recency</em> murni mengukur inisiatif interaksi nasabah.
+          Skor 1 sampai 5 ditetapkan menggunakan kuantil data (Q1-Q5).
+        </p>
+      </div>
+
+      <!-- Tabel Ringkasan Segmen -->
+      <div class="table-card">
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Segmen Nasabah</th>
+                <th style="text-align: right;">Jumlah Nasabah</th>
+                <th style="text-align: right;">Proporsi</th>
+                <th style="text-align: right;">Rata-rata Recency</th>
+                <th style="text-align: right;">Rata-rata Frekuensi</th>
+                <th style="text-align: right;">Rata-rata Nominal (M)</th>
+                <th style="text-align: right;">Total Kontribusi Dana</th>
+              </tr>
+            </thead>
+            <tbody id="rfm-table-body">
+              <!-- Diisi via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Grafik RFM -->
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Proporsi Populasi Nasabah vs Kontribusi Total Dana</h3>
+              <p>Perbandingan jumlah nasabah (kiri) versus volume perputaran uang yang dihasilkan bagi bank (kanan).</p>
+            </div>
+          </div>
+          <div id="plot-rfm-composition" class="plot-container" style="min-height: 380px;"></div>
+        </div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Peta Sebaran Nasabah: Recency vs Monetary (Ukuran Titik = Frekuensi)</h3>
+              <p>Distribusi 1.500 sampel representatif nasabah dalam ruang koordinat keaktifan dan nilai transaksi.</p>
+            </div>
+          </div>
+          <div id="plot-rfm-scatter" class="plot-container" style="min-height: 440px;"></div>
+        </div>
+      </div>
+
+      <!-- Rekomendasi CRM -->
+      <div class="charts-grid two-cols">
+        <div class="info-card emerald">
+          <div class="info-card-title">Rekomendasi CRM: Champions &amp; Loyal</div>
+          <p>
+            <strong>Profil:</strong> Sangat aktif (Recency 5-8 hari lalu), frekuensi tinggi (56-67 transaksi setahun), menyumbang lebih dari 50% total dana bank.<br>
+            <strong>Strategi:</strong> Berikan fasilitas Gold Card bebas iuran tahunan, penawaran produk investasi deposito bunga khusus, dan prioritas layanan counter.
+          </p>
+        </div>
+
+        <div class="info-card purple">
+          <div class="info-card-title">Rekomendasi CRM: At-Risk &amp; Low Value</div>
+          <p>
+            <strong>Profil:</strong> Dulu bernilai tinggi namun keaktifan mulai surut (Recency rata-rata 19 hari atau lebih lama).<br>
+            <strong>Strategi:</strong> Jalankan program retensi nasabah, notifikasi promosi digital, dan survei kepuasan nasabah sebelum nasabah menutup rekening.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- 4. PREDIKSI PINJAMAN BERMASALAH                                     -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="page-loan" class="page-section">
+      <div class="page-hero">
+        <div>
+          <h2>Data Mining: Klasifikasi Risiko Kredit</h2>
+          <p>Penerapan algoritma Decision Tree untuk memprediksi potensi gagal bayar (Status B dan D).</p>
+        </div>
+        <div class="live-pill">
+          <span class="live-dot"></span>
+          <span>Decision Tree Anti-Leakage</span>
+        </div>
+      </div>
+
+      <div class="info-card purple">
+        <div class="info-card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          Integritas Pemodelan: Pencegahan Data Leakage
+        </div>
+        <p>
+          Seluruh variabel penjelas historis (saldo minimum, saldo rata-rata, rasio cerukan) diekstrak <strong>hanya dari transaksi sebelum tanggal pinjaman diajukan</strong>.
+          Model diparameterkan dengan bobot seimbang (<code>class_weight='balanced'</code>) untuk mengatasi rasio ketidakseimbangan kelas 1:8 (76 pinjaman bermasalah dari total 682 pinjaman).
+        </p>
+      </div>
+
+      <!-- Stat Cards Metrik Evaluasi Model -->
+      <div class="grid-cards">
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Akurasi Model</span>
+            <div class="stat-icon emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="loan-acc">-</div>
+          <div class="stat-badge emerald">Data Uji (Test Set, N=171)</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Recall / Sensitivitas</span>
+            <div class="stat-icon orange">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="loan-recall" style="color: #ff6b00;">-</div>
+          <div class="stat-badge orange">Deteksi Nasabah Berisiko</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Area Under ROC (AUC)</span>
+            <div class="stat-icon sky">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="loan-auc">-</div>
+          <div class="stat-badge subtle">Diskriminasi Kelas Kuat</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Spesifisitas</span>
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="loan-spec">-</div>
+          <div class="stat-badge subtle">Akurasi Kredit Lancar</div>
+        </div>
+      </div>
+
+      <!-- Visualisasi Matriks Konfusi & Feature Importance -->
+      <div class="charts-grid two-cols">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Matriks Konfusi (Confusion Matrix Data Uji)</h3>
+              <p>Perbandingan hasil klasifikasi model vs status aktual kredit.</p>
+            </div>
+          </div>
+          <div id="plot-confusion-matrix" class="plot-container"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h3>Atribut Paling Berpengaruh (Feature Importance)</h3>
+              <p>Tingkat signifikansi fitur dalam membelah cabang keputusan.</p>
+            </div>
+          </div>
+          <div id="plot-feature-importance" class="plot-container"></div>
+        </div>
+      </div>
+
+      <!-- Aturan Keputusan Pohon -->
+      <div class="chart-card" style="margin-bottom: 1.75rem;">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <h3>Aturan Pohon Keputusan (Decision Rules IF-THEN)</h3>
+            <p>Kaidah logis yang dapat diaudit langsung oleh analis dan komite kredit bank.</p>
+          </div>
+        </div>
+        <div id="tree-rules-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+          <!-- Diisi via JS -->
+        </div>
+      </div>
+
+      <!-- Simulator Interaktif Risiko Kredit (Dark Card Gaya Raxon "My Savings Goals") -->
+      <div class="sim-container">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+          <div>
+            <h3 style="font-size: 1.25rem; font-weight: 800; color: #ffffff;">Simulasi Interaktif: Evaluasi Risiko Calon Peminjam</h3>
+            <p style="color: #94a3b8; font-size: 0.85rem; margin-top: 0.2rem;">
+              Uji coba inferensi model Decision Tree secara langsung berdasarkan indikator saldo dan beban cicilan:
+            </p>
+          </div>
+          <span class="badge neutral" style="background: #1e293b; color: #94a3b8; border: 1px solid #334155;">Model Inferensi v1.0</span>
+        </div>
+
+        <div class="sim-grid">
+          <div class="sim-input">
+            <label>Saldo Minimum 3 Bulan (CZK)</label>
+            <input type="number" id="sim-min-bal" value="1500" step="500">
+          </div>
+          <div class="sim-input">
+            <label>Jumlah Transaksi Sebelum Pengajuan</label>
+            <input type="number" id="sim-n-trans" value="15" step="1">
+          </div>
+          <div class="sim-input">
+            <label>Angsuran Bulanan (CZK)</label>
+            <input type="number" id="sim-payments" value="4500" step="500">
+          </div>
+          <div class="sim-input">
+            <label>Rata-rata Gaji Wilayah Domisili (CZK)</label>
+            <input type="number" id="sim-salary" value="8500" step="500">
+          </div>
+        </div>
+
+        <button id="btn-simulasi" class="sim-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+          Jalankan Evaluasi Risiko
+        </button>
+
+        <div id="sim-result" class="sim-result"></div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- 5. KUALITAS DATA & GOVERNANCE                                       -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="page-quality" class="page-section">
+      <div class="page-hero">
+        <div>
+          <h2>Data Quality &amp; Governance</h2>
+          <p>Audit komprehensif mutu data mentah perbankan sebelum vs sesudah proses data cleansing.</p>
+        </div>
+        <div class="live-pill">
+          <span class="live-dot"></span>
+          <span>DAMA Quality Framework</span>
+        </div>
+      </div>
+
+      <!-- Stat Audit Cards -->
+      <div class="grid-cards">
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Total Pengujian Audit</span>
+            <div class="stat-icon sky">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="dq-total-checks">-</div>
+          <div class="stat-badge subtle">8 Berkas Data Mentah .asc</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Isu Data Pra-Cleansing</span>
+            <div class="stat-icon rose">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="dq-issues-pre" style="color: #ef4444;">-</div>
+          <div class="stat-badge rose">Terdeteksi pada Profiling</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-header">
+            <span class="stat-label">Tingkat Penyelesaian Pasca-Cleansing</span>
+            <div class="stat-icon emerald">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+          </div>
+          <div class="stat-value" id="dq-clean-post" style="color: #10b981;">-</div>
+          <div class="stat-badge emerald">100% Ditangani Terstandar</div>
+        </div>
+      </div>
+
+      <!-- Filter & Pencarian Audit -->
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label>Filter Dimensi Kualitas</label>
+          <select id="dq-filter-dimensi" class="filter-select">
+            <option value="SEMUA">Semua Dimensi</option>
+          </select>
+        </div>
+        <div class="filter-group" style="flex: 1; min-width: 250px;">
+          <label>Pencarian Kolom / Deskripsi Isu</label>
+          <input type="text" id="dq-search" class="filter-select" placeholder="Ketik nama kolom, tabel, atau isu...">
+        </div>
+      </div>
+
+      <!-- Tabel Audit Kualitas Data -->
+      <div class="table-card">
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Tabel &amp; Kolom</th>
+                <th>Dimensi DAMA</th>
+                <th>Deskripsi Isu Kualitas Data</th>
+                <th style="text-align: right;">Jumlah Sebelum</th>
+                <th style="text-align: right;">Jumlah Sesudah</th>
+                <th>Status Audit</th>
+                <th>Tindakan Cleansing</th>
+              </tr>
+            </thead>
+            <tbody id="dq-table-body">
+              <!-- Diisi via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- 6. ARSITEKTUR BI & STAR SCHEMA                                      -->
+    <!-- ------------------------------------------------------------------- -->
+    <section id="page-architecture" class="page-section">
+      <div class="page-hero">
+        <div>
+          <h2>Arsitektur Business Intelligence</h2>
+          <p>Alur pemrosesan data end-to-end dari sumber operasional (OLTP), ETL, Data Warehouse, hingga visualisasi.</p>
+        </div>
+        <div class="live-pill">
+          <span class="live-dot"></span>
+          <span>Desain Star Schema</span>
+        </div>
+      </div>
+
+      <!-- Pipeline Diagram Visual Minimalis -->
+      <div class="arch-flow">
+        <div class="arch-card">
+          <div class="arch-badge-num">1</div>
+          <h4>Sumber Data OLTP</h4>
+          <p>8 berkas transaksional (.asc) Berka Bank (1993-1998): account, client, disp, trans, loan, card, order, district.</p>
+        </div>
+        <div class="arch-card">
+          <div class="arch-badge-num">2</div>
+          <h4>Pipa ETL (Python)</h4>
+          <p>Profiling data mentah, imputasi distrik 69, pemecahan sandi birth_number, standarisasi kode Ceko, surrogate key.</p>
+        </div>
+        <div class="arch-card">
+          <div class="arch-badge-num">3</div>
+          <h4>Data Warehouse</h4>
+          <p>Star Schema dimensional: 4 Tabel Dimensi (Date, Account, District, Trans Type) &amp; 2 Tabel Fakta (Transaction, Loan).</p>
+        </div>
+        <div class="arch-card">
+          <div class="arch-badge-num">4</div>
+          <h4>Analytics &amp; Mining</h4>
+          <p>Kubus OLAP multi-dimensi, Segmentasi Nasabah RFM (Kuantil), dan Klasifikasi Risiko Kredit (Decision Tree).</p>
+        </div>
+        <div class="arch-card">
+          <div class="arch-badge-num">5</div>
+          <h4>Web Dashboard</h4>
+          <p>Web statis interaktif (HTML, CSS, JS, Plotly.js) dideploy di GitHub Pages membaca data agregasi berbobot ringan.</p>
+        </div>
+      </div>
+
+      <!-- Diagram Skema Bintang (Star Schema Cards) -->
+      <div class="chart-card" style="margin-bottom: 1.75rem;">
+        <div class="chart-header">
+          <div class="chart-title-group">
+            <h3>Desain Model Dimensional: Skema Bintang (Star Schema)</h3>
+            <p>Pemisahan entitas tabel fakta terpusat dan tabel dimensi pendukung.</p>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem;">
+          
+          <!-- Fact 1 -->
+          <div style="background: #fff8f4; border: 1.5px solid #ff6b00; border-radius: var(--radius-sm); padding: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <span style="font-weight: 800; color: #ff6b00; font-size: 0.95rem;">FACT_TRANSACTION</span>
+              <span class="badge orange">1.056.320 Baris</span>
+            </div>
+            <ul style="font-size: 0.8rem; color: #475569; list-style: none; line-height: 1.7;">
+              <li><strong>PK:</strong> <code>trans_id</code></li>
+              <li><strong>FK:</strong> <code>date_key</code> (dim_date)</li>
+              <li><strong>FK:</strong> <code>account_key</code> (dim_account)</li>
+              <li><strong>FK:</strong> <code>trans_type_key</code> (dim_transaction_type)</li>
+              <li><strong>Measures:</strong> <code>amount, balance</code></li>
+              <li><strong>Attributes:</strong> <code>bank, account_partner</code></li>
+            </ul>
+          </div>
+
+          <!-- Fact 2 -->
+          <div style="background: #f0fdf4; border: 1.5px solid #10b981; border-radius: var(--radius-sm); padding: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <span style="font-weight: 800; color: #10b981; font-size: 0.95rem;">FACT_LOAN</span>
+              <span class="badge success">682 Baris</span>
+            </div>
+            <ul style="font-size: 0.8rem; color: #475569; list-style: none; line-height: 1.7;">
+              <li><strong>PK:</strong> <code>loan_id</code></li>
+              <li><strong>FK:</strong> <code>account_key</code> (dim_account)</li>
+              <li><strong>FK:</strong> <code>date_key</code> (dim_date)</li>
+              <li><strong>Measures:</strong> <code>amount, duration, payments</code></li>
+              <li><strong>Attributes:</strong> <code>status, status_name</code></li>
+              <li><strong>Target:</strong> <code>is_problematic</code> (B &amp; D)</li>
+            </ul>
+          </div>
+
+          <!-- Dim 1 -->
+          <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <span style="font-weight: 700; color: #0f172a; font-size: 0.9rem;">DIM_ACCOUNT</span>
+              <span class="badge neutral">4.501 Baris</span>
+            </div>
+            <ul style="font-size: 0.8rem; color: #64748b; list-style: none; line-height: 1.7;">
+              <li><strong>Surrogate PK:</strong> <code>account_key</code> (-1 Unknown)</li>
+              <li><strong>FK:</strong> <code>district_key</code> (dim_district)</li>
+              <li><strong>Demografi:</strong> <code>gender, birth_date, age, age_group</code></li>
+              <li><strong>Karakteristik:</strong> <code>card_type, frequency, open_date</code></li>
+            </ul>
+          </div>
+
+          <!-- Dim 2 -->
+          <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <span style="font-weight: 700; color: #0f172a; font-size: 0.9rem;">DIM_DATE</span>
+              <span class="badge neutral">2.192 Baris</span>
+            </div>
+            <ul style="font-size: 0.8rem; color: #64748b; list-style: none; line-height: 1.7;">
+              <li><strong>Surrogate PK:</strong> <code>date_key</code> (YYYYMMDD int)</li>
+              <li><strong>Atribut:</strong> <code>date, year, quarter, month, day</code></li>
+              <li><strong>Deskriptif:</strong> <code>quarter_name, month_name, day_name</code></li>
+              <li><strong>Flag:</strong> <code>is_weekend</code></li>
+            </ul>
+          </div>
+
+          <!-- Dim 3 -->
+          <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <span style="font-weight: 700; color: #0f172a; font-size: 0.9rem;">DIM_DISTRICT</span>
+              <span class="badge neutral">78 Baris</span>
+            </div>
+            <ul style="font-size: 0.8rem; color: #64748b; list-style: none; line-height: 1.7;">
+              <li><strong>Surrogate PK:</strong> <code>district_key</code> (-1 Unknown)</li>
+              <li><strong>Geografis:</strong> <code>district_name, region (Wilayah)</code></li>
+              <li><strong>Sosioekonomi:</strong> <code>n_inhabitants, avg_salary</code></li>
+              <li><strong>Indikator:</strong> <code>unemploy_rate_96, crime_rate_96</code></li>
+            </ul>
+          </div>
+
+          <!-- Dim 4 -->
+          <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+              <span style="font-weight: 700; color: #0f172a; font-size: 0.9rem;">DIM_TRANSACTION_TYPE</span>
+              <span class="badge neutral">16 Baris</span>
+            </div>
+            <ul style="font-size: 0.8rem; color: #64748b; list-style: none; line-height: 1.7;">
+              <li><strong>Surrogate PK:</strong> <code>trans_type_key</code> (-1 Unknown)</li>
+              <li><strong>Arah:</strong> <code>direction</code> (Masuk, Keluar)</li>
+              <li><strong>Operasi:</strong> <code>operation_name</code> (Setoran, Transfer, Penarikan)</li>
+              <li><strong>Karakteristik:</strong> <code>k_symbol_name</code> (Bunga, Asuransi, dll)</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Tabel Perbandingan OLTP vs Data Warehouse -->
+      <div class="table-card">
+        <div style="padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--border-light);">
+          <h3 style="font-size: 0.95rem; font-weight: 700; color: var(--text-main);">Perbandingan Karakteristik: Sistem OLTP vs Data Warehouse (Star Schema)</h3>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Dimensi Perbandingan</th>
+                <th>Sistem OLTP Berka (Operasional)</th>
+                <th>Data Warehouse Bank Berka (Star Schema)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Tujuan Utama</strong></td>
+                <td>Pencatatan mutasi transaksi harian secara atomik</td>
+                <td>Analisis tren bisnis historis dan pendukung keputusan</td>
+              </tr>
+              <tr>
+                <td><strong>Model Relasional</strong></td>
+                <td>Normalisasi 3NF dengan relasi banyak tabel (.asc)</td>
+                <td>Denormalisasi Star Schema berpusat pada tabel fakta</td>
+              </tr>
+              <tr>
+                <td><strong>Operasi Basis Data</strong></td>
+                <td>Transaksi atomik Insert, Update, Delete bervolume tinggi</td>
+                <td>Operasi Batch Read (SELECT) dengan fungsi agregasi</td>
+              </tr>
+              <tr>
+                <td><strong>Penanganan Integritas</strong></td>
+                <td>Kunci alami (natural key) sistemik</td>
+                <td>Surrogate Keys dengan penampung data yatim (Key -1 Unknown)</td>
+              </tr>
+              <tr>
+                <td><strong>Performa Analitik</strong></td>
+                <td>Lambat pada join tabel majemuk</td>
+                <td>Sangat cepat karena jalur join langsung fakta ke dimensi</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Matriks Penyelarasan Strategis: KPQ ke KPI -->
+      <div class="table-card">
+        <div style="padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--border-light);">
+          <h3 style="font-size: 0.95rem; font-weight: 700; color: var(--text-main);">Matriks Penyelarasan Strategis: Key Performance Questions (KPQ) ke KPI</h3>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Dimensi Strategis</th>
+                <th>Key Performance Question (Kebutuhan Bisnis)</th>
+                <th>Key Performance Indicator (Metrik Terukur)</th>
+                <th>Hasil Capaian Analisis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Likuiditas &amp; Arus Kas</strong></td>
+                <td>Seberapa sehat rasio pemasukan terhadap pengeluaran serta total saldo mengendap di bank?</td>
+                <td>Total Uang Masuk, Total Uang Keluar, Rata-rata Saldo Rekening</td>
+                <td><span class="badge orange">Surplus Kas +197 Miliar CZK</span></td>
+              </tr>
+              <tr>
+                <td><strong>Manajemen Portofolio Kredit</strong></td>
+                <td>Berapa tingkat risiko gagal bayar pada portofolio pinjaman yang disalurkan?</td>
+                <td>Non-Performing Loan (NPL) Ratio (Status B &amp; D)</td>
+                <td><span class="badge danger">NPL 11.14% (76 Kontrak)</span></td>
+              </tr>
+              <tr>
+                <td><strong>Skala Operasional &amp; Nasabah</strong></td>
+                <td>Berapa kapasitas volume transaksi dan penetrasi rekening aktif yang dikelola?</td>
+                <td>Total Rekening Aktif, Total Nasabah, Total Transaksi</td>
+                <td><span class="badge success">4.500 Rekening (1,05 Juta Transaksi)</span></td>
+              </tr>
+              <tr>
+                <td><strong>Retensi &amp; Nilai Nasabah</strong></td>
+                <td>Bagaimana sebaran nasabah bernilai tinggi serta nasabah yang berisiko mengalami churn?</td>
+                <td>Model Segmentasi RFM (Recency, Frequency, Monetary)</td>
+                <td><span class="badge info">Champions 12.6%, At-Risk 27.6%</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer>
+    <div style="max-width: 1440px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.35rem; align-items: center;">
+      <p style="font-weight: 700; color: var(--text-main);">Bank Berka Business Intelligence Platform</p>
+      <p>Sistem Pelaporan &amp; Intelijen Bisnis Perbankan Berbasis Web Statis</p>
+      <p style="font-size: 0.76rem; color: var(--text-light);">Tim Analis &amp; Pengembang: Mukaromah &amp; Sevira (S1 Teknik Informatika, Universitas Negeri Malang)</p>
+    </div>
+  </footer>
+
+  <!-- Script Logika -->
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "judul": "Ringkasan Eksekutif KPI Bank Berka (1993 - 1998)",
+  "diperbarui": "2026-11-29 19:22:53",
+  "periode": {
+    "awal": "1993-01-01",
+    "akhir": "1998-12-31",
+    "total_bulan": 72
+  },
+  "metrik_utama": {
+    "total_rekening": 4500,
+    "total_nasabah": 5369,
+    "total_transaksi": 1056320,
+    "total_uang_masuk": 3227472424.5,
+    "total_uang_keluar": 3030321135.8,
+    "total_volume_transaksi": 6257793560.3,
+    "rata2_saldo_rekening": 43808.94,
+    "total_saldo_akhir": 197140234.2,
+    "total_pinjaman": 682,
+    "pinjaman_bermasalah": 76,
+    "pinjaman_lancar": 606,
+    "persen_pinjaman_bermasalah": 11.14,
+    "total_nominal_pinjaman": 103261740.0
+  },
+  "distribusi_status_pinjaman": {
+    "Berjalan, Lancar": 403,
+    "Selesai, Lunas": 203,
+    "Berjalan, Menunggak": 45,
+    "Selesai, Tidak Lunas": 31
+  },
+  "distribusi_gender": {
+    "Laki-laki": 2292,
+    "Perempuan": 2208
+  },
+  "distribusi_kartu": {
+    "Tidak Ada Kartu": 3608,
+    "Classic": 659,
+    "Junior": 145,
+    "Gold": 88
+  }
+}
