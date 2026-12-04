@@ -177,7 +177,7 @@ print(f"  - Tersimpan: data/olap_cube.csv ({len(cube):,} baris, ukuran: {cube_si
 # ---------------------------------------------------------------------------
 # 5. Segmentasi RFM (rfm_segmen.csv & rfm_sampel.csv)
 # ---------------------------------------------------------------------------
-print("5. Menghitung Model Segmentasi Nasabah RFM...")
+print("5. Menghitung Model Segmentasi Rekening RFM...")
 
 # Parameter RFM:
 # Tanggal acuan: 1998-12-31
@@ -243,15 +243,15 @@ rfm["wilayah"] = rfm["district_key"].map(dim_dist_valid["region"]).fillna("Tidak
 
 # Agregasi rfm_segmen.csv
 rfm_segmen = rfm.groupby("segmen").agg(
-    n_nasabah=("account_key", "count"),
+    n_rekening=("account_key", "count"),
     avg_recency=("recency_days", "mean"),
     avg_frequency=("frequency", "mean"),
     avg_monetary=("monetary", "mean"),
     total_monetary=("monetary", "sum")
 ).reset_index()
 
-total_nasabah_rfm = len(rfm)
-rfm_segmen["persen_nasabah"] = (rfm_segmen["n_nasabah"] / total_nasabah_rfm * 100).round(2)
+total_rekening_rfm = len(rfm)
+rfm_segmen["persen_rekening"] = (rfm_segmen["n_rekening"] / total_rekening_rfm * 100).round(2)
 rfm_segmen["avg_recency"] = rfm_segmen["avg_recency"].round(1)
 rfm_segmen["avg_frequency"] = rfm_segmen["avg_frequency"].round(1)
 rfm_segmen["avg_monetary"] = rfm_segmen["avg_monetary"].round(2)
@@ -265,8 +265,7 @@ rfm_segmen = rfm_segmen.sort_values("urutan").drop(columns=["urutan"])
 rfm_segmen.to_csv(DATA / "rfm_segmen.csv", index=False)
 print(f"  - Tersimpan: data/rfm_segmen.csv ({len(rfm_segmen)} segmen)")
 
-# rfm_sampel.csv: ambil 1.000 sampel acak terstratifikasi (atau seluruh data nasabah 1998, 4.380 nasabah)
-# Karena 4.380 nasabah hanya berukuran ~250 KB CSV, kita simpan 1.500 sampel representatif agar sangat ringan di browser
+# Sampel acak sederhana hingga 1.500 rekening; bukan sampel terstratifikasi.
 sampel_rfm = rfm.sample(n=min(1500, len(rfm)), random_state=42).copy()
 sampel_rfm = sampel_rfm[[
     "account_key", "gender", "wilayah", "age", "age_group",

@@ -160,7 +160,7 @@
         <div class="stat-card" style="padding: 2rem;">
           <div>
             <div class="stat-header">
-              <span class="stat-label">Total Saldo Simpanan Mengendap</span>
+              <span class="stat-label">Rata-rata Saldo Akhir per Rekening</span>
               <span class="stat-badge orange">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
                 Likuiditas Sehat
@@ -273,7 +273,7 @@
           <div class="chart-header">
             <div class="chart-title-group">
               <h3>Tren Pertumbuhan Rata-rata Saldo Rekening</h3>
-              <p>Perkembangan saldo rata-rata per nasabah sepanjang 72 bulan.</p>
+              <p>Rata-rata saldo terakhir per rekening yang bertransaksi pada setiap bulan.</p>
             </div>
           </div>
           <div id="plot-saldo-trend" class="plot-container"></div>
@@ -461,8 +461,8 @@
     <section id="page-rfm" class="page-section">
       <div class="page-hero">
         <div>
-          <h2>Segmentasi Nasabah: Model RFM</h2>
-          <p>Segmentasi perilaku transaksi berbasis Recency, Frequency, dan Monetary pada jendela 12 bulan.</p>
+          <h2>Segmentasi Rekening: Model RFM</h2>
+          <p>Unit analisis: rekening dengan transaksi non-otomatis pada 1 Januari sampai 31 Desember 1998. Tanggal acuan: 31 Desember 1998.</p>
         </div>
         <div class="live-pill">
           <span class="live-dot"></span>
@@ -477,9 +477,11 @@
         </div>
         <p>
           Transaksi otomatis perbankan (Bunga simpanan UROK, Biaya layanan SLUZBY, Denda SANKC. UROK) <strong>dieliminasi dari perhitungan</strong> agar skor <em>Recency</em> murni mengukur inisiatif interaksi nasabah.
-          Skor 1 sampai 5 ditetapkan menggunakan kuantil data (Q1-Q5).
+          Skor 1 sampai 5 ditetapkan menggunakan kuantil data (Q1-Q5). Monetary adalah total nominal transaksi masuk dan keluar non-otomatis. Satu nasabah dapat terkait dengan lebih dari satu rekening.
         </p>
       </div>
+
+      <p id="rfm-population" style="margin-bottom: 1rem; color: var(--text-muted);"></p>
 
       <!-- Tabel Ringkasan Segmen -->
       <div class="table-card">
@@ -487,13 +489,13 @@
           <table class="data-table">
             <thead>
               <tr>
-                <th>Segmen Nasabah</th>
-                <th style="text-align: right;">Jumlah Nasabah</th>
+                <th>Segmen Rekening</th>
+                <th style="text-align: right;">Jumlah Rekening</th>
                 <th style="text-align: right;">Proporsi</th>
                 <th style="text-align: right;">Rata-rata Recency</th>
                 <th style="text-align: right;">Rata-rata Frekuensi</th>
                 <th style="text-align: right;">Rata-rata Nominal (M)</th>
-                <th style="text-align: right;">Total Kontribusi Dana</th>
+                <th style="text-align: right;">Total Volume Transaksi</th>
               </tr>
             </thead>
             <tbody id="rfm-table-body">
@@ -508,8 +510,8 @@
         <div class="chart-card">
           <div class="chart-header">
             <div class="chart-title-group">
-              <h3>Proporsi Populasi Nasabah vs Kontribusi Total Dana</h3>
-              <p>Perbandingan jumlah nasabah (kiri) versus volume perputaran uang yang dihasilkan bagi bank (kanan).</p>
+              <h3>Proporsi Populasi Rekening vs Volume Transaksi</h3>
+              <p>Perbandingan jumlah rekening (kiri) versus volume transaksi non-otomatis (kanan).</p>
             </div>
           </div>
           <div id="plot-rfm-composition" class="plot-container" style="min-height: 380px;"></div>
@@ -520,8 +522,8 @@
         <div class="chart-card">
           <div class="chart-header">
             <div class="chart-title-group">
-              <h3>Peta Sebaran Nasabah: Recency vs Monetary (Ukuran Titik = Frekuensi)</h3>
-              <p>Distribusi 1.500 sampel representatif nasabah dalam ruang koordinat keaktifan dan nilai transaksi.</p>
+              <h3>Peta Sebaran Rekening: Recency vs Monetary (Ukuran Titik = Frekuensi)</h3>
+              <p>Distribusi sampel acak rekening dalam ruang koordinat keaktifan dan nilai transaksi.</p>
             </div>
           </div>
           <div id="plot-rfm-scatter" class="plot-container" style="min-height: 440px;"></div>
@@ -533,7 +535,7 @@
         <div class="info-card emerald">
           <div class="info-card-title">Rekomendasi CRM: Champions &amp; Loyal</div>
           <p>
-            <strong>Profil:</strong> Sangat aktif (Recency 5-8 hari lalu), frekuensi tinggi (56-67 transaksi setahun), menyumbang lebih dari 50% total dana bank.<br>
+            <strong>Profil:</strong> Sangat aktif (Recency 5-8 hari lalu), frekuensi tinggi (56-67 transaksi setahun), mencakup lebih dari 50% volume transaksi non-otomatis pada jendela RFM.<br>
             <strong>Strategi:</strong> Berikan fasilitas Gold Card bebas iuran tahunan, penawaran produk investasi deposito bunga khusus, dan prioritas layanan counter.
           </p>
         </div>
@@ -663,37 +665,48 @@
           <div>
             <h3 style="font-size: 1.25rem; font-weight: 800; color: #ffffff;">Simulasi Interaktif: Evaluasi Risiko Calon Peminjam</h3>
             <p style="color: #94a3b8; font-size: 0.85rem; margin-top: 0.2rem;">
-              Uji coba inferensi model Decision Tree secara langsung berdasarkan indikator saldo dan beban cicilan:
+              Evaluasi aturan Decision Tree yang diekspor dari hasil pelatihan. Isi indikator historis sebelum tanggal pengajuan pinjaman:
             </p>
           </div>
-          <span class="badge neutral" style="background: #1e293b; color: #94a3b8; border: 1px solid #334155;">Model Inferensi v1.0</span>
+          <span class="badge neutral" style="background: #1e293b; color: #94a3b8; border: 1px solid #334155;">Aturan Model Terlatih</span>
         </div>
 
         <div class="sim-grid">
           <div class="sim-input">
-            <label>Saldo Minimum 3 Bulan (CZK)</label>
-            <input type="number" id="sim-min-bal" value="1500" step="500">
+            <label for="sim-min-bal">Saldo Minimum 3 Bulan (CZK)</label>
+            <input type="number" id="sim-min-bal" value="1500" step="any" required>
           </div>
           <div class="sim-input">
-            <label>Jumlah Transaksi Sebelum Pengajuan</label>
-            <input type="number" id="sim-n-trans" value="15" step="1">
+            <label for="sim-n-trans">Jumlah Transaksi Sebelum Pengajuan</label>
+            <input type="number" id="sim-n-trans" value="15" step="1" min="0" required>
           </div>
           <div class="sim-input">
-            <label>Angsuran Bulanan (CZK)</label>
-            <input type="number" id="sim-payments" value="4500" step="500">
+            <label for="sim-payments">Angsuran Bulanan (CZK)</label>
+            <input type="number" id="sim-payments" value="4500" step="any" min="0" required>
           </div>
           <div class="sim-input">
-            <label>Rata-rata Gaji Wilayah Domisili (CZK)</label>
-            <input type="number" id="sim-salary" value="8500" step="500">
+            <label for="sim-salary">Rata-rata Gaji Wilayah Domisili (CZK)</label>
+            <input type="number" id="sim-salary" value="8500" step="any" min="0.01" required>
           </div>
         </div>
 
+        <div class="sim-grid">
+          <div class="sim-input">
+            <label for="sim-avg-bal">Rata-rata Saldo 3 Bulan (CZK)</label>
+            <input type="number" id="sim-avg-bal" value="20000" step="any" required>
+          </div>
+          <div class="sim-input">
+            <label for="sim-min-prior">Saldo Minimum Seluruh Riwayat Sebelum Pengajuan (CZK)</label>
+            <input type="number" id="sim-min-prior" value="1000" step="any" required>
+          </div>
+        </div>
+        <p id="sim-model-note" style="color: #cbd5e1; margin-bottom: 1rem;"></p>
         <button id="btn-simulasi" class="sim-btn">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
           Jalankan Evaluasi Risiko
         </button>
 
-        <div id="sim-result" class="sim-result"></div>
+        <div id="sim-result" class="sim-result" role="status" aria-live="polite"></div>
       </div>
     </section>
 
@@ -744,7 +757,7 @@
             </div>
           </div>
           <div class="stat-value" id="dq-clean-post" style="color: #10b981;">-</div>
-          <div class="stat-badge emerald">100% Ditangani Terstandar</div>
+          <div id="dq-progress-detail" class="stat-badge subtle">Menunggu hasil pemeriksaan</div>
         </div>
       </div>
 
@@ -821,7 +834,7 @@
         <div class="arch-card">
           <div class="arch-badge-num">4</div>
           <h4>Analytics &amp; Mining</h4>
-          <p>Kubus OLAP multi-dimensi, Segmentasi Nasabah RFM (Kuantil), dan Klasifikasi Risiko Kredit (Decision Tree).</p>
+          <p>Kubus OLAP multi-dimensi, Segmentasi Rekening RFM (Kuantil), dan Klasifikasi Risiko Kredit (Decision Tree).</p>
         </div>
         <div class="arch-card">
           <div class="arch-badge-num">5</div>
@@ -1013,7 +1026,7 @@
               </tr>
               <tr>
                 <td><strong>Retensi &amp; Nilai Nasabah</strong></td>
-                <td>Bagaimana sebaran nasabah bernilai tinggi serta nasabah yang berisiko mengalami churn?</td>
+                <td>Bagaimana sebaran rekening berdasarkan keaktifan dan volume transaksi non-otomatis?</td>
                 <td>Model Segmentasi RFM (Recency, Frequency, Monetary)</td>
                 <td><span class="badge info">Champions 12.6%, At-Risk 27.6%</span></td>
               </tr>
@@ -1037,6 +1050,7 @@
   </footer>
 
   <!-- Script Logika -->
+  <script src="js/analytics.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

@@ -766,6 +766,7 @@ table.data-table tr:hover td {
 }
 
 .sim-result {
+  color: #e2e8f0;
   margin-top: 1.25rem;
   padding: 1.25rem;
   border-radius: var(--radius-sm);

@@ -266,16 +266,18 @@ def parse_rules(tree, feature_names):
     ]
     
     rules = []
-    def recurse(node, path_rules):
+    def recurse(node, path_rules, conditions):
         if tree_.feature[node] != -2:
             name = feature_name[node]
             threshold = tree_.threshold[node]
             nama_id = feature_names_id.get(name, name)
             
             # Cabang Kiri (<= threshold)
-            recurse(tree_.children_left[node], path_rules + [f"{nama_id} <= {threshold:.2f}"])
+            recurse(tree_.children_left[node], path_rules + [f"{nama_id} <= {threshold:.2f}"],
+                    conditions + [{"fitur": name, "operator": "<=", "ambang": float(threshold)}])
             # Cabang Kanan (> threshold)
-            recurse(tree_.children_right[node], path_rules + [f"{nama_id} > {threshold:.2f}"])
+            recurse(tree_.children_right[node], path_rules + [f"{nama_id} > {threshold:.2f}"],
+                    conditions + [{"fitur": name, "operator": ">", "ambang": float(threshold)}])
         else:
             val = tree_.value[node][0]
             # Probabilitas kelas berbobot
@@ -284,12 +286,13 @@ def parse_rules(tree, feature_names):
             pred = "Bermasalah (Risiko Tinggi)" if prob_1 > prob_0 else "Lancar (Risiko Rendah)"
             rules.append({
                 "jalur_kondisi": path_rules,
+                "kondisi": conditions,
                 "prediksi": pred,
-                "probabilitas_bermasalah": round(float(prob_1), 4),
-                "probabilitas_lancar": round(float(prob_0), 4),
+                "probabilitas_bermasalah": float(prob_1),
+                "probabilitas_lancar": float(prob_0),
                 "sampel_daun": int(tree_.n_node_samples[node])
             })
-    recurse(0, [])
+    recurse(0, [], [])
     return rules
 
 tree_rules = parse_rules(dt_model, feature_cols)
@@ -303,12 +306,13 @@ loan_model_contract = {
     "judul": "Model Klasifikasi Risiko Gagal Bayar Pinjaman (Decision Tree)",
     "dibuat": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
     "algoritma": "Decision Tree Classifier",
+    "presisi_aturan": "full",
     "parameter_kunci": {
         "max_depth": 3,
         "min_samples_leaf": 15,
         "class_weight": "balanced",
         "random_state": 42,
-        "pembagian_data": "75% Train (511 nasabah), 25% Test (171 nasabah) Stratified"
+        "pembagian_data": "75% Train (511 pinjaman), 25% Test (171 pinjaman) Stratified"
     },
     "karakteristik_dataset": {
         "total_pinjaman": len(df_features),

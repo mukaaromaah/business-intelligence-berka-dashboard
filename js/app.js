@@ -220,7 +220,7 @@ function renderPageOverview() {
   document.getElementById('kpi-transaksi').textContent = formatAngka(m.total_transaksi);
   document.getElementById('kpi-masuk').textContent = formatNominal(m.total_uang_masuk) + ' CZK';
   document.getElementById('kpi-keluar').textContent = formatNominal(m.total_uang_keluar) + ' CZK';
-  document.getElementById('kpi-saldo').textContent = formatAngka(Math.round(m.rata2_saldo_rekening)) + ' CZK';
+  document.getElementById('kpi-saldo').textContent = formatAngka(m.rata2_saldo_rekening) + ' CZK';
   document.getElementById('kpi-npl').textContent = m.persen_pinjaman_bermasalah + '%';
   document.getElementById('kpi-pinjaman').textContent = formatNominal(m.total_nominal_pinjaman) + ' CZK';
 
@@ -455,6 +455,9 @@ function renderOlapTable(rows) {
 function renderPageRfm() {
   if (store.rfmSegmen.length === 0) return;
 
+  const total = store.rfmSegmen.reduce((sum, segment) => sum + segment.n_rekening, 0);
+  document.getElementById('rfm-population').textContent = `${formatAngka(total)} rekening dalam analisis RFM; ${formatAngka(store.rfmSampel.length)} rekening ditampilkan pada grafik sampel.`;
+
   const tbody = document.getElementById('rfm-table-body');
   if (tbody) {
     tbody.innerHTML = '';
@@ -468,8 +471,8 @@ function renderPageRfm() {
 
       tr.innerHTML = `
         <td><span class="badge ${badgeClass}" style="font-size: 0.8rem;">${s.segmen}</span></td>
-        <td style="text-align: right; font-weight: 700;">${formatAngka(s.n_nasabah)}</td>
-        <td style="text-align: right;">${s.persen_nasabah}%</td>
+        <td style="text-align: right; font-weight: 700;">${formatAngka(s.n_rekening)}</td>
+        <td style="text-align: right;">${s.persen_rekening}%</td>
         <td style="text-align: right;">${s.avg_recency} hari</td>
         <td style="text-align: right;">${s.avg_frequency} kali</td>
         <td style="text-align: right;">${formatAngka(Math.round(s.avg_monetary))} CZK</td>
@@ -479,35 +482,35 @@ function renderPageRfm() {
     });
   }
 
-  // Grafik 1: Proporsi Nasabah & Kontribusi Dana Segmen
+  // Grafik 1: Proporsi Rekening & Kontribusi Dana Segmen
   const segNames = store.rfmSegmen.map(s => s.segmen);
-  const segCust = store.rfmSegmen.map(s => s.n_nasabah);
+  const segCust = store.rfmSegmen.map(s => s.n_rekening);
   const segMoney = store.rfmSegmen.map(s => s.total_monetary);
 
   const traceSegPie = {
     labels: segNames, values: segCust, type: 'pie', hole: 0.6,
     domain: { x: [0, 0.48] },
     marker: { colors: ['#ff6b00', '#0ea5e9', '#f59e0b', '#cbd5e1'] },
-    name: 'Populasi Nasabah'
+    name: 'Populasi Rekening'
   };
   const traceMonPie = {
     labels: segNames, values: segMoney, type: 'pie', hole: 0.6,
     domain: { x: [0.52, 1] },
     marker: { colors: ['#ff6b00', '#0ea5e9', '#f59e0b', '#cbd5e1'] },
-    name: 'Kontribusi Dana'
+    name: 'Volume Transaksi'
   };
   const layoutRfmPies = {
     ...PLOT_THEME,
     annotations: [
-      { text: 'Nasabah', x: 0.22, y: 0.5, showarrow: false, font: { size: 13, color: '#0f172a', weight: '700' } },
-      { text: 'Dana', x: 0.78, y: 0.5, showarrow: false, font: { size: 13, color: '#0f172a', weight: '700' } }
+      { text: 'Rekening', x: 0.22, y: 0.5, showarrow: false, font: { size: 13, color: '#0f172a', weight: '700' } },
+      { text: 'Volume', x: 0.78, y: 0.5, showarrow: false, font: { size: 13, color: '#0f172a', weight: '700' } }
     ],
     showlegend: true,
     legend: { orientation: 'h', y: -0.1 }
   };
   Plotly.newPlot('plot-rfm-composition', [traceSegPie, traceMonPie], layoutRfmPies, { responsive: true });
 
-  // Grafik 2: Scatter Plot Sebaran Nasabah
+  // Grafik 2: Scatter Plot Sebaran Rekening
   if (store.rfmSampel.length > 0) {
     const colorsMap = {
       'Champions': '#ff6b00',
@@ -550,6 +553,11 @@ function renderPageLoan() {
   if (!store.loanModel) return;
   const lm = store.loanModel;
   const m = lm.metrik_evaluasi_test_set;
+  document.getElementById('sim-model-note').textContent =
+    'Skor kelas berbobot belum dikalibrasi sebagai probabilitas gagal bayar. ' +
+    (lm.presisi_aturan === 'full'
+      ? 'Ambang keputusan menggunakan presisi penuh hasil pelatihan.'
+      : 'Ekspor lama membulatkan ambang ke 2 desimal; hasil dekat batas dapat berbeda dari model Python.');
 
   document.getElementById('loan-acc').textContent = (m.accuracy * 100).toFixed(1) + '%';
   document.getElementById('loan-recall').textContent = (m.recall_sensitivitas * 100).toFixed(1) + '%';
@@ -619,7 +627,7 @@ function renderPageLoan() {
           <strong>Kondisi:</strong> IF ${r.jalur_kondisi.join(' <span style="color: #ff6b00; font-weight: 700;">AND</span> ')}
         </p>
         <p style="font-size: 0.75rem; color: #94a3b8;">
-          Probabilitas Gagal Bayar: <strong>${(r.probabilitas_bermasalah * 100).toFixed(1)}%</strong> | Ukuran Sampel: ${r.sampel_daun} nasabah
+          Skor kelas bermasalah (berbobot): <strong>${(r.probabilitas_bermasalah * 100).toFixed(1)}%</strong> | Sampel pelatihan pada daun: ${r.sampel_daun} pinjaman
         </p>
       `;
       rulesContainer.appendChild(card);
@@ -627,55 +635,52 @@ function renderPageLoan() {
   }
 }
 
-// Simulator Interaktif Risiko Kredit
+// Simulator mengikuti aturan hasil pelatihan, tanpa ambang atau skor manual.
 function jalankanSimulasi() {
-  const minBal3m = parseFloat(document.getElementById('sim-min-bal').value) || 0;
-  const nTrans = parseFloat(document.getElementById('sim-n-trans').value) || 0;
-  const payments = parseFloat(document.getElementById('sim-payments').value) || 0;
-  const salary = parseFloat(document.getElementById('sim-salary').value) || 8000;
-
-  let isRisk = false;
-  let probRisk = 0.15;
-  let alasan = '';
-
-  if (minBal3m <= 2217.50) {
-    if (nTrans <= 18.5) {
-      isRisk = true;
-      probRisk = 0.82;
-      alasan = 'Saldo minimum 3 bulan terakhir sangat rendah (<= 2.217 CZK) dan aktivitas mutasi minim (<= 18 transaksi).';
-    } else {
-      isRisk = true;
-      probRisk = 0.64;
-      alasan = 'Saldo minimum 3 bulan terakhir mendekati cerukan kritis walaupun transaksi aktif.';
+  const result = document.getElementById('sim-result');
+  result.style.display = 'block';
+  result.replaceChildren();
+  try {
+    const values = {};
+    for (const id of ['sim-min-bal', 'sim-n-trans', 'sim-payments', 'sim-salary', 'sim-avg-bal', 'sim-min-prior']) {
+      const input = document.getElementById(id);
+      if (!input.checkValidity() || !Number.isFinite(input.valueAsNumber)) {
+        input.reportValidity();
+        throw new Error('Isi semua indikator dengan angka yang valid. Gaji harus lebih dari nol dan jumlah transaksi harus bilangan bulat nonnegatif.');
+      }
+      values[id] = input.valueAsNumber;
     }
-  } else {
-    if (payments / salary > 0.45) {
-      isRisk = true;
-      probRisk = 0.52;
-      alasan = 'Beban angsuran bulanan memakan lebih dari 45% rata-rata gaji wilayah nasabah.';
-    } else {
-      isRisk = false;
-      probRisk = 0.08;
-      alasan = 'Cadangan saldo likuiditas 3 bulan terakhir aman dan rasio cicilan terhadap gaji dalam batas sehat.';
+    if (values['sim-salary'] <= 0 || values['sim-payments'] < 0 ||
+        values['sim-n-trans'] < 0 || !Number.isInteger(values['sim-n-trans'])) {
+      throw new Error('Gaji harus lebih dari nol; angsuran dan jumlah transaksi tidak boleh negatif. Jumlah transaksi harus bilangan bulat.');
     }
+    if (values['sim-min-prior'] > values['sim-min-bal'] || values['sim-min-bal'] > values['sim-avg-bal']) {
+      throw new Error('Saldo minimum seluruh riwayat harus lebih kecil atau sama dengan saldo minimum 3 bulan, dan saldo minimum 3 bulan harus lebih kecil atau sama dengan rata-rata saldo 3 bulan.');
+    }
+    const prediction = BerkaAnalytics.predictLoan(store.loanModel, {
+      min_balance_3m: values['sim-min-bal'],
+      n_trans_prior: values['sim-n-trans'],
+      ratio_payments_salary: Math.round(values['sim-payments'] / values['sim-salary'] * 10000) / 10000,
+      avg_balance_3m: values['sim-avg-bal'],
+      min_balance_prior: values['sim-min-prior'],
+      has_negative_balance: values['sim-min-prior'] < 0 ? 1 : 0
+    });
+    const isRisk = prediction.rule.prediksi.includes('Tinggi');
+    result.style.backgroundColor = isRisk ? 'rgba(239, 68, 68, 0.1)' : 'rgba(16, 185, 129, 0.1)';
+    result.style.border = `1px solid ${isRisk ? '#ef4444' : '#10b981'}`;
+    const heading = document.createElement('h4');
+    heading.style.color = isRisk ? '#f87171' : '#34d399';
+    heading.textContent = `Hasil aturan model: ${prediction.rule.prediksi}`;
+    const score = document.createElement('p');
+    score.textContent = `Skor kelas bermasalah (berbobot): ${(prediction.probability * 100).toFixed(1)}%.`;
+    const explanation = document.createElement('p');
+    explanation.textContent = `Kondisi yang terpenuhi: ${prediction.rule.jalur_kondisi.join(' DAN ')}.`;
+    result.append(heading, score, explanation);
+  } catch (error) {
+    result.style.backgroundColor = 'rgba(239, 68, 68, 0.1)';
+    result.style.border = '1px solid #ef4444';
+    result.textContent = error.message;
   }
-
-  const resDiv = document.getElementById('sim-result');
-  resDiv.style.display = 'block';
-  resDiv.style.backgroundColor = isRisk ? 'rgba(239, 68, 68, 0.1)' : 'rgba(16, 185, 129, 0.1)';
-  resDiv.style.border = `1px solid ${isRisk ? '#ef4444' : '#10b981'}`;
-
-  resDiv.innerHTML = `
-    <h4 style="color: ${isRisk ? '#ef4444' : '#10b981'}; font-size: 1rem; margin-bottom: 0.35rem; font-weight: 700;">
-      Hasil Inferensi Model: ${isRisk ? 'Risiko Tinggi (Tolak Pengajuan / Minta Agunan Tambahan)' : 'Risiko Rendah (Rekomendasi Setujui)'}
-    </h4>
-    <p style="font-size: 0.85rem; color: #ffffff; margin-bottom: 0.25rem;">
-      Estimasi Probabilitas Gagal Bayar: <strong>${(probRisk * 100).toFixed(1)}%</strong>
-    </p>
-    <p style="font-size: 0.8rem; color: #cbd5e1;">
-      <strong>Analisis Keputusan:</strong> ${alasan}
-    </p>
-  `;
 }
 
 // ---------------------------------------------------------------------------
@@ -686,8 +691,10 @@ function renderPageQuality() {
   const dq = store.dataQuality;
 
   document.getElementById('dq-total-checks').textContent = dq.ringkasan.total_pemeriksaan;
-  document.getElementById('dq-issues-pre').textContent = dq.ringkasan.pemeriksaan_bermasalah;
-  document.getElementById('dq-clean-post').textContent = '100%';
+  const progress = BerkaAnalytics.qualityProgress(dq.isu);
+  document.getElementById('dq-clean-post').textContent = progress.percent === null ? 'Tidak ada isu' : `${formatAngka(Number(progress.percent.toFixed(1)))}%`;
+  document.getElementById('dq-issues-pre').textContent = progress.total;
+  document.getElementById('dq-progress-detail').textContent = `${progress.resolved} dari ${progress.total} isu ditangani menurut catatan audit (termasuk nilai yang dipertahankan sah).`;
 
   renderQualityTable(dq.isu);
 
@@ -719,15 +726,15 @@ function renderQualityTable(issues) {
 
   filtered.forEach(it => {
     const tr = document.createElement('tr');
-    const isCleaned = it.jumlah_sesudah === 0;
+    const isCleaned = BerkaAnalytics.isResolved(it);
     tr.innerHTML = `
       <td><strong>${it.id}</strong></td>
       <td><code style="background: #f1f5f9; padding: 0.2rem 0.4rem; border-radius: 4px; color: #0f172a;">${it.tabel}.${it.kolom}</code></td>
       <td><span class="badge neutral">${it.dimensi}</span></td>
       <td>${it.isu}</td>
       <td style="text-align: right; color: #ef4444; font-weight: 700;">${it.jumlah_sebelum !== null ? formatAngka(it.jumlah_sebelum) : '-'}</td>
-      <td style="text-align: right; color: #10b981; font-weight: 700;">${it.jumlah_sesudah !== null ? formatAngka(it.jumlah_sesudah) : '0'}</td>
-      <td><span class="badge ${isCleaned ? 'success' : 'warning'}">${it.status_cleansing || 'Terselesaikan'}</span></td>
+      <td style="text-align: right; color: #10b981; font-weight: 700;">${Number.isFinite(it.jumlah_sesudah) ? formatAngka(it.jumlah_sesudah) : 'Belum diperiksa'}</td>
+      <td><span class="badge ${isCleaned ? 'success' : 'warning'}">${isCleaned ? it.status_cleansing : 'Belum terselesaikan'}</span></td>
       <td style="font-size: 0.8rem; color: #64748b;">${it.penanganan}</td>
     `;
     tbody.appendChild(tr);
